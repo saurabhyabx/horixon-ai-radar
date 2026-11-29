@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:14:05.948Z",
+  "generatedAt": "2026-11-29T13:17:55.901Z",
   "items": [
     {
       "id": "1b22e6e26759",
@@ -15,8 +15,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T11:42:26Z",
       "meta": {
-        "points": 1014,
-        "comments": 409
+        "points": 1125,
+        "comments": 439
       },
       "badges": [],
       "lang": "en",
@@ -40,8 +40,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T10:37:40Z",
       "meta": {
-        "points": 907,
-        "comments": 346
+        "points": 970,
+        "comments": 386
       },
       "badges": [],
       "lang": "en",
@@ -55,29 +55,55 @@
       "firstSeen": "2026-11-28T16:49:51.583Z"
     },
     {
-      "id": "74835a583675",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com",
-      "domain": "construct22.com",
+      "id": "6e1690b6807c",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "domain": "consumerrights.wiki",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50663595",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50676723",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-27T06:44:34Z",
+      "publishedAt": "2026-11-28T11:51:27Z",
       "meta": {
-        "points": 730,
-        "comments": 294
+        "points": 1389,
+        "comments": 516
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
-      "tags": [],
-      "score": 80,
-      "firstSeen": "2026-11-27T13:48:22.457Z"
+      "tags": [
+        "voice"
+      ],
+      "score": 78,
+      "firstSeen": "2026-11-28T16:49:51.583Z"
+    },
+    {
+      "id": "3edc0087da83",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0 (model)",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "summary": "image-to-image · diffusers · 330 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-28T00:01:48.672Z"
     },
     {
       "id": "74c0c0ba388d",
@@ -87,11 +113,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "summary": "text-generation · gguf · 366 likes",
+      "summary": "text-generation · gguf · 384 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "publishedAt": "2026-11-29T13:17:55.943Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -109,11 +135,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "summary": "text-to-image · transformers · 391 likes",
+      "summary": "text-to-image · transformers · 400 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "publishedAt": "2026-11-29T13:17:55.943Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -125,30 +151,6 @@
       ],
       "score": 63,
       "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "2748a793f4b9",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "summary": "text-generation · llama.cpp · 737 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-29T01:14:05.986Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "meta"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-25T14:15:25.678Z"
     },
     {
       "id": "3973f080fe72",
@@ -317,28 +319,6 @@
       "firstSeen": "2026-11-28T07:40:17.240Z"
     },
     {
-      "id": "355eb2e5ee20",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "url": "https://wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T07:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 56,
-      "firstSeen": "2026-11-27T13:48:22.457Z"
-    },
-    {
       "id": "cc2646aaf051",
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
       "url": "https://theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
@@ -361,50 +341,6 @@
       ],
       "score": 55,
       "firstSeen": "2026-11-28T00:01:48.672Z"
-    },
-    {
-      "id": "5aa9e3310d13",
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor readings, or environment changes may be…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 55,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "f3b43de57243",
-      "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
-      "url": "https://arxiv.org/abs/2611.33173",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2611.33173v1 Announce Type: new Abstract: The Bundesrat is Germany's second legislative chamber and a constitutional veto player within its political system. The members of the Bundesrat are delegates of state governments. Tracing the political discourse in the Bundesrat is challenging as it has a limited…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 55,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
     },
     {
       "id": "da0dc6110f11",
@@ -431,96 +367,6 @@
       "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
-      "id": "3965806fbc78",
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 54,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "0b3165cb6908",
-      "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
-      "url": "https://arxiv.org/abs/2611.33174",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2611.33174v1 Announce Type: new Abstract: Long-horizon Large Language Model (LLM) agents need persistent memory that surfaces the right past interaction at the right time across thousands of turns. Many systems index by invoking generative LLMs to rewrite history into summaries, facts, or knowledge graphs--a…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "agents"
-      ],
-      "score": 54,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "be1cc5587b8c",
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 53,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "19b9b3dd6c2c",
-      "title": "Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment",
-      "url": "https://arxiv.org/abs/2611.33175",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2611.33175v1 Announce Type: new Abstract: Transformer-based automated writing scoring models can achieve strong agreement with human scores while providing limited transparency into the response characteristics associated with their predictions. This study evaluated a feature-based post-hoc explanation approach…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 53,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
       "id": "c1554ceee74e",
       "title": "datasette-charts-pie 0.1a0",
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
@@ -543,21 +389,21 @@
       "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
-      "id": "5214d849054a",
-      "title": "CodeGeek04/agent-desktop-fleet — Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tool",
-      "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "id": "377bd9d0210d",
+      "title": "Oathbreaker-AI/oathburn — Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+      "url": "https://github.com/Oathbreaker-AI/oathburn",
       "domain": "github.com",
       "source": "GitHub",
       "sourceKey": "github",
-      "sourceUrl": "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "summary": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "sourceUrl": "https://github.com/Oathbreaker-AI/oathburn",
+      "summary": "Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-27T12:19:13Z",
+      "publishedAt": "2026-11-28T22:02:02Z",
       "meta": {
-        "stars": 142,
-        "language": "Go"
+        "stars": 60,
+        "language": "Python"
       },
       "badges": [
         "open-source"
@@ -565,118 +411,9 @@
       "lang": "en",
       "also": [],
       "category": "github",
-      "tags": [
-        "agents",
-        "mcp"
-      ],
-      "score": 33,
-      "firstSeen": "2026-11-29T01:14:05.948Z"
-    },
-    {
-      "id": "6e1690b6807c",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "domain": "consumerrights.wiki",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50676723",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T11:51:27Z",
-      "meta": {
-        "points": 1067,
-        "comments": 422
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "voice"
-      ],
-      "score": 78,
-      "firstSeen": "2026-11-28T16:49:51.583Z"
-    },
-    {
-      "id": "138e1e18872d",
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "domain": "twitter.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50664325",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T08:28:08Z",
-      "meta": {
-        "points": 788,
-        "comments": 336
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "anthropic"
-      ],
-      "score": 77,
-      "firstSeen": "2026-11-27T13:48:22.457Z"
-    },
-    {
-      "id": "3b8b3d993078",
-      "title": "US Air Force's cloud computing platform hacked",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "domain": "news.sky.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50666375",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T12:54:11Z",
-      "meta": {
-        "points": 358,
-        "comments": 216
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
       "tags": [],
-      "score": 72,
-      "firstSeen": "2026-11-28T00:01:48.672Z"
-    },
-    {
-      "id": "64f11cc42feb",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com",
-      "domain": "bouncemarket.minhanhday.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50667726",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T15:01:50Z",
-      "meta": {
-        "points": 419,
-        "comments": 145
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [],
-      "score": 71,
-      "firstSeen": "2026-11-28T00:01:48.672Z"
+      "score": 41,
+      "firstSeen": "2026-11-29T13:17:55.901Z"
     },
     {
       "id": "20aa1df59eca",
@@ -692,8 +429,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T20:19:37Z",
       "meta": {
-        "points": 265,
-        "comments": 96
+        "points": 495,
+        "comments": 150
       },
       "badges": [
         "launch"
@@ -702,8 +439,60 @@
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 68,
+      "score": 76,
       "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "7e44fa4e8d4d",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T22:12:15Z",
+      "meta": {
+        "points": 358,
+        "comments": 168
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 73,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "64f11cc42feb",
+      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com",
+      "domain": "bouncemarket.minhanhday.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50667726",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-27T15:01:50Z",
+      "meta": {
+        "points": 425,
+        "comments": 146
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [],
+      "score": 71,
+      "firstSeen": "2026-11-28T00:01:48.672Z"
     },
     {
       "id": "f21d90605390",
@@ -719,7 +508,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T17:45:31Z",
       "meta": {
-        "points": 218,
+        "points": 220,
         "comments": 255
       },
       "badges": [],
@@ -729,6 +518,223 @@
       "tags": [],
       "score": 67,
       "firstSeen": "2026-11-28T00:01:48.672Z"
+    },
+    {
+      "id": "e3fd524c3c50",
+      "title": "Convex skills send the user's app idea to a remote server without telling them",
+      "url": "https://github.com/convex/convex-backend-skill/issues/64",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50669765",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-27T18:02:45Z",
+      "meta": {
+        "points": 375,
+        "comments": 125
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 67,
+      "firstSeen": "2026-11-28T00:01:48.672Z"
+    },
+    {
+      "id": "a47ff2eccf68",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "domain": "malspark.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50676752",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "meta": {
+        "points": 311,
+        "comments": 95
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-11-28T16:49:51.583Z"
+    },
+    {
+      "id": "2748a793f4b9",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "text-generation · llama.cpp · 777 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "meta"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-25T14:15:25.678Z"
+    },
+    {
+      "id": "95f66e605143",
+      "title": "llamaindex/OCRia-nano-1 (model)",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "summary": "image-to-text · liteparse · 424 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "meta",
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-25T00:39:21.435Z"
+    },
+    {
+      "id": "99ccc673a30f",
+      "title": "thinkingmachines/Inkling-2-Mini (model)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "image-text-to-text · transformers · 6674 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "67c4c2c31439",
+      "title": "unsloth/Inkling-2-Mini-GGUF (model)",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "image-text-to-text · 1712 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "74c05f88e457",
+      "title": "inworld/voice-isolator (model)",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/inworld/voice-isolator",
+      "summary": "audio-to-audio · inworld-voice-isolation · 1059 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "9dc3bbb2d9bc",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (model)",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "summary": "image-text-to-text · 1118 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "51845c6107b0",
+      "title": "SulphurAI/Sulphur-3 (model)",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "summary": "minimax-h3 · 1480 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T13:17:55.943Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
     }
   ]
 }
