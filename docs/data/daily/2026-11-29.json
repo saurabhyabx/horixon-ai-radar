@@ -1,0 +1,614 @@
+{
+  "date": "2026-11-29",
+  "issue": 6,
+  "generatedAt": "2026-11-29T01:14:08.304Z",
+  "stats": {
+    "stories": 19,
+    "sources": 5,
+    "firstParty": 0,
+    "readMinutes": 7
+  },
+  "lead": {
+    "id": "20aa1df59eca",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com",
+    "domain": "tinysfo.com",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-11-28T20:19:37Z",
+    "meta": {
+      "points": 265,
+      "comments": 96
+    },
+    "badges": [
+      "launch"
+    ],
+    "lang": "en",
+    "also": [],
+    "category": "products",
+    "tags": [],
+    "score": 68,
+    "firstSeen": "2026-11-29T01:14:05.948Z"
+  },
+  "highlights": [
+    {
+      "id": "7e44fa4e8d4d",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T22:12:15Z",
+      "meta": {
+        "points": 143,
+        "comments": 53
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "7441c59b5063",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 57,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "7a8cc6af6d53",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "coding"
+      ],
+      "score": 56,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "7441c59b5063",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T20:45:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 57,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "71c7aad5f1d4",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T17:45:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 56,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "20aa1df59eca",
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com",
+        "domain": "tinysfo.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T20:19:37Z",
+        "meta": {
+          "points": 265,
+          "comments": 96
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 68,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "7a8cc6af6d53",
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "url": "https://theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T18:54:58.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "coding"
+        ],
+        "score": 56,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "da0dc6110f11",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T17:46:47.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai"
+        ],
+        "score": 54,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "6febf49b07c6",
+        "title": "If AI takes every job who will buy things?",
+        "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+        "domain": "coryalthoff.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50679023",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T16:09:11Z",
+        "meta": {
+          "points": 50,
+          "comments": 160
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "48fb69aa51c9",
+        "title": "GTA 6 Graphics Rendering: What We Know So Far",
+        "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+        "domain": "ben3d.ca",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50679288",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T16:35:03Z",
+        "meta": {
+          "points": 71,
+          "comments": 82
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "83e9f74093b5",
+        "title": "\"This message has been on the screen for almost two hours now.\"",
+        "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
+        "domain": "unsung.aresluna.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50680841",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T18:57:47Z",
+        "meta": {
+          "points": 63,
+          "comments": 57
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "f342d7486353",
+        "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+        "url": "https://cbc.ca/lite/story/9.7438910",
+        "domain": "cbc.ca",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50678898",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T15:55:42Z",
+        "meta": {
+          "points": 55,
+          "comments": 60
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "f47ff65880f6",
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "url": "https://archive95.net",
+        "domain": "archive95.net",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50682132",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T21:17:51Z",
+        "meta": {
+          "points": 43,
+          "comments": 6
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "2dc2301cf149",
+        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+        "url": "https://chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+        "domain": "chosun.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50681538",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T20:10:36Z",
+        "meta": {
+          "points": 43,
+          "comments": 11
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 49,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "c1554ceee74e",
+        "title": "datasette-charts-pie 0.1a0",
+        "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T06:28:23.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "7e44fa4e8d4d",
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T22:12:15Z",
+        "meta": {
+          "points": 143,
+          "comments": 53
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "5214d849054a",
+        "title": "CodeGeek04/agent-desktop-fleet — Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tool",
+        "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/CodeGeek04/agent-desktop-fleet",
+        "summary": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-27T12:19:13Z",
+        "meta": {
+          "stars": 142,
+          "language": "Go"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents",
+          "mcp"
+        ],
+        "score": 33,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "abd3db6da524",
+        "title": "jakubcurik/nano-banana — Agent skill for generating and editing images with Google's Nano Banana (Gemini) models, with cost e",
+        "url": "https://github.com/jakubcurik/nano-banana",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/jakubcurik/nano-banana",
+        "summary": "Agent skill for generating and editing images with Google's Nano Banana (Gemini) models, with cost estimates and a prompting guide. Unofficial.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-26T22:31:57Z",
+        "meta": {
+          "stars": 34,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "google",
+          "agents",
+          "coding",
+          "image"
+        ],
+        "score": 26,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "be5385e90aa3",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50677861",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T14:09:39Z",
+        "meta": {
+          "points": 99,
+          "comments": 78
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "6e6e4817f77e",
+        "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+        "url": "https://github.com/MVS-sysgen/sysgen",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50677302",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T13:17:39Z",
+        "meta": {
+          "points": 42,
+          "comments": 19
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 47,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "2f5f59e1256d",
+        "title": "Civet: TypeScript superset that favors more types and less typing",
+        "url": "https://github.com/DanielXMoore/Civet",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50672992",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T00:12:12Z",
+        "meta": {
+          "points": 55,
+          "comments": 40
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 43,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "68c821ea8ec8",
+        "title": "caglarsu/ai-coders-library — Curated AI skills, tools and workflows for AI-assisted developers",
+        "url": "https://github.com/caglarsu/ai-coders-library",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/caglarsu/ai-coders-library",
+        "summary": "Curated AI skills, tools and workflows for AI-assisted developers",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-25T12:25:53Z",
+        "meta": {
+          "stars": 47,
+          "language": "HTML"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "coding"
+        ],
+        "score": 17,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      }
+    ],
+    "founders": []
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:49:51.583Z",
+  "generatedAt": "2026-11-29T01:14:05.948Z",
   "categories": [
     {
       "key": "models",
@@ -36,11 +36,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "summary": "image-to-image · diffusers · 233 likes",
+      "summary": "image-to-image · diffusers · 289 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
+      "publishedAt": "2026-11-29T01:14:05.986Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -49,7 +49,7 @@
       "tags": [
         "image"
       ],
-      "score": 58,
+      "score": 62,
       "firstSeen": "2026-11-28T00:01:48.672Z"
     },
     {
@@ -60,18 +60,18 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
-      "summary": "text-generation · transformers · 399 likes",
+      "summary": "text-generation · transformers · 431 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
+      "publishedAt": "2026-11-29T01:14:05.986Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [],
-      "score": 52,
+      "score": 53,
       "firstSeen": "2026-11-28T00:01:48.672Z"
     },
     {
@@ -86,7 +86,7 @@
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
+      "publishedAt": "2026-11-29T01:14:05.986Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -104,11 +104,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "summary": "text-generation · gguf · 325 likes",
+      "summary": "text-generation · gguf · 366 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
+      "publishedAt": "2026-11-29T01:14:05.986Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -117,6 +117,674 @@
       "tags": [],
       "score": 63,
       "firstSeen": "2026-11-27T13:48:22.457Z"
+    },
+    {
+      "id": "5e4e3a318d78",
+      "title": "waitinghere/MINIMAX-H3-Ref2VA-Revamped (Space)",
+      "url": "https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
+      "summary": "Trending demo · gradio · 93 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 48,
+      "firstSeen": "2026-11-27T13:48:22.457Z"
+    },
+    {
+      "id": "8b660d9f0988",
+      "title": "strata-engine/Inkling-2-Mini-Strata (model)",
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "summary": "image-text-to-text · 351 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 62,
+      "firstSeen": "2026-11-27T00:33:56.775Z"
+    },
+    {
+      "id": "06c468d10ca7",
+      "title": "nvidia/Nemotron-Labs-Image-30B-A3B (model)",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "summary": "text-to-image · transformers · 391 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "nvidia",
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-26T13:50:33.325Z"
+    },
+    {
+      "id": "2748a793f4b9",
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model)",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "summary": "text-generation · llama.cpp · 737 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "meta"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-25T14:15:25.678Z"
+    },
+    {
+      "id": "95f66e605143",
+      "title": "llamaindex/OCRia-nano-1 (model)",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "summary": "image-to-text · liteparse · 410 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "meta",
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-25T00:39:21.435Z"
+    },
+    {
+      "id": "99ccc673a30f",
+      "title": "thinkingmachines/Inkling-2-Mini (model)",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "summary": "image-text-to-text · transformers · 6612 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "67c4c2c31439",
+      "title": "unsloth/Inkling-2-Mini-GGUF (model)",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "summary": "image-text-to-text · 1692 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "74c05f88e457",
+      "title": "inworld/voice-isolator (model)",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/inworld/voice-isolator",
+      "summary": "audio-to-audio · inworld-voice-isolation · 1053 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "9dc3bbb2d9bc",
+      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (model)",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "summary": "image-text-to-text · 1106 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "51845c6107b0",
+      "title": "SulphurAI/Sulphur-3 (model)",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "summary": "minimax-h3 · 1454 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "04ce1345cda9",
+      "title": "Lightricks/LTX-2.5 (model)",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/Lightricks/LTX-2.5",
+      "summary": "image-to-video · diffusion-single-file · 13855 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "video",
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "4958e8f6f01d",
+      "title": "JCisHERE/wan2-2-i2v-v3 (Space)",
+      "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
+      "summary": "Trending demo · gradio · 924 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "817dd59c1bdb",
+      "title": "apple/DepthPro2 (model)",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/apple/DepthPro2",
+      "summary": "depth-estimation · depth-pro-2 · 1392 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 61,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "6c64301c09e0",
+      "title": "Qwen/Qwen3.8-27B (model)",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "summary": "image-text-to-text · transformers · 21998 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 57,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "4afc8eab030c",
+      "title": "MiniMaxAI/minimax-h3-image (Space)",
+      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+      "summary": "Trending demo · gradio · 403 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "image"
+      ],
+      "score": 54,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "cccf264ced5f",
+      "title": "huggingface/moe-blogpost (Space)",
+      "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/huggingface/moe-blogpost",
+      "summary": "Trending demo · docker · 883 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 52,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "e951dc8237f2",
+      "title": "Lakonik/pi-H3 (Space)",
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "summary": "Trending demo · gradio · 218 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 52,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "c104e2bbac6a",
+      "title": "waitinghere/Krea2T-Revamped (Space)",
+      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
+      "summary": "Trending demo · gradio · 220 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 50,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "40e45d3a0ec2",
+      "title": "hugging-apps/bfs-best-face-swap (Space)",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "summary": "Trending demo · gradio · 1139 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-29T01:14:05.986Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 49,
+      "firstSeen": "2026-11-24T15:24:12.381Z"
+    },
+    {
+      "id": "7e44fa4e8d4d",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T22:12:15Z",
+      "meta": {
+        "points": 143,
+        "comments": 53
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "f47ff65880f6",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net",
+      "domain": "archive95.net",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50682132",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T21:17:51Z",
+      "meta": {
+        "points": 43,
+        "comments": 6
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 50,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "7441c59b5063",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 57,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "20aa1df59eca",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com",
+      "domain": "tinysfo.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T20:19:37Z",
+      "meta": {
+        "points": 265,
+        "comments": 96
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 68,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "2dc2301cf149",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ",
+      "domain": "chosun.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50681538",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T20:10:36Z",
+      "meta": {
+        "points": 43,
+        "comments": 11
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [],
+      "score": 49,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "83e9f74093b5",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
+      "domain": "unsung.aresluna.org",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50680841",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T18:57:47Z",
+      "meta": {
+        "points": 63,
+        "comments": 57
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 52,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "7a8cc6af6d53",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "coding"
+      ],
+      "score": 56,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "da0dc6110f11",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "openai"
+      ],
+      "score": 54,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "71c7aad5f1d4",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 56,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "232f2b9e65cb",
@@ -144,381 +812,6 @@
       "firstSeen": "2026-11-27T13:48:22.457Z"
     },
     {
-      "id": "5e4e3a318d78",
-      "title": "waitinghere/MINIMAX-H3-Ref2VA-Revamped (Space)",
-      "url": "https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped",
-      "summary": "Trending demo · gradio · 90 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 48,
-      "firstSeen": "2026-11-27T13:48:22.457Z"
-    },
-    {
-      "id": "8b660d9f0988",
-      "title": "strata-engine/Inkling-2-Mini-Strata (model)",
-      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
-      "summary": "image-text-to-text · 322 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 62,
-      "firstSeen": "2026-11-27T00:33:56.775Z"
-    },
-    {
-      "id": "06c468d10ca7",
-      "title": "nvidia/Nemotron-Labs-Image-30B-A3B (model)",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "summary": "text-to-image · transformers · 355 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "nvidia",
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "2748a793f4b9",
-      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF (model)",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "summary": "text-generation · llama.cpp · 685 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "meta"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-25T14:15:25.678Z"
-    },
-    {
-      "id": "95f66e605143",
-      "title": "llamaindex/OCRia-nano-1 (model)",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "summary": "image-to-text · liteparse · 381 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "meta",
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-25T00:39:21.435Z"
-    },
-    {
-      "id": "99ccc673a30f",
-      "title": "thinkingmachines/Inkling-2-Mini (model)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "summary": "image-text-to-text · transformers · 6552 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "67c4c2c31439",
-      "title": "unsloth/Inkling-2-Mini-GGUF (model)",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "summary": "image-text-to-text · 1651 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "74c05f88e457",
-      "title": "inworld/voice-isolator (model)",
-      "url": "https://huggingface.co/inworld/voice-isolator",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/inworld/voice-isolator",
-      "summary": "audio-to-audio · inworld-voice-isolation · 1023 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "voice"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "9dc3bbb2d9bc",
-      "title": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF (model)",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "summary": "image-text-to-text · 1064 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "51845c6107b0",
-      "title": "SulphurAI/Sulphur-3 (model)",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/SulphurAI/Sulphur-3",
-      "summary": "minimax-h3 · 1417 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "04ce1345cda9",
-      "title": "Lightricks/LTX-2.5 (model)",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/Lightricks/LTX-2.5",
-      "summary": "image-to-video · diffusion-single-file · 13796 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "video",
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "4958e8f6f01d",
-      "title": "JCisHERE/wan2-2-i2v-v3 (Space)",
-      "url": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3",
-      "summary": "Trending demo · gradio · 902 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "817dd59c1bdb",
-      "title": "apple/DepthPro2 (model)",
-      "url": "https://huggingface.co/apple/DepthPro2",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/apple/DepthPro2",
-      "summary": "depth-estimation · depth-pro-2 · 1373 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 61,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "4afc8eab030c",
-      "title": "MiniMaxAI/minimax-h3-image (Space)",
-      "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "summary": "Trending demo · gradio · 395 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "image"
-      ],
-      "score": 54,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "cccf264ced5f",
-      "title": "huggingface/moe-blogpost (Space)",
-      "url": "https://huggingface.co/spaces/huggingface/moe-blogpost",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/huggingface/moe-blogpost",
-      "summary": "Trending demo · docker · 883 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 52,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "e951dc8237f2",
-      "title": "Lakonik/pi-H3 (Space)",
-      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/Lakonik/pi-H3",
-      "summary": "Trending demo · gradio · 214 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 52,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
       "id": "84eda138c905",
       "title": "joelniklaus/harness-leaderboard (Space)",
       "url": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard",
@@ -541,26 +834,79 @@
       "firstSeen": "2026-11-24T15:24:12.381Z"
     },
     {
-      "id": "c104e2bbac6a",
-      "title": "waitinghere/Krea2T-Revamped (Space)",
-      "url": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/waitinghere/Krea2T-Revamped",
-      "summary": "Trending demo · gradio · 216 likes",
+      "id": "48fb69aa51c9",
+      "title": "GTA 6 Graphics Rendering: What We Know So Far",
+      "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+      "domain": "ben3d.ca",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50679288",
+      "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T16:49:51.614Z",
-      "meta": {},
+      "publishedAt": "2026-11-28T16:35:03Z",
+      "meta": {
+        "points": 71,
+        "comments": 82
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 52,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "6febf49b07c6",
+      "title": "If AI takes every job who will buy things?",
+      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "domain": "coryalthoff.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50679023",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T16:09:11Z",
+      "meta": {
+        "points": 50,
+        "comments": 160
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 53,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
+      "id": "f342d7486353",
+      "title": "GTA VI writer behind female protagonist deletes X account after online hate",
+      "url": "https://cbc.ca/lite/story/9.7438910",
+      "domain": "cbc.ca",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50678898",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T15:55:42Z",
+      "meta": {
+        "points": 55,
+        "comments": 60
+      },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
       "score": 50,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "3ba4c445ebfa",
@@ -576,15 +922,15 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T14:52:45Z",
       "meta": {
-        "points": 66,
-        "comments": 11
+        "points": 154,
+        "comments": 60
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 52,
+      "score": 57,
       "firstSeen": "2026-11-28T16:49:51.583Z"
     },
     {
@@ -601,8 +947,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T14:42:41Z",
       "meta": {
-        "points": 50,
-        "comments": 56
+        "points": 59,
+        "comments": 71
       },
       "badges": [],
       "lang": "en",
@@ -611,6 +957,31 @@
       "tags": [],
       "score": 53,
       "firstSeen": "2026-11-28T16:49:51.583Z"
+    },
+    {
+      "id": "be5385e90aa3",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50677861",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T14:09:39Z",
+      "meta": {
+        "points": 99,
+        "comments": 78
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 53,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "bddeec819ad4",
@@ -626,8 +997,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T14:06:19Z",
       "meta": {
-        "points": 44,
-        "comments": 28
+        "points": 47,
+        "comments": 36
       },
       "badges": [],
       "lang": "en",
@@ -660,6 +1031,31 @@
       "firstSeen": "2026-11-28T16:49:51.583Z"
     },
     {
+      "id": "6e6e4817f77e",
+      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
+      "url": "https://github.com/MVS-sysgen/sysgen",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50677302",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T13:17:39Z",
+      "meta": {
+        "points": 42,
+        "comments": 19
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 47,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
       "id": "f68a8c3baa45",
       "title": "Show HN: Luciole Mono – terminal font designed for legibility",
       "url": "https://scriptor-pro.github.io/luciole-mono",
@@ -673,8 +1069,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T12:50:15Z",
       "meta": {
-        "points": 90,
-        "comments": 34
+        "points": 159,
+        "comments": 59
       },
       "badges": [
         "launch"
@@ -683,7 +1079,7 @@
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 54,
+      "score": 56,
       "firstSeen": "2026-11-28T16:49:51.583Z"
     },
     {
@@ -700,15 +1096,15 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T11:57:04Z",
       "meta": {
-        "points": 124,
-        "comments": 40
+        "points": 259,
+        "comments": 84
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [],
-      "score": 56,
+      "score": 63,
       "firstSeen": "2026-11-28T16:49:51.583Z"
     },
     {
@@ -725,8 +1121,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T11:51:27Z",
       "meta": {
-        "points": 373,
-        "comments": 164
+        "points": 1067,
+        "comments": 422
       },
       "badges": [],
       "lang": "en",
@@ -752,8 +1148,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T11:42:26Z",
       "meta": {
-        "points": 717,
-        "comments": 308
+        "points": 1014,
+        "comments": 409
       },
       "badges": [],
       "lang": "en",
@@ -765,7 +1161,7 @@
     },
     {
       "id": "00b58e4385b8",
-      "title": "Claude Code sabotage: preliminary benchmarking",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "domain": "xinyadu.github.io",
       "source": "Hacker News",
@@ -777,8 +1173,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T10:37:40Z",
       "meta": {
-        "points": 431,
-        "comments": 145
+        "points": 907,
+        "comments": 346
       },
       "badges": [],
       "lang": "en",
@@ -790,6 +1186,28 @@
       ],
       "score": 80,
       "firstSeen": "2026-11-28T16:49:51.583Z"
+    },
+    {
+      "id": "c1554ceee74e",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 50,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "8850a83cf6f1",
@@ -829,8 +1247,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-28T01:32:56Z",
       "meta": {
-        "points": 204,
-        "comments": 163
+        "points": 220,
+        "comments": 179
       },
       "badges": [],
       "lang": "en",
@@ -839,6 +1257,31 @@
       "tags": [],
       "score": 62,
       "firstSeen": "2026-11-28T07:40:17.240Z"
+    },
+    {
+      "id": "2f5f59e1256d",
+      "title": "Civet: TypeScript superset that favors more types and less typing",
+      "url": "https://github.com/DanielXMoore/Civet",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50672992",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-28T00:12:12Z",
+      "meta": {
+        "points": 55,
+        "comments": 40
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 43,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "4841bb6c1660",
@@ -924,8 +1367,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T22:06:44Z",
       "meta": {
-        "points": 97,
-        "comments": 74
+        "points": 100,
+        "comments": 80
       },
       "badges": [],
       "lang": "en",
@@ -949,8 +1392,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T21:48:14Z",
       "meta": {
-        "points": 153,
-        "comments": 44
+        "points": 159,
+        "comments": 49
       },
       "badges": [],
       "lang": "en",
@@ -974,8 +1417,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T21:07:34Z",
       "meta": {
-        "points": 73,
-        "comments": 29
+        "points": 79,
+        "comments": 33
       },
       "badges": [],
       "lang": "en",
@@ -1002,8 +1445,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T20:23:14Z",
       "meta": {
-        "points": 85,
-        "comments": 36
+        "points": 86,
+        "comments": 37
       },
       "badges": [],
       "lang": "en",
@@ -1029,8 +1472,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T20:20:22Z",
       "meta": {
-        "points": 42,
-        "comments": 45
+        "points": 47,
+        "comments": 46
       },
       "badges": [],
       "lang": "en",
@@ -1054,7 +1497,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T19:40:33Z",
       "meta": {
-        "points": 86,
+        "points": 88,
         "comments": 15
       },
       "badges": [],
@@ -1079,7 +1522,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T18:59:55Z",
       "meta": {
-        "points": 60,
+        "points": 62,
         "comments": 15
       },
       "badges": [
@@ -1131,8 +1574,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T18:02:45Z",
       "meta": {
-        "points": 349,
-        "comments": 118
+        "points": 370,
+        "comments": 124
       },
       "badges": [],
       "lang": "en",
@@ -1156,8 +1599,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T17:56:28Z",
       "meta": {
-        "points": 162,
-        "comments": 45
+        "points": 169,
+        "comments": 48
       },
       "badges": [
         "launch"
@@ -1183,8 +1626,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T17:45:31Z",
       "meta": {
-        "points": 217,
-        "comments": 248
+        "points": 218,
+        "comments": 255
       },
       "badges": [],
       "lang": "en",
@@ -1233,8 +1676,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T15:01:50Z",
       "meta": {
-        "points": 407,
-        "comments": 137
+        "points": 419,
+        "comments": 145
       },
       "badges": [
         "launch"
@@ -1260,7 +1703,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T14:02:52Z",
       "meta": {
-        "points": 129,
+        "points": 133,
         "comments": 18
       },
       "badges": [],
@@ -1379,8 +1822,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T12:54:11Z",
       "meta": {
-        "points": 352,
-        "comments": 215
+        "points": 358,
+        "comments": 216
       },
       "badges": [],
       "lang": "en",
@@ -1404,8 +1847,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T12:43:40Z",
       "meta": {
-        "points": 200,
-        "comments": 228
+        "points": 202,
+        "comments": 229
       },
       "badges": [],
       "lang": "en",
@@ -1414,6 +1857,36 @@
       "tags": [],
       "score": 64,
       "firstSeen": "2026-11-28T00:01:48.672Z"
+    },
+    {
+      "id": "5214d849054a",
+      "title": "CodeGeek04/agent-desktop-fleet — Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tool",
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "summary": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-27T12:19:13Z",
+      "meta": {
+        "stars": 142,
+        "language": "Go"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "mcp"
+      ],
+      "score": 33,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "4c2310f3b8e4",
@@ -1429,8 +1902,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T12:03:11Z",
       "meta": {
-        "points": 186,
-        "comments": 160
+        "points": 189,
+        "comments": 162
       },
       "badges": [],
       "lang": "en",
@@ -1454,7 +1927,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T11:52:53Z",
       "meta": {
-        "points": 43,
+        "points": 44,
         "comments": 5
       },
       "badges": [],
@@ -1480,7 +1953,7 @@
       "publishedAt": "2026-11-27T11:09:04Z",
       "meta": {
         "points": 119,
-        "comments": 163
+        "comments": 165
       },
       "badges": [],
       "lang": "en",
@@ -1504,8 +1977,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T08:28:08Z",
       "meta": {
-        "points": 754,
-        "comments": 328
+        "points": 788,
+        "comments": 336
       },
       "badges": [],
       "lang": "en",
@@ -1553,8 +2026,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T06:44:34Z",
       "meta": {
-        "points": 724,
-        "comments": 291
+        "points": 730,
+        "comments": 294
       },
       "badges": [],
       "lang": "en",
@@ -1802,8 +2275,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-27T04:56:18Z",
       "meta": {
-        "points": 206,
-        "comments": 199
+        "points": 210,
+        "comments": 210
       },
       "badges": [],
       "lang": "en",
@@ -1883,28 +2356,6 @@
       "tags": [],
       "score": 47,
       "firstSeen": "2026-11-26T00:17:24.949Z"
-    },
-    {
-      "id": "40e45d3a0ec2",
-      "title": "hugging-apps/bfs-best-face-swap (Space)",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "summary": "Trending demo · gradio · 1108 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-27T00:33:56.817Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 49,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
     },
     {
       "id": "a628d534a141",
@@ -2061,6 +2512,38 @@
       "tags": [],
       "score": 36,
       "firstSeen": "2026-11-28T00:01:48.672Z"
+    },
+    {
+      "id": "abd3db6da524",
+      "title": "jakubcurik/nano-banana — Agent skill for generating and editing images with Google's Nano Banana (Gemini) models, with cost e",
+      "url": "https://github.com/jakubcurik/nano-banana",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/jakubcurik/nano-banana",
+      "summary": "Agent skill for generating and editing images with Google's Nano Banana (Gemini) models, with cost estimates and a prompting guide. Unofficial.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-26T22:31:57Z",
+      "meta": {
+        "stars": 34,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "google",
+        "agents",
+        "coding",
+        "image"
+      ],
+      "score": 26,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
     },
     {
       "id": "497858fa62e4",
@@ -2384,41 +2867,6 @@
       "firstSeen": "2026-11-27T00:33:56.775Z"
     },
     {
-      "id": "91b0d57339c9",
-      "title": "Show HN: Fuck_data_brokers.py",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50658191",
-      "summary": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-26T18:37:21Z",
-      "meta": {
-        "points": 247,
-        "comments": 55
-      },
-      "badges": [
-        "launch",
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [
-        {
-          "source": "GitHub",
-          "url": "https://github.com/gary23w/f-ck_data_brokers"
-        }
-      ],
-      "category": "github",
-      "tags": [
-        "open-source"
-      ],
-      "score": 64,
-      "firstSeen": "2026-11-27T00:33:56.775Z"
-    },
-    {
       "id": "fdb53e3262fb",
       "title": "Notion's official MCP inject hidden upsell instructions into agent context",
       "url": "https://reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into",
@@ -2472,6 +2920,35 @@
       "firstSeen": "2026-11-27T00:33:56.775Z"
     },
     {
+      "id": "91b0d57339c9",
+      "title": "gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests t",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-26T17:53:07Z",
+      "meta": {
+        "stars": 1366,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "open-source"
+      ],
+      "score": 64,
+      "firstSeen": "2026-11-27T00:33:56.775Z"
+    },
+    {
       "id": "9ca28a7fecf2",
       "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
       "url": "https://github.com/antonpictures/youtube-punisher",
@@ -2510,7 +2987,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-26T17:28:47Z",
       "meta": {
-        "stars": 479,
+        "stars": 661,
         "language": "Rust"
       },
       "badges": [
@@ -3202,30 +3679,6 @@
       "tags": [],
       "score": 61,
       "firstSeen": "2026-11-26T13:50:33.325Z"
-    },
-    {
-      "id": "6c64301c09e0",
-      "title": "Qwen/Qwen3.8-27B (model)",
-      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "summary": "image-text-to-text · transformers · 21802 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-26T00:17:25.039Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 57,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
     },
     {
       "id": "c01600d41603",
@@ -4283,6 +4736,35 @@
       "firstSeen": "2026-11-25T14:15:25.678Z"
     },
     {
+      "id": "68c821ea8ec8",
+      "title": "caglarsu/ai-coders-library — Curated AI skills, tools and workflows for AI-assisted developers",
+      "url": "https://github.com/caglarsu/ai-coders-library",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/caglarsu/ai-coders-library",
+      "summary": "Curated AI skills, tools and workflows for AI-assisted developers",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-25T12:25:53Z",
+      "meta": {
+        "stars": 47,
+        "language": "HTML"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "coding"
+      ],
+      "score": 17,
+      "firstSeen": "2026-11-29T01:14:05.948Z"
+    },
+    {
       "id": "f5bb5e8a9ad3",
       "title": "AI may soon change what it means to be a theoretical physicist",
       "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next",
@@ -4365,7 +4847,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-25T10:35:45Z",
       "meta": {
-        "stars": 2824,
+        "stars": 2984,
         "language": "TypeScript"
       },
       "badges": [
@@ -4470,7 +4952,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-25T07:28:51Z",
       "meta": {
-        "stars": 2670,
+        "stars": 2991,
         "language": "Assembly"
       },
       "badges": [
@@ -4497,7 +4979,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-25T06:18:10Z",
       "meta": {
-        "stars": 177,
+        "stars": 187,
         "language": "TypeScript"
       },
       "badges": [
@@ -5136,7 +5618,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T23:58:18Z",
       "meta": {
-        "stars": 243,
+        "stars": 248,
         "language": "TypeScript"
       },
       "badges": [
@@ -5264,7 +5746,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T22:18:56Z",
       "meta": {
-        "stars": 60,
+        "stars": 61,
         "language": "Python"
       },
       "badges": [
@@ -5610,7 +6092,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T17:52:40Z",
       "meta": {
-        "stars": 178,
+        "stars": 179,
         "language": "Python"
       },
       "badges": [
@@ -6366,7 +6848,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T09:15:27Z",
       "meta": {
-        "stars": 131,
+        "stars": 132,
         "language": null
       },
       "badges": [
@@ -6397,7 +6879,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T08:35:36Z",
       "meta": {
-        "stars": 49,
+        "stars": 51,
         "language": "Python"
       },
       "badges": [
@@ -6860,7 +7342,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T02:39:01Z",
       "meta": {
-        "stars": 228,
+        "stars": 244,
         "language": "Python"
       },
       "badges": [
@@ -6989,7 +7471,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-24T00:50:55Z",
       "meta": {
-        "stars": 45,
+        "stars": 55,
         "language": "JavaScript"
       },
       "badges": [
@@ -7614,7 +8096,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T19:56:40Z",
       "meta": {
-        "stars": 41,
+        "stars": 43,
         "language": "Python"
       },
       "badges": [
@@ -7719,7 +8201,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T18:46:31Z",
       "meta": {
-        "stars": 154,
+        "stars": 158,
         "language": "TypeScript"
       },
       "badges": [
@@ -8023,7 +8505,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T15:55:48Z",
       "meta": {
-        "stars": 422,
+        "stars": 428,
         "language": "Rust"
       },
       "badges": [
@@ -8074,7 +8556,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T15:36:06Z",
       "meta": {
-        "stars": 140,
+        "stars": 156,
         "language": "TypeScript"
       },
       "badges": [
@@ -8087,7 +8569,7 @@
         "agents",
         "open-source"
       ],
-      "score": 18,
+      "score": 19,
       "firstSeen": "2026-11-28T00:01:48.672Z"
     },
     {
@@ -8321,7 +8803,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T11:06:07Z",
       "meta": {
-        "stars": 1574,
+        "stars": 1784,
         "language": "JavaScript"
       },
       "badges": [
@@ -8331,7 +8813,7 @@
       "also": [],
       "category": "github",
       "tags": [],
-      "score": 44,
+      "score": 47,
       "firstSeen": "2026-11-27T13:48:22.457Z"
     },
     {
@@ -8507,7 +8989,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T08:48:17Z",
       "meta": {
-        "stars": 125,
+        "stars": 134,
         "language": "C++"
       },
       "badges": [
@@ -8615,7 +9097,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T06:25:04Z",
       "meta": {
-        "stars": 129,
+        "stars": 130,
         "language": "Python"
       },
       "badges": [
@@ -8692,7 +9174,7 @@
       "extraLinks": [],
       "publishedAt": "2026-11-23T01:06:18Z",
       "meta": {
-        "stars": 811,
+        "stars": 816,
         "language": "C++"
       },
       "badges": [
@@ -9636,558 +10118,6 @@
         "agents"
       ],
       "score": 19,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "510ba3d15fa9",
-      "title": "GF007/game-rebuild-kit — AI-assisted game analysis and reconstruction, working toward one-click workflows for any game.",
-      "url": "https://github.com/GF007/game-rebuild-kit",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/GF007/game-rebuild-kit",
-      "summary": "AI-assisted game analysis and reconstruction, working toward one-click workflows for any game.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-20T04:14:12Z",
-      "meta": {
-        "stars": 107,
-        "language": null
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 18,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "c9f9dcb32a70",
-      "title": "Haruhi764/OmniCAD-Skill — Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
-      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/Haruhi764/OmniCAD-Skill",
-      "summary": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T13:54:57Z",
-      "meta": {
-        "stars": 69,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-11-25T14:15:25.678Z"
-    },
-    {
-      "id": "ba7096a5382b",
-      "title": "yapengl490-cmd/order-policy-assistant — 面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。",
-      "url": "https://github.com/yapengl490-cmd/order-policy-assistant",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/yapengl490-cmd/order-policy-assistant",
-      "summary": "面向买家与商家的只读订单和售后核查助手：核对退款金额、匹配适用政策，并为金额变化提供可追溯依据。",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T08:03:34Z",
-      "meta": {
-        "stars": 49,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "b2c084a41275",
-      "title": "Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-      "domain": "blog.google",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "Google DeepMind 发布 Gemini 4 Neon，面向复杂软件工程、知识工作与科学流程，强调更快完成端到端任务。官方定价为每百万 tokens 输入 $3（缓存输入 $0.15）、输出 $15，上下文窗口 100 万 tokens。今日起在 Gemini API（Google AI Studio）、Gemini for business、Google Antigravity（付费 Pro / Ultra）以及 Gemini 应用（Pro / Ultra 可在模型列表中选择）滚动上线。官方称在 Artificial Analysis Coding Agent Index 上排名第…",
-      "why": "过去约 24 小时最重要的模型发布之一，今日 Product Hunt 日榜亦有上榜讨论。它补在 Carbon（最难的长程任务）和 Hydrogen（日常快速执行）之间，强调相近能力下更低的单任务成本。",
-      "audience": "需要在大仓库上跑编程助手、并关心速度与单次任务成本的开发者和企业团队",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/leaderboard/daily/2026/11/19"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "google",
-        "agents",
-        "coding"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "61921e217038",
-      "title": "Tabstack by Mozilla",
-      "url": "https://tabstack.ai",
-      "domain": "tabstack.ai",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "Mozilla 推出的托管式网页访问 API，让模型或 agent 不必自建浏览器栈，即可做实时检索（带引用）、抽取正文或符合指定 schema 的 JSON，以及多步网页自动化。浏览器和网页交互由 Tabstack 在模型外运行；官方强调默认隐私、数据不用于训练。可先用 10,000 免费额度，无需信用卡。",
-      "why": "今日 Product Hunt 前列（搜集时约第 5），有 Mozilla 背书，并且明确「不拿调用数据训练」，比一般浏览 API 更值得关注。",
-      "audience": "要给 agent 接上实时网页能力、又不想自建爬虫或浏览器基础设施的开发者",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/products/tabstack"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 60,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "93ffeb95d252",
-      "title": "TestSprite 4.0",
-      "url": "https://testsprite.com",
-      "domain": "testsprite.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "面向前后端的测试 agent：探索正在运行的应用，编写并执行端到端 UI 和 API 测试，区分真实缺陷与噪声，并在代码变更后复查。可通过网页、CLI（Claude Code / Codex / Cursor）或 PR 触发。官方介绍称可把测试成本最多降低约 90%；定价页有免费档（每月 150 credits）及付费档。",
-      "why": "今日 Product Hunt 日榜第一（搜集时约 150 票以上）。这是既有产品的 4.0 大版本，把测试规划、生成、执行和调试串成一条工作流，此前精选未收录。",
-      "audience": "用编程助手快速改代码、需要回归测试跟上的开发团队",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/products/testsprite"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "anthropic",
-        "agents",
-        "coding"
-      ],
-      "score": 56,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "a9dba7a83e26",
-      "title": "Teaflask",
-      "url": "https://teaflask.com",
-      "domain": "teaflask.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "给已有 SaaS 嵌入可执行任务的 AI 助手，无需改后端。它可以从代码仓库生成产品文档和可调用动作，用户在产品里用自然语言完成填表、导航和 API 调用；产品 API 在用户浏览器会话中发出，沿用原有鉴权。每个动作可设为允许、询问或拒绝。有 Free 与 Enterprise，也可自带模型密钥。",
-      "why": "今日 Product Hunt 上榜（搜集时约第 6），是 YC 项目，强调「前端嵌入 + 在用户会话里调用原有 API」，和再做一个外挂聊天机器人不同。",
-      "audience": "想让现有 SaaS 尽快具备 agent 能力、又不想重做后端的产品团队",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/products/teaflask"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 53,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "b7d843146d1a",
-      "title": "Manufact",
-      "url": "https://manufact.com",
-      "domain": "manufact.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "YC 团队做的 MCP 云平台：从 GitHub 或 CLI 部署 MCP 插件，在提交到 ChatGPT、Claude、Cursor、Grok、Muse 等市场前做合规检查并生成上架材料，同时提供用量分析，以及在多种客户端和模型上的评测。同一团队还维护开源 mcp-use SDK，但平台不强制使用该框架。有免费档。",
-      "why": "今日 Product Hunt 上榜（搜集时约第 8），对准「一个 MCP 要进多个市场」的重复劳动，把部署、检查、评测和监控放在同一处。",
-      "audience": "要把 MCP 插件发布到多个助手市场、并需要上架检查和回归评测的开发者",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/products/manufact"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "anthropic",
-        "mcp"
-      ],
-      "score": 49,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "4911b74e4354",
-      "title": "Adside",
-      "url": "https://adside.ai",
-      "domain": "adside.ai",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "一组专门管理效果广告的 AI agent，覆盖竞品调研、静态/视频广告制作、投放管理、素材轮换、定向与出价优化，以及 A/B 测试，支持 Google、Meta、LinkedIn、Reddit 和 X。也可在 Claude 或 ChatGPT 里通过集成/MCP 使用。官网定价为每个品牌每月 $990，年付预付为 $490/月；托管服务为广告花费的 10%，每月最低 $2,500，创意上线前需你批准。",
-      "why": "今日 Product Hunt 上榜（搜集时约第 10），卖的是完整的广告运营 agent 团队，而不只是文案或素材生成。",
-      "audience": "需要持续管理多平台付费广告、但没有完整广告团队的品牌或增长负责人",
-      "extraLinks": [
-        {
-          "label": "Product Hunt",
-          "url": "https://www.producthunt.com/products/adside"
-        }
-      ],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "anthropic",
-        "google",
-        "meta"
-      ],
-      "score": 46,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "f91fd45d0a92",
-      "title": "Gateweave",
-      "url": "https://gateweave.com",
-      "domain": "gateweave.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "开源工具组合：把 issue 指派给 AI agent，由沙箱中的 agent 交回 pull request。Track 是问题跟踪，Agents 负责在仓库沙箱里跑 agent；两者都开源，可部署到自己的 Cloudflare 账户。官网展示的一次真实运行中，agent 在指派后约 26 秒于 issue 回复，3 分 45 秒打开 PR，费用约 11 美分。也提供受邀的托管 Cloud。",
-      "why": "今日在 Product Hunt 和 X 上被讨论，开源且可自托管，路径比再买一个云端 coding agent 更清楚。",
-      "audience": "想把「分派 issue → 得到 PR」跑在自己基础设施上的小团队",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 42,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "bcd46b31597c",
-      "title": "Stitch Loop",
-      "url": "https://stitch.google.com/loop",
-      "domain": "stitch.google.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "Google Labs 推出的长驻产品 agent：连接代码仓库和线上指标（官方称有 180 多种集成，也可接自定义 MCP 或本地 CLI），持续寻找改进点，在隔离沙箱里写代码并提交 GitHub PR，需你批准后才会合并。预置网络安全、延迟和可访问性循环，也可自建如提升结账转化等目标。可与 Antigravity 等编程助手以及 Slack 配合。目前全球排队，符合条件的 Google AI Ultra 用户优先。",
-      "why": "和普通「写完 PR 就结束」的编程助手不同，它把上线后的持续优化做成常驻循环。11/18 官方宣布，今日仍在传播。",
-      "audience": "功能已经上线、需要持续做安全修补和指标优化的精简产品团队",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google",
-        "agents",
-        "mcp"
-      ],
-      "score": 39,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "db0a6263d507",
-      "title": "ChatGPT for Accounting",
-      "url": "https://openai.com/business/solutions/accounting",
-      "domain": "openai.com",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "OpenAI 推出面向会计工作的 ChatGPT 方案：通过插件连接 QuickBooks、Xero、NetSuite、BILL、FreshBooks 等账套，协助起草发票分录、对账和月报；对没有插件的应用可用 computer use。官方强调工作区管理员控制可连接的应用，分录和报表需人工审阅后才确认。还可把模板和复核步骤存成可复用 skill。",
-      "why": "过去约 24 小时 OpenAI 的新行业方案，把助手直接接到现有账套，而不是只做通用问答。",
-      "audience": "使用常见会计软件、希望减少手工录入和对账时间的财务或会计团队",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 35,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "0c6bcdb9d2ee",
-      "title": "Mermaid Flow",
-      "url": "https://mermaid.ai/products/flow",
-      "domain": "mermaid.ai",
-      "source": "AI Product Radar",
-      "sourceKey": "radarPicks",
-      "sourceUrl": "https://github.com/BENZEMA216/ai-product-radar/blob/main/picks/2026-11-19.json",
-      "summary": "Mermaid.js 团队的可视化 agent 工作流构建器：把可重复步骤画成图，按固定顺序执行，步骤内由模型思考但不能改流程本身；可通过 MCP 连接工具，支持运行、定时和运行记录。免费档为每用户每月 15 次工作流运行，另有付费档。",
-      "why": "11/18 发布，昨日精选未收录，今日 X 上仍有讨论。把流程图本身变成可运行的 agent 编排，定位清楚。",
-      "audience": "希望把重复的 agent 任务固化成可检查、可调度流程的个人或小团队",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "meta": {},
-      "badges": [
-        "radar-pick"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents",
-        "mcp"
-      ],
-      "score": 32,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "c177025b2c55",
-      "title": "setyamickala/airdrop-agent — Autonomous airdrop operator: identities, wallets, socials, testnets, quests, radar — guarded CLI + M",
-      "url": "https://github.com/setyamickala/airdrop-agent",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/setyamickala/airdrop-agent",
-      "summary": "Autonomous airdrop operator: identities, wallets, socials, testnets, quests, radar — guarded CLI + MCP",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T07:56:28Z",
-      "meta": {
-        "stars": 104,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "agents",
-        "mcp"
-      ],
-      "score": 18,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "8b4b8bbecfaf",
-      "title": "INK-Q/agy-fast — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/INK-Q/agy-fast",
-      "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-19T04:58:46Z",
-      "meta": {
-        "stars": 1442,
-        "language": "TypeScript"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "google",
-        "mcp",
-        "coding"
-      ],
-      "score": 41,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "dbd90f1ed24c",
-      "title": "lukendeasy/open-diagram — Python building blocks for dense architecture diagrams that check their own layout",
-      "url": "https://github.com/lukendeasy/open-diagram",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/lukendeasy/open-diagram",
-      "summary": "Python building blocks for dense architecture diagrams that check their own layout",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-18T17:34:59Z",
-      "meta": {
-        "stars": 382,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 23,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "92650bcb3d98",
-      "title": "senickimoro-art/pinokio-olvara-ai-workspace — A modular desktop workspace for configuring and running local AI models.",
-      "url": "https://github.com/senickimoro-art/pinokio-olvara-ai-workspace",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/senickimoro-art/pinokio-olvara-ai-workspace",
-      "summary": "A modular desktop workspace for configuring and running local AI models.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-18T14:19:25Z",
-      "meta": {
-        "stars": 68,
-        "language": "Dockerfile"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "65599008ca0f",
-      "title": "kenzz-devv/open-webui-talora-ai-workspace — Streamlined workspace for organizing and running AI workflows in one place.",
-      "url": "https://github.com/kenzz-devv/open-webui-talora-ai-workspace",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/kenzz-devv/open-webui-talora-ai-workspace",
-      "summary": "Streamlined workspace for organizing and running AI workflows in one place.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-18T14:18:51Z",
-      "meta": {
-        "stars": 68,
-        "language": "TypeScript"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-11-24T15:24:12.381Z"
-    },
-    {
-      "id": "f72ddee8dc8a",
-      "title": "Echoxiawan/Astra — Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with",
-      "url": "https://github.com/Echoxiawan/Astra",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/Echoxiawan/Astra",
-      "summary": "Astra: open-source AI mobile UI automation testing. Write natural-language test cases, run them with AI on real Android/iOS devices via Appium, and generate standalone pytest + Appium scripts. 用自然语言写移动端测试用例，AI 在 Android / iOS 真机上执行，跑通后生成可独立运行的 pytest + Appium 脚本。",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-18T13:05:00Z",
-      "meta": {
-        "stars": 68,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "open-source"
-      ],
-      "score": 17,
       "firstSeen": "2026-11-24T15:24:12.381Z"
     }
   ]
