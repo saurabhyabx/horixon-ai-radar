@@ -1,117 +1,169 @@
 {
   "date": "2026-11-29",
   "issue": 6,
-  "generatedAt": "2026-11-29T13:17:58.192Z",
+  "generatedAt": "2026-11-29T22:39:34.221Z",
   "stats": {
-    "stories": 29,
+    "stories": 43,
     "sources": 6,
     "firstParty": 0,
-    "readMinutes": 10
+    "readMinutes": 15
   },
   "lead": {
-    "id": "20aa1df59eca",
-    "title": "Show HN: I made a tiny live replica of SFO",
-    "url": "https://tinysfo.com",
-    "domain": "tinysfo.com",
+    "id": "df7354f9899b",
+    "title": "Google account banned due to Gemini usage?",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "domain": "twitter.com",
     "source": "Hacker News",
     "sourceKey": "hn",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50687973",
     "summary": "",
     "why": "",
     "audience": "",
     "extraLinks": [],
-    "publishedAt": "2026-11-28T20:19:37Z",
+    "publishedAt": "2026-11-29T14:01:07Z",
     "meta": {
-      "points": 495,
-      "comments": 150
+      "points": 547,
+      "comments": 348
     },
-    "badges": [
-      "launch"
-    ],
+    "badges": [],
     "lang": "en",
     "also": [],
-    "category": "products",
-    "tags": [],
-    "score": 76,
-    "firstSeen": "2026-11-29T01:14:05.948Z"
+    "category": "models",
+    "tags": [
+      "google"
+    ],
+    "score": 79,
+    "firstSeen": "2026-11-29T22:39:32.135Z"
   },
   "highlights": [
     {
-      "id": "7e44fa4e8d4d",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "id": "319c1a171324",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "domain": "github.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50686688",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T22:12:15Z",
+      "publishedAt": "2026-11-29T10:46:31Z",
       "meta": {
-        "points": 358,
-        "comments": 168
+        "points": 560,
+        "comments": 287
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "github",
-      "tags": [],
-      "score": 73,
-      "firstSeen": "2026-11-29T01:14:05.948Z"
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "score": 78,
+      "firstSeen": "2026-11-29T13:17:55.901Z"
     },
     {
-      "id": "7441c59b5063",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "id": "60e7dd75a350",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
       "domain": "techcrunch.com",
       "source": "TechCrunch AI",
       "sourceKey": "rss",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
-      "tags": [
-        "anthropic"
-      ],
-      "score": 57,
-      "firstSeen": "2026-11-29T01:14:05.948Z"
+      "category": "founders",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-11-29T22:39:32.135Z"
     },
     {
-      "id": "7a8cc6af6d53",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "id": "bb44245f7f58",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
       "domain": "theverge.com",
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "industry",
       "tags": [
-        "coding"
+        "nvidia"
       ],
-      "score": 56,
-      "firstSeen": "2026-11-29T01:14:05.948Z"
+      "score": 59,
+      "firstSeen": "2026-11-29T22:39:32.135Z"
     }
   ],
   "sections": {
     "models": [
+      {
+        "id": "df7354f9899b",
+        "title": "Google account banned due to Gemini usage?",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "domain": "twitter.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50687973",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T14:01:07Z",
+        "meta": {
+          "points": 547,
+          "comments": 348
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 79,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
+        "id": "71c7aad5f1d4",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T17:45:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 56,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
       {
         "id": "7441c59b5063",
         "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -137,57 +189,56 @@
         "firstSeen": "2026-11-29T01:14:05.948Z"
       },
       {
-        "id": "71c7aad5f1d4",
-        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-        "domain": "simonwillison.net",
-        "source": "Simon Willison",
-        "sourceKey": "rss",
-        "sourceUrl": "https://simonwillison.net/atom/everything/",
-        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful…",
+        "id": "0af536c0cb67",
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114",
+        "domain": "twitter.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50685907",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-28T17:45:40.000Z",
-        "meta": {},
+        "publishedAt": "2026-11-29T08:00:29Z",
+        "meta": {
+          "points": 70,
+          "comments": 23
+        },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "image"
+          "anthropic",
+          "coding"
         ],
-        "score": 56,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
+        "score": 47,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
       }
     ],
     "products": [
       {
-        "id": "20aa1df59eca",
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com",
-        "domain": "tinysfo.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
-        "summary": "",
+        "id": "4193f290e672",
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-28T20:19:37Z",
-        "meta": {
-          "points": 495,
-          "comments": 150
-        },
-        "badges": [
-          "launch"
-        ],
+        "publishedAt": "2026-11-29T21:29:31.000Z",
+        "meta": {},
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 76,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
+        "score": 57,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
       },
       {
         "id": "7a8cc6af6d53",
@@ -214,6 +265,134 @@
         "firstSeen": "2026-11-29T01:14:05.948Z"
       },
       {
+        "id": "4672abbe3018",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo (Space)",
+        "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+        "summary": "Trending demo · gradio · 124 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T22:39:32.167Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "image"
+        ],
+        "score": 52,
+        "firstSeen": "2026-11-29T13:17:55.901Z"
+      },
+      {
+        "id": "20aa1df59eca",
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com",
+        "domain": "tinysfo.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50681616",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-28T20:19:37Z",
+        "meta": {
+          "points": 580,
+          "comments": 174
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 76,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "5beaf7e2b3dd",
+        "title": "Get a Cable Modem Go to Jail (1999)",
+        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "domain": "telecom.csail.mit.edu",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50686078",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T08:37:49Z",
+        "meta": {
+          "points": 183,
+          "comments": 82
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-11-29T13:17:55.901Z"
+      },
+      {
+        "id": "e32c8892af81",
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "domain": "pequalnp.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50687817",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T13:43:04Z",
+        "meta": {
+          "points": 91,
+          "comments": 87
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 54,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
+        "id": "5068eb5fa28f",
+        "title": "How the US Economy Works – an interactive map",
+        "url": "https://economy.fogpier.com",
+        "domain": "economy.fogpier.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50691676",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T20:16:21Z",
+        "meta": {
+          "points": 85,
+          "comments": 28
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
         "id": "da0dc6110f11",
         "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
         "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
@@ -238,30 +417,6 @@
         "firstSeen": "2026-11-29T01:14:05.948Z"
       },
       {
-        "id": "4672abbe3018",
-        "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo (Space)",
-        "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-        "domain": "huggingface.co",
-        "source": "Hugging Face",
-        "sourceKey": "huggingface",
-        "sourceUrl": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-        "summary": "Trending demo · gradio · 93 likes",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-29T13:17:55.943Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [
-          "image"
-        ],
-        "score": 50,
-        "firstSeen": "2026-11-29T13:17:55.901Z"
-      },
-      {
         "id": "6febf49b07c6",
         "title": "If AI takes every job who will buy things?",
         "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
@@ -275,8 +430,8 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T16:09:11Z",
         "meta": {
-          "points": 61,
-          "comments": 167
+          "points": 66,
+          "comments": 183
         },
         "badges": [],
         "lang": "en",
@@ -284,31 +439,6 @@
         "category": "products",
         "tags": [],
         "score": 53,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
-      },
-      {
-        "id": "48fb69aa51c9",
-        "title": "GTA 6 Graphics Rendering: What We Know So Far",
-        "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
-        "domain": "ben3d.ca",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50679288",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T16:35:03Z",
-        "meta": {
-          "points": 74,
-          "comments": 89
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 52,
         "firstSeen": "2026-11-29T01:14:05.948Z"
       },
       {
@@ -325,96 +455,70 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T18:57:47Z",
         "meta": {
-          "points": 80,
-          "comments": 63
+          "points": 184,
+          "comments": 112
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 52,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
-      },
-      {
-        "id": "5beaf7e2b3dd",
-        "title": "Get a Cable Modem Go to Jail (1999)",
-        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-        "domain": "telecom.csail.mit.edu",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50686078",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-29T08:37:49Z",
-        "meta": {
-          "points": 63,
-          "comments": 20
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 51,
-        "firstSeen": "2026-11-29T13:17:55.901Z"
-      },
-      {
-        "id": "f47ff65880f6",
-        "title": "Show HN: Archive95, an independent archive of the early web",
-        "url": "https://archive95.net",
-        "domain": "archive95.net",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50682132",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T21:17:51Z",
-        "meta": {
-          "points": 128,
-          "comments": 16
-        },
-        "badges": [
-          "launch"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 51,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
-      },
-      {
-        "id": "f342d7486353",
-        "title": "GTA VI writer behind female protagonist deletes X account after online hate",
-        "url": "https://cbc.ca/lite/story/9.7438910",
-        "domain": "cbc.ca",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50678898",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T15:55:42Z",
-        "meta": {
-          "points": 61,
-          "comments": 71
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 50,
+        "score": 53,
         "firstSeen": "2026-11-29T01:14:05.948Z"
       }
     ],
     "industry": [
+      {
+        "id": "bb44245f7f58",
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T21:43:48.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 59,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
+        "id": "00d9fb80f81b",
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "domain": "ailately.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50690625",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T18:28:11Z",
+        "meta": {
+          "points": 145,
+          "comments": 64
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 59,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
       {
         "id": "2dc2301cf149",
         "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
@@ -429,8 +533,8 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T20:10:36Z",
         "meta": {
-          "points": 70,
-          "comments": 16
+          "points": 74,
+          "comments": 18
         },
         "badges": [],
         "lang": "en",
@@ -463,33 +567,61 @@
         "tags": [],
         "score": 50,
         "firstSeen": "2026-11-29T01:14:05.948Z"
-      }
-    ],
-    "github": [
+      },
       {
-        "id": "7e44fa4e8d4d",
-        "title": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "domain": "github.com",
+        "id": "abb9f28457f6",
+        "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+        "url": "https://arxiv.org/abs/2611.27425",
+        "domain": "arxiv.org",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50689903",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-28T22:12:15Z",
+        "publishedAt": "2026-11-29T17:12:02Z",
         "meta": {
-          "points": 358,
-          "comments": 168
+          "points": 170,
+          "comments": 64
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 60,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "319c1a171324",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50686688",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T10:46:31Z",
+        "meta": {
+          "points": 560,
+          "comments": 287
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
-        "tags": [],
-        "score": 73,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
+        "tags": [
+          "google",
+          "agents"
+        ],
+        "score": 78,
+        "firstSeen": "2026-11-29T13:17:55.901Z"
       },
       {
         "id": "377bd9d0210d",
@@ -505,7 +637,7 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T22:02:02Z",
         "meta": {
-          "stars": 60,
+          "stars": 88,
           "language": "Python"
         },
         "badges": [
@@ -532,7 +664,7 @@
         "extraLinks": [],
         "publishedAt": "2026-11-27T12:19:13Z",
         "meta": {
-          "stars": 182,
+          "stars": 209,
           "language": "Go"
         },
         "badges": [
@@ -549,32 +681,81 @@
         "firstSeen": "2026-11-29T01:14:05.948Z"
       },
       {
-        "id": "319c1a171324",
-        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "id": "7e44fa4e8d4d",
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
         "domain": "github.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50686688",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50682659",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-29T10:46:31Z",
+        "publishedAt": "2026-11-28T22:12:15Z",
         "meta": {
-          "points": 162,
-          "comments": 55
+          "points": 387,
+          "comments": 225
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 73,
+        "firstSeen": "2026-11-29T01:14:05.948Z"
+      },
+      {
+        "id": "d3e1deb2f1e0",
+        "title": "Borland's DOS compilers, rebuilt from their own binaries",
+        "url": "https://github.com/abedegno/borland-reborn",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50687448",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T12:51:39Z",
+        "meta": {
+          "points": 180,
+          "comments": 75
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
+        "id": "1af241637b31",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50692564",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T21:46:02Z",
+        "meta": {
+          "points": 91,
+          "comments": 27
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
-          "google",
-          "agents"
+          "anthropic"
         ],
-        "score": 60,
-        "firstSeen": "2026-11-29T13:17:55.901Z"
+        "score": 55,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
       },
       {
         "id": "be5385e90aa3",
@@ -590,8 +771,8 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T14:09:39Z",
         "meta": {
-          "points": 132,
-          "comments": 93
+          "points": 142,
+          "comments": 95
         },
         "badges": [],
         "lang": "en",
@@ -615,8 +796,8 @@
         "extraLinks": [],
         "publishedAt": "2026-11-29T03:42:13Z",
         "meta": {
-          "points": 69,
-          "comments": 10
+          "points": 119,
+          "comments": 18
         },
         "badges": [],
         "lang": "en",
@@ -640,7 +821,7 @@
         "extraLinks": [],
         "publishedAt": "2026-11-28T22:39:20Z",
         "meta": {
-          "points": 85,
+          "points": 89,
           "comments": 14
         },
         "badges": [
@@ -667,8 +848,8 @@
         "extraLinks": [],
         "publishedAt": "2026-11-29T04:52:21Z",
         "meta": {
-          "points": 44,
-          "comments": 18
+          "points": 54,
+          "comments": 32
         },
         "badges": [
           "launch"
@@ -681,58 +862,55 @@
         ],
         "score": 48,
         "firstSeen": "2026-11-29T13:17:55.901Z"
-      },
-      {
-        "id": "6e6e4817f77e",
-        "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-        "url": "https://github.com/MVS-sysgen/sysgen",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50677302",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T13:17:39Z",
-        "meta": {
-          "points": 45,
-          "comments": 23
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 47,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
-      },
-      {
-        "id": "2f5f59e1256d",
-        "title": "Civet: TypeScript superset that favors more types and less typing",
-        "url": "https://github.com/DanielXMoore/Civet",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50672992",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T00:12:12Z",
-        "meta": {
-          "points": 64,
-          "comments": 43
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 43,
-        "firstSeen": "2026-11-29T01:14:05.948Z"
       }
     ],
-    "founders": []
+    "founders": [
+      {
+        "id": "60e7dd75a350",
+        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+        "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T21:54:57.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      },
+      {
+        "id": "bd47087ce50d",
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-29T15:36:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "funding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-11-29T22:39:32.135Z"
+      }
+    ]
   }
 }
