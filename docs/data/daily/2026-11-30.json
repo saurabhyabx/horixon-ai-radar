@@ -1,141 +1,280 @@
 {
   "date": "2026-11-30",
   "issue": 7,
-  "generatedAt": "2026-11-30T08:08:37.942Z",
+  "generatedAt": "2026-11-30T21:22:25.859Z",
   "stats": {
-    "stories": 27,
-    "sources": 6,
-    "firstParty": 0,
-    "readMinutes": 9
+    "stories": 89,
+    "sources": 17,
+    "firstParty": 12,
+    "readMinutes": 21
   },
   "lead": {
-    "id": "d29d74c6430c",
-    "title": "Claude and I found a dwarf planet candidate",
-    "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-    "domain": "joshuawolk.com",
+    "id": "ced071965c2e",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev",
+    "domain": "weights-as-code.pages.dev",
     "source": "Hacker News",
     "sourceKey": "hn",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50693649",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50699217",
     "summary": "",
     "why": "",
     "audience": "",
     "extraLinks": [],
-    "publishedAt": "2026-11-29T23:39:37Z",
+    "publishedAt": "2026-11-30T13:00:19Z",
     "meta": {
-      "points": 322,
-      "comments": 134
+      "points": 431,
+      "comments": 144
     },
     "badges": [],
     "lang": "en",
     "also": [],
     "category": "models",
     "tags": [
-      "anthropic"
+      "google",
+      "coding"
     ],
-    "score": 72,
-    "firstSeen": "2026-11-30T08:08:34.432Z"
+    "score": 80,
+    "firstSeen": "2026-11-30T21:22:19.928Z"
   },
   "highlights": [
     {
-      "id": "bff1c51cc215",
-      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "domain": "videocardz.com",
+      "id": "bb62c582697b",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "domain": "github.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50694304",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50698903",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T00:53:27Z",
+      "publishedAt": "2026-11-30T12:24:47Z",
       "meta": {
-        "points": 162,
-        "comments": 83
+        "points": 695,
+        "comments": 370
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "github",
       "tags": [
-        "nvidia"
+        "nvidia",
+        "open-source"
       ],
-      "score": 59,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
+      "score": 79,
+      "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "2cb265dc8cfa",
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
-      "domain": "wired.com",
-      "source": "Wired AI",
+      "id": "ab032c4e5037",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
       "meta": {},
-      "badges": [],
+      "badges": [
+        "first-party"
+      ],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
+      "tags": [
+        "open-source"
+      ],
+      "score": 64,
+      "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "712dc397109b",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
+      "id": "bfe2889e22df",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
       "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the…",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
       "meta": {},
-      "badges": [],
+      "badges": [
+        "first-party"
+      ],
       "lang": "en",
       "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
+      "category": "models",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "score": 63,
+      "firstSeen": "2026-11-30T21:22:19.928Z"
     }
   ],
   "sections": {
     "models": [
       {
-        "id": "d29d74c6430c",
-        "title": "Claude and I found a dwarf planet candidate",
-        "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "domain": "joshuawolk.com",
+        "id": "ced071965c2e",
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev",
+        "domain": "weights-as-code.pages.dev",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50693649",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50699217",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-29T23:39:37Z",
+        "publishedAt": "2026-11-30T13:00:19Z",
         "meta": {
-          "points": 322,
-          "comments": 134
+          "points": 431,
+          "comments": 144
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "anthropic"
+          "google",
+          "coding"
         ],
-        "score": 72,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
+        "score": 80,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "ab032c4e5037",
+        "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+        "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T18:55:54.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "open-source"
+        ],
+        "score": 64,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "bfe2889e22df",
+        "title": "How agents are reshaping software engineering",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T17:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google",
+          "agents"
+        ],
+        "score": 63,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "4dbb5820bd85",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T16:17:39.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 63,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "edc6d3799d60",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T15:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 61,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "7d9b2122caf5",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T15:10:01.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 61,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
       },
       {
         "id": "2cb265dc8cfa",
@@ -160,60 +299,202 @@
         "firstSeen": "2026-11-30T08:08:34.432Z"
       },
       {
-        "id": "7ad943940759",
-        "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-        "url": "https://wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
-        "domain": "wired.com",
-        "source": "Wired AI",
+        "id": "c8cabeee555b",
+        "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+        "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
         "sourceKey": "rss",
-        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-30T07:00:00.000Z",
+        "publishedAt": "2026-11-30T20:09:28.000Z",
         "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "openai",
-          "anthropic",
-          "coding"
+          "openai"
         ],
         "score": 57,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
+        "firstSeen": "2026-11-30T21:22:19.928Z"
       },
       {
-        "id": "be13ad7d6685",
-        "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
-        "url": "https://twitter.com/edandersen/status/2127012038471987306",
-        "domain": "twitter.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50691211",
-        "summary": "",
+        "id": "eee9eda9b8f7",
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "url": "https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining…",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-29T19:27:42Z",
-        "meta": {
-          "points": 47,
-          "comments": 5
-        },
+        "publishedAt": "2026-11-30T19:14:07.000Z",
+        "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "google"
+          "openai"
         ],
-        "score": 46,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
+        "score": 57,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "eed62689a4a9",
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T17:22:08.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 56,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
       }
     ],
     "products": [
+      {
+        "id": "7d2ca2b8649f",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "domain": "github.blog",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T17:30:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "microsoft",
+          "agents",
+          "coding"
+        ],
+        "score": 63,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "56ed04547c65",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai",
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "75b8ecfe3cd0",
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T20:13:36.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "3f01dd2ef14a",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T18:19:07.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "634c2ce0d7b8",
+        "title": "Here’s what you need to know about AI’s potential threat to encryption",
+        "url": "https://technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T16:40:30.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
       {
         "id": "bac68c4c09ff",
         "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -239,6 +520,32 @@
         "firstSeen": "2026-11-30T08:08:34.432Z"
       },
       {
+        "id": "42e75c4eeacc",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
         "id": "845006a01a25",
         "title": "sqlite-utils 4.2.2",
         "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
@@ -261,33 +568,182 @@
         "firstSeen": "2026-11-30T08:08:34.432Z"
       },
       {
-        "id": "74464e8cfc53",
-        "title": "The state of Rust allocators in 2026: stabilised",
-        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised",
-        "domain": "cetra3.github.io",
+        "id": "2dbd708d310e",
+        "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+        "url": "https://news.ycombinator.com/item?id=50697631",
+        "domain": "news.ycombinator.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50676130",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50697631",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-28T09:42:09Z",
+        "publishedAt": "2026-11-30T09:28:41Z",
         "meta": {
-          "points": 58,
-          "comments": 10
+          "points": 672,
+          "comments": 221
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 33,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
+        "score": 78,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "e357eaaae9c8",
+        "title": "We Must Pace the Frontier, Part 2",
+        "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "domain": "darioamodei.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50699609",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T13:35:52Z",
+        "meta": {
+          "points": 232,
+          "comments": 402
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 75,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
       }
     ],
-    "industry": [],
+    "industry": [
+      {
+        "id": "5e96a7c73730",
+        "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+        "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T21:17:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "openai",
+          "anthropic"
+        ],
+        "score": 59,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "7a2db1dc5a6c",
+        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "url": "https://theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T15:15:41.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "openai",
+          "anthropic",
+          "meta"
+        ],
+        "score": 54,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "b9f86688f0e4",
+        "title": "Google backtracks on controversial AI training policy",
+        "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T16:44:41.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "google"
+        ],
+        "score": 53,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      }
+    ],
     "research": [
+      {
+        "id": "379be78e89ac",
+        "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+        "url": "https://wired.com/story/anthropic-lattice-post-quantum-encryption-research",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T18:02:03.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 58,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "177193510e3d",
+        "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+        "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T18:51:36.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "google"
+        ],
+        "score": 58,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
       {
         "id": "712dc397109b",
         "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
@@ -475,79 +931,84 @@
         ],
         "score": 53,
         "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "4239eaa5a77e",
-        "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-        "url": "https://arxiv.org/abs/2611.35158",
-        "domain": "arxiv.org",
-        "source": "arXiv cs.AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-        "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T05:00:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [],
-        "score": 52,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "e79d4f6a6650",
-        "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
-        "url": "https://arxiv.org/abs/2611.35153",
-        "domain": "arxiv.org",
-        "source": "arXiv cs.CL",
-        "sourceKey": "rss",
-        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-        "summary": "arXiv:2611.35153v1 Announce Type: new Abstract: Integrating Differential Privacy (DP) into text privatization has been bolstered by leveraging generative models for private text generation. However, the inherent requirement of DP for noise injection presents problems for coherent text outputs. Grounded in the…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T05:00:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [],
-        "score": 52,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
       }
     ],
     "github": [
       {
-        "id": "bff1c51cc215",
-        "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-        "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-        "domain": "videocardz.com",
+        "id": "bb62c582697b",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "domain": "github.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50694304",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50698903",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-30T00:53:27Z",
+        "publishedAt": "2026-11-30T12:24:47Z",
         "meta": {
-          "points": 162,
-          "comments": 83
+          "points": 695,
+          "comments": 370
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
-          "nvidia"
+          "nvidia",
+          "open-source"
         ],
+        "score": 79,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "108c94cd988f",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "domain": "github.blog",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T16:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "open-source"
+        ],
+        "score": 61,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "408cb429bd67",
+        "title": "The College Board says SAT test taker data was breached with help from AI",
+        "url": "https://theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T20:32:52.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
         "score": 59,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
+        "firstSeen": "2026-11-30T21:22:19.928Z"
       },
       {
         "id": "18bc85039c94",
@@ -578,19 +1039,19 @@
       },
       {
         "id": "31ce599b8c3b",
-        "title": "closure5573/facefusion-fp8 — FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portab",
+        "title": "closure5573/facefusion-fp8 — FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion",
         "url": "https://github.com/closure5573/facefusion-fp8",
         "domain": "github.com",
         "source": "GitHub",
         "sourceKey": "github",
         "sourceUrl": "https://github.com/closure5573/facefusion-fp8",
-        "summary": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8).",
+        "summary": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
         "why": "",
         "audience": "",
         "extraLinks": [],
         "publishedAt": "2026-11-30T03:33:24Z",
         "meta": {
-          "stars": 405,
+          "stars": 334,
           "language": "Python"
         },
         "badges": [
@@ -604,183 +1065,82 @@
         "firstSeen": "2026-11-30T08:08:34.432Z"
       },
       {
-        "id": "e37fd6613b9c",
-        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
-        "url": "https://github.com/oxydizer/rediwm",
-        "domain": "github.com",
+        "id": "bff1c51cc215",
+        "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+        "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+        "domain": "videocardz.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50693390",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50694304",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-11-29T23:12:16Z",
+        "publishedAt": "2026-11-30T00:53:27Z",
         "meta": {
-          "points": 65,
-          "comments": 29
+          "points": 273,
+          "comments": 233
         },
-        "badges": [
-          "launch"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 50,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "30b1e5266840",
-        "title": "seleniumartifact/t2i-fp8 — T2I — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebU",
-        "url": "https://github.com/seleniumartifact/t2i-fp8",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/seleniumartifact/t2i-fp8",
-        "summary": "T2I — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.1).",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T03:57:02Z",
-        "meta": {
-          "stars": 328,
-          "language": "Python"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 50,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "1a4137f13d9b",
-        "title": "itsthecsguy/ratchet — Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules a",
-        "url": "https://github.com/itsthecsguy/ratchet",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/itsthecsguy/ratchet",
-        "summary": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-28T03:22:29Z",
-        "meta": {
-          "stars": 138,
-          "language": "Rust"
-        },
-        "badges": [
-          "open-source"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
-          "anthropic",
-          "agents",
-          "coding"
+          "nvidia"
         ],
-        "score": 26,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "c42ae781d050",
-        "title": "lumtekvn/lumreels — Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with",
-        "url": "https://github.com/lumtekvn/lumreels",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/lumtekvn/lumreels",
-        "summary": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-27T17:34:40Z",
-        "meta": {
-          "stars": 143,
-          "language": "Python"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "agents",
-          "mcp",
-          "video",
-          "voice"
-        ],
-        "score": 22,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "e9c2bf36ed91",
-        "title": "skillland-io/skills — Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Co",
-        "url": "https://github.com/skillland-io/skills",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/skillland-io/skills",
-        "summary": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-25T18:26:37Z",
-        "meta": {
-          "stars": 156,
-          "language": null
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "anthropic",
-          "agents"
-        ],
-        "score": 19,
-        "firstSeen": "2026-11-30T08:08:34.432Z"
-      },
-      {
-        "id": "e470ca3f8539",
-        "title": "lifan-builds/poe2brain — Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2",
-        "url": "https://github.com/lifan-builds/poe2brain",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/lifan-builds/poe2brain",
-        "summary": "Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-25T19:34:41Z",
-        "meta": {
-          "stars": 132,
-          "language": "Python"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "agents",
-          "mcp"
-        ],
-        "score": 18,
+        "score": 67,
         "firstSeen": "2026-11-30T08:08:34.432Z"
       }
     ],
-    "founders": []
+    "founders": [
+      {
+        "id": "e1c113cf7eac",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      },
+      {
+        "id": "b627dad8f3a7",
+        "title": "Greater Zurich: A frontier lab for physical AI",
+        "url": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-11-30T13:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "funding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-11-30T21:22:19.928Z"
+      }
+    ]
   }
 }
