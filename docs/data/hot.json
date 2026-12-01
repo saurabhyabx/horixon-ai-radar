@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:22:19.928Z",
+  "generatedAt": "2026-12-01T15:58:38.457Z",
   "items": [
     {
       "id": "ced071965c2e",
@@ -15,8 +15,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-30T13:00:19Z",
       "meta": {
-        "points": 431,
-        "comments": 144
+        "points": 517,
+        "comments": 178
       },
       "badges": [],
       "lang": "en",
@@ -43,8 +43,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-30T12:24:47Z",
       "meta": {
-        "points": 695,
-        "comments": 370
+        "points": 909,
+        "comments": 451
       },
       "badges": [],
       "lang": "en",
@@ -71,8 +71,8 @@
       "extraLinks": [],
       "publishedAt": "2026-11-30T12:09:28Z",
       "meta": {
-        "points": 1002,
-        "comments": 332
+        "points": 1085,
+        "comments": 369
       },
       "badges": [],
       "lang": "en",
@@ -83,6 +83,56 @@
       ],
       "score": 79,
       "firstSeen": "2026-11-30T21:22:19.928Z"
+    },
+    {
+      "id": "8ce253a3f85c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 65,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 64,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
     },
     {
       "id": "ab032c4e5037",
@@ -109,6 +159,57 @@
       ],
       "score": 64,
       "firstSeen": "2026-11-30T21:22:19.928Z"
+    },
+    {
+      "id": "2f6c5d38d7db",
+      "title": "baidu/Unlimited-SVG (model)",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
+      "summary": "image-text-to-text · transformers · 580 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:58:38.485Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "bcda3dbe0348",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T10:00:52.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "nvidia",
+        "open-source"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
     },
     {
       "id": "bfe2889e22df",
@@ -197,11 +298,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "summary": "image-to-image · diffusers · 506 likes",
+      "summary": "image-to-image · diffusers · 553 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T21:22:19.960Z",
+      "publishedAt": "2026-12-01T15:58:38.485Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -221,11 +322,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "summary": "text-generation · gguf · 484 likes",
+      "summary": "text-generation · gguf · 502 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T21:22:19.960Z",
+      "publishedAt": "2026-12-01T15:58:38.485Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -236,29 +337,32 @@
       "firstSeen": "2026-11-27T13:48:22.457Z"
     },
     {
-      "id": "06c468d10ca7",
-      "title": "nvidia/Nemotron-Labs-Image-30B-A3B (model)",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "summary": "text-to-image · transformers · 504 likes",
+      "id": "d1e5c84e59e9",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T21:22:19.960Z",
+      "publishedAt": "2026-12-01T10:00:47.000Z",
       "meta": {},
-      "badges": [],
+      "badges": [
+        "first-party"
+      ],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "products",
       "tags": [
         "nvidia",
-        "image"
+        "agents",
+        "coding"
       ],
-      "score": 63,
-      "firstSeen": "2026-11-26T13:50:33.325Z"
+      "score": 61,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
     },
     {
       "id": "edc6d3799d60",
@@ -287,30 +391,6 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "7d9b2122caf5",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T15:10:01.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 61,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
       "id": "108c94cd988f",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
@@ -335,6 +415,102 @@
       ],
       "score": 61,
       "firstSeen": "2026-11-30T21:22:19.928Z"
+    },
+    {
+      "id": "980f5a534700",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T10:00:31.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 60,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "88f88b2961c6",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:10:22.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "24249f769a7c",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his relationship with the…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:21:28.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "68f08b273e03",
+      "title": "Building the next cognitive network",
+      "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "domain": "technologyreview.com",
+      "source": "MIT Technology Review AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
     },
     {
       "id": "56ed04547c65",
@@ -435,30 +611,6 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "39c5aa0c0843",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T13:56:10.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
       "id": "2cb265dc8cfa",
       "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
       "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
@@ -527,6 +679,30 @@
       "firstSeen": "2026-11-29T22:39:32.135Z"
     },
     {
+      "id": "67ff59e61eb0",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "url": "https://wired.com/story/youtube-year-end-recaps-generative-ai",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
       "id": "3f01dd2ef14a",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
@@ -570,174 +746,6 @@
         "anthropic"
       ],
       "score": 58,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
-      "id": "177193510e3d",
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T18:51:36.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "google"
-      ],
-      "score": 58,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
-      "id": "712dc397109b",
-      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-      "url": "https://arxiv.org/abs/2611.35062",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
-    },
-    {
-      "id": "e738ce8fe022",
-      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
-      "url": "https://arxiv.org/abs/2611.34956",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2611.34956v1 Announce Type: new Abstract: Metacognition is crucial for self-directed second language acquisition, yet fostering it remains challenging for intermediate learners. Explainable Artificial Intelligence (AI), such as ChatGPT, offers a novel approach by providing transparent feedback, potentially…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "openai"
-      ],
-      "score": 58,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
-    },
-    {
-      "id": "c8cabeee555b",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T20:09:28.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 57,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
-      "id": "eee9eda9b8f7",
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "url": "https://theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T19:14:07.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 57,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
-    },
-    {
-      "id": "7ad943940759",
-      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "url": "https://wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T07:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "anthropic",
-        "coding"
-      ],
-      "score": 57,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
-    },
-    {
-      "id": "eed62689a4a9",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "domain": "arstechnica.com",
-      "source": "Ars Technica AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://arstechnica.com/ai/feed/",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T17:22:08.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "anthropic"
-      ],
-      "score": 56,
       "firstSeen": "2026-11-30T21:22:19.928Z"
     }
   ]
