@@ -1,78 +1,72 @@
 {
-  "generatedAt": "2026-12-01T15:58:38.457Z",
+  "generatedAt": "2026-12-02T13:51:11.156Z",
   "items": [
     {
-      "id": "ced071965c2e",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev",
-      "domain": "weights-as-code.pages.dev",
+      "id": "00d0ad161b5f",
+      "title": "Hetzner Inference API",
+      "url": "https://hetzner.com/ai/inference-api",
+      "domain": "hetzner.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50699217",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50712416",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T13:00:19Z",
+      "publishedAt": "2026-12-01T08:51:47Z",
       "meta": {
-        "points": 517,
-        "comments": 178
+        "points": 549,
+        "comments": 187
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [
-        "google",
-        "coding"
-      ],
-      "score": 80,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
+      "tags": [],
+      "score": 78,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
     },
     {
-      "id": "bb62c582697b",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "domain": "github.com",
+      "id": "0540a5a85398",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://crowdgpt.net",
+      "domain": "crowdgpt.net",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50698903",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50705136",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T12:24:47Z",
+      "publishedAt": "2026-11-30T19:48:01Z",
       "meta": {
-        "points": 909,
-        "comments": 451
+        "points": 593,
+        "comments": 240
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [
-        "nvidia",
-        "open-source"
-      ],
-      "score": 79,
+      "category": "models",
+      "tags": [],
+      "score": 75,
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "a4f0bd60150e",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-      "domain": "reddit.com",
+      "id": "61444d911f5b",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "domain": "requesty.ai",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50698797",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50717029",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T12:09:28Z",
+      "publishedAt": "2026-12-01T16:27:59Z",
       "meta": {
-        "points": 1085,
-        "comments": 369
+        "points": 423,
+        "comments": 187
       },
       "badges": [],
       "lang": "en",
@@ -81,8 +75,8 @@
       "tags": [
         "anthropic"
       ],
-      "score": 79,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
+      "score": 74,
+      "firstSeen": "2026-12-02T13:51:11.156Z"
     },
     {
       "id": "8ce253a3f85c",
@@ -161,6 +155,28 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
+      "id": "888da600537d",
+      "title": "Amazon-FMR/Ergo (model)",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/Amazon-FMR/Ergo",
+      "summary": "text-generation · transformers · 1181 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-02T13:51:11.198Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-12-02T13:51:11.156Z"
+    },
+    {
       "id": "2f6c5d38d7db",
       "title": "baidu/Unlimited-SVG (model)",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
@@ -168,11 +184,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
-      "summary": "image-text-to-text · transformers · 580 likes",
+      "summary": "image-text-to-text · transformers · 1106 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-01T15:58:38.485Z",
+      "publishedAt": "2026-12-02T13:51:11.198Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -207,6 +223,30 @@
       "tags": [
         "nvidia",
         "open-source"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-01T15:58:38.457Z"
+    },
+    {
+      "id": "d5c944aa7ac9",
+      "title": "ibm-granite/granite-docling-v2-2b (model)",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "summary": "image-text-to-text · transformers · 272 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-02T13:51:11.198Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
       ],
       "score": 63,
       "firstSeen": "2026-12-01T15:58:38.457Z"
@@ -291,52 +331,6 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "3edc0087da83",
-      "title": "kandinskylab/Kandinsky-ImageSR-2.0 (model)",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "summary": "image-to-image · diffusers · 553 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-01T15:58:38.485Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-11-28T00:01:48.672Z"
-    },
-    {
-      "id": "74c0c0ba388d",
-      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (model)",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "summary": "text-generation · gguf · 502 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-01T15:58:38.485Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 63,
-      "firstSeen": "2026-11-27T13:48:22.457Z"
-    },
-    {
       "id": "d1e5c84e59e9",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
       "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
@@ -417,30 +411,52 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "980f5a534700",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research",
+      "id": "91fae2cb0a63",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
       "domain": "blogs.nvidia.com",
       "source": "NVIDIA Blog",
       "sourceKey": "rss",
       "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to…",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-01T10:00:31.000Z",
+      "publishedAt": "2026-12-02T01:19:00.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "research",
+      "category": "industry",
       "tags": [
         "nvidia"
       ],
       "score": 60,
-      "firstSeen": "2026-12-01T15:58:38.457Z"
+      "firstSeen": "2026-12-02T13:51:11.156Z"
+    },
+    {
+      "id": "3850b202bdb8",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-02T13:01:50.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-02T13:51:11.156Z"
     },
     {
       "id": "88f88b2961c6",
@@ -474,7 +490,7 @@
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security concerns posed by his relationship with the…",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former…",
       "why": "",
       "audience": "",
       "extraLinks": [],
@@ -511,33 +527,6 @@
       "tags": [],
       "score": 59,
       "firstSeen": "2026-12-01T15:58:38.457Z"
-    },
-    {
-      "id": "56ed04547c65",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai",
-        "agents"
-      ],
-      "score": 59,
-      "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
       "id": "5e96a7c73730",
@@ -611,72 +600,50 @@
       "firstSeen": "2026-11-30T21:22:19.928Z"
     },
     {
-      "id": "2cb265dc8cfa",
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "url": "https://wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "id": "ad4a2532d7bd",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode,…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-02T12:27:57.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "google"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-02T13:51:11.156Z"
+    },
+    {
+      "id": "a78584fe2486",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "url": "https://wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
       "domain": "wired.com",
       "source": "Wired AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "publishedAt": "2026-12-02T11:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [],
-      "score": 59,
-      "firstSeen": "2026-11-30T08:08:34.432Z"
-    },
-    {
-      "id": "60e7dd75a350",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-29T21:54:57.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "founders",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-11-29T22:39:32.135Z"
-    },
-    {
-      "id": "bb44245f7f58",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-11-29T21:43:48.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "nvidia"
-      ],
-      "score": 59,
-      "firstSeen": "2026-11-29T22:39:32.135Z"
+      "score": 58,
+      "firstSeen": "2026-12-02T13:51:11.156Z"
     },
     {
       "id": "67ff59e61eb0",
@@ -744,6 +711,30 @@
       "category": "research",
       "tags": [
         "anthropic"
+      ],
+      "score": 58,
+      "firstSeen": "2026-11-30T21:22:19.928Z"
+    },
+    {
+      "id": "177193510e3d",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "google"
       ],
       "score": 58,
       "firstSeen": "2026-11-30T21:22:19.928Z"
