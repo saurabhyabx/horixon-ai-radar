@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-02T13:51:11.156Z",
+  "updatedAt": "2026-12-03T18:07:32.167Z",
   "items": [
+    {
+      "id": "dd8a18a033fe",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "link": "https://ai-killchain.airwars.org",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 79,
+      "sentAt": "2026-12-03T18:07:32.167Z",
+      "channels": []
+    },
+    {
+      "id": "902bface9520",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 74,
+      "sentAt": "2026-12-03T18:07:32.167Z",
+      "channels": []
+    },
+    {
+      "id": "d98472028de2",
+      "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
+      "url": "https://github.com/wrong-nebula/forma",
+      "link": "https://github.com/wrong-nebula/forma",
+      "why": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "source": "GitHub",
+      "category": "github",
+      "score": 71,
+      "sentAt": "2026-12-03T18:07:32.167Z",
+      "channels": []
+    },
+    {
+      "id": "8c9d6e96813e",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+      "why": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "source": "Google AI Blog",
+      "category": "products",
+      "score": 65,
+      "sentAt": "2026-12-03T18:07:32.167Z",
+      "channels": []
+    },
+    {
+      "id": "1ae9b4efe7bd",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+      "why": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster…",
+      "source": "NVIDIA Blog",
+      "category": "industry",
+      "score": 65,
+      "sentAt": "2026-12-03T18:07:32.167Z",
+      "channels": []
+    },
     {
       "id": "61444d911f5b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
