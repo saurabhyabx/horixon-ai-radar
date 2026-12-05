@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:37:42.061Z",
+  "generatedAt": "2026-12-05T17:09:34.813Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 4546 likes",
+      "summary": "image-text-to-text · transformers · 4949 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T07:37:42.135Z",
+      "publishedAt": "2026-12-05T17:09:34.878Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -44,8 +44,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-04T16:00:11Z",
       "meta": {
-        "points": 859,
-        "comments": 596
+        "points": 965,
+        "comments": 649
       },
       "badges": [],
       "lang": "en",
@@ -69,8 +69,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-05T00:32:42Z",
       "meta": {
-        "points": 482,
-        "comments": 204
+        "points": 756,
+        "comments": 384
       },
       "badges": [],
       "lang": "en",
@@ -96,8 +96,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-04T13:35:38Z",
       "meta": {
-        "points": 589,
-        "comments": 328
+        "points": 609,
+        "comments": 343
       },
       "badges": [],
       "lang": "en",
@@ -159,30 +159,6 @@
         "nvidia"
       ],
       "score": 65,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
-    },
-    {
-      "id": "c794660dc50f",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T15:55:32.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 64,
       "firstSeen": "2026-12-03T18:07:32.167Z"
     },
     {
@@ -262,6 +238,31 @@
       "firstSeen": "2026-12-04T20:44:53.602Z"
     },
     {
+      "id": "32db6589726b",
+      "title": "google/medgemma-2-26B-A4B-it (model)",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "summary": "image-text-to-text · transformers · 319 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T17:09:34.878Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "google",
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-04T20:44:53.602Z"
+    },
+    {
       "id": "addad6b83a84",
       "title": "unsloth/Qwen4-35B-A3B-GGUF (model)",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
@@ -269,11 +270,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "summary": "image-text-to-text · 1522 likes",
+      "summary": "image-text-to-text · 1701 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T07:37:42.135Z",
+      "publishedAt": "2026-12-05T17:09:34.878Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -284,85 +285,6 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "d34514a482ec",
-      "title": "google/cellgemma-e4b (model)",
-      "url": "https://huggingface.co/google/cellgemma-e4b",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/google/cellgemma-e4b",
-      "summary": "text-generation · transformers · 528 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T07:37:42.135Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "google"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
-    },
-    {
-      "id": "cf4c73d79350",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai",
-        "coding"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
-    },
-    {
-      "id": "089844061e01",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T16:00:33.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "nvidia",
-        "agents",
-        "coding"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
     },
     {
       "id": "dbb2285f26a4",
@@ -415,6 +337,30 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
+      "id": "7a8762607f96",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
+    },
+    {
       "id": "75242ab176a8",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls",
@@ -460,6 +406,32 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-04T20:44:53.602Z"
+    },
+    {
+      "id": "cf0ab3901613",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-03T23:41:53.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
       "id": "c3c4b3b0cd85",
@@ -509,6 +481,28 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-03T18:07:32.167Z"
+    },
+    {
+      "id": "eb0fa7118555",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
     },
     {
       "id": "c7f27c3cd858",
@@ -633,6 +627,30 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
+      "id": "46dcd412a3bf",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "voice"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
+    },
+    {
       "id": "a44dfd924a6c",
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
       "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
@@ -724,28 +742,6 @@
       "tags": [
         "agents"
       ],
-      "score": 57,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "32d906247a97",
-      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
-      "url": "https://arxiv.org/abs/2612.04365",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.04365v1 Announce Type: new Abstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether data at the opposite extreme also helps, a corpus of multi-hop deduction…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
       "score": 57,
       "firstSeen": "2026-12-04T10:15:37.586Z"
     }

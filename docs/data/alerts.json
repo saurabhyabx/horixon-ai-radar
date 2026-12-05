@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-05T07:37:42.061Z",
+  "updatedAt": "2026-12-05T17:09:34.813Z",
   "items": [
+    {
+      "id": "977b13d55e77",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 73,
+      "sentAt": "2026-12-05T17:09:34.813Z",
+      "channels": []
+    },
+    {
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 68,
+      "sentAt": "2026-12-05T17:09:34.813Z",
+      "channels": []
+    },
+    {
+      "id": "69b4ed6979d8",
+      "title": "openbmb/MiniCPM5-15B-A2.5B (model)",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "why": "text-generation · transformers · 704 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 60,
+      "sentAt": "2026-12-05T17:09:34.813Z",
+      "channels": []
+    },
+    {
+      "id": "7d5f5749e8da",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 68,
+      "sentAt": "2026-12-05T17:09:34.813Z",
+      "channels": []
+    },
+    {
+      "id": "475303b217d4",
+      "title": "Got PQC?",
+      "url": "https://gotpqc.com",
+      "link": "https://gotpqc.com",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 68,
+      "sentAt": "2026-12-05T17:09:34.813Z",
+      "channels": []
+    },
     {
       "id": "2ced144ca303",
       "title": "My OpenAI Dot made a discovery without me asking",

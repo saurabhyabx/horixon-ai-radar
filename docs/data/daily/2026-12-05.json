@@ -1,12 +1,12 @@
 {
   "date": "2026-12-05",
   "issue": 12,
-  "generatedAt": "2026-12-05T07:37:44.389Z",
+  "generatedAt": "2026-12-05T17:09:37.159Z",
   "stats": {
-    "stories": 28,
-    "sources": 6,
+    "stories": 39,
+    "sources": 9,
     "firstParty": 1,
-    "readMinutes": 10
+    "readMinutes": 14
   },
   "lead": {
     "id": "2ced144ca303",
@@ -22,8 +22,8 @@
     "extraLinks": [],
     "publishedAt": "2026-12-05T00:32:42Z",
     "meta": {
-      "points": 482,
-      "comments": 204
+      "points": 756,
+      "comments": 384
     },
     "badges": [],
     "lang": "en",
@@ -37,80 +37,153 @@
   },
   "highlights": [
     {
-      "id": "7d5f5749e8da",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "domain": "sethmlarson.dev",
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "domain": "github.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50767789",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50772977",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-04T22:28:51Z",
+      "publishedAt": "2026-12-05T12:51:07Z",
       "meta": {
-        "points": 226,
-        "comments": 91
+        "points": 251,
+        "comments": 119
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "github",
       "tags": [],
-      "score": 63,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
+      "score": 68,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
     },
     {
-      "id": "c7f27c3cd858",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
+      "id": "7a8762607f96",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us…",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
+    },
+    {
+      "id": "eb0fa7118555",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
       "tags": [],
       "score": 58,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
-    },
-    {
-      "id": "a44dfd924a6c",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "December 4, 2026 — Is this loss?",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T02:53:58.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai",
-        "anthropic"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
+      "firstSeen": "2026-12-05T17:09:34.813Z"
     }
   ],
   "sections": {
     "models": [
+      {
+        "id": "eb0fa7118555",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "url": "https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T15:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
+      {
+        "id": "bcd077b20f26",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "domain": "andonlabs.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50769052",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T01:02:50Z",
+        "meta": {
+          "points": 224,
+          "comments": 156
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 62,
+        "firstSeen": "2026-12-05T07:37:42.061Z"
+      },
+      {
+        "id": "dd698acc72be",
+        "title": "Claude refuses to share information on Dario Amodei's wife",
+        "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+        "domain": "reddit.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50773686",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T14:04:26Z",
+        "meta": {
+          "points": 132,
+          "comments": 67
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
       {
         "id": "c41741ad761b",
         "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -136,31 +209,6 @@
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
-        "id": "bcd077b20f26",
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "domain": "andonlabs.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50769052",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T01:02:50Z",
-        "meta": {
-          "points": 64,
-          "comments": 48
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [],
-        "score": 52,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
         "id": "1630ce80ae49",
         "title": "Minimax M4 Benchmarks on Artificial Analysis",
         "url": "https://artificialanalysis.ai/models/minimax-m4",
@@ -174,8 +222,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-04T20:35:27Z",
         "meta": {
-          "points": 58,
-          "comments": 29
+          "points": 73,
+          "comments": 33
         },
         "badges": [],
         "lang": "en",
@@ -201,8 +249,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T00:32:42Z",
         "meta": {
-          "points": 482,
-          "comments": 204
+          "points": 756,
+          "comments": 384
         },
         "badges": [],
         "lang": "en",
@@ -212,31 +260,6 @@
           "openai"
         ],
         "score": 80,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "7d5f5749e8da",
-        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-        "domain": "sethmlarson.dev",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50767789",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-04T22:28:51Z",
-        "meta": {
-          "points": 226,
-          "comments": 91
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 63,
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
@@ -260,6 +283,30 @@
         "tags": [],
         "score": 58,
         "firstSeen": "2026-12-05T07:37:42.061Z"
+      },
+      {
+        "id": "46dcd412a3bf",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+        "url": "https://wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "voice"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
       },
       {
         "id": "a44dfd924a6c",
@@ -311,6 +358,103 @@
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
+        "id": "70059c2097b8",
+        "title": "traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora (Space)",
+        "url": "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora",
+        "summary": "Trending demo · gradio · 138 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T17:09:34.878Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 48,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
+      {
+        "id": "7d5f5749e8da",
+        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "domain": "sethmlarson.dev",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50767789",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-04T22:28:51Z",
+        "meta": {
+          "points": 332,
+          "comments": 117
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 68,
+        "firstSeen": "2026-12-05T07:37:42.061Z"
+      },
+      {
+        "id": "25d5d3cfc24c",
+        "title": "FreeHand",
+        "url": "https://microsoft.github.io/FreeHand",
+        "domain": "microsoft.github.io",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50770612",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T05:29:40Z",
+        "meta": {
+          "points": 238,
+          "comments": 108
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 63,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
+      {
+        "id": "37ebf8398fe3",
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+        "domain": "nordlenord.github.io",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50770294",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T04:34:53Z",
+        "meta": {
+          "points": 181,
+          "comments": 72
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-05T07:37:42.061Z"
+      },
+      {
         "id": "c7b309ef481b",
         "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
         "url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
@@ -334,109 +478,33 @@
         ],
         "score": 53,
         "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "37ebf8398fe3",
-        "title": "What broke when I enabled PQC for Git and SSH",
-        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-        "domain": "nordlenord.github.io",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50770294",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T04:34:53Z",
-        "meta": {
-          "points": 66,
-          "comments": 18
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 52,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "c86c17178067",
-        "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
-        "url": "https://ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
-        "domain": "ubs.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50770069",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T03:53:54Z",
-        "meta": {
-          "points": 41,
-          "comments": 54
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 51,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "9f333241f43e",
-        "title": "Who is accountable for the acts of AI systems?",
-        "url": "https://harvardmagazine.com/ai/ai-legal-responsibility",
-        "domain": "harvardmagazine.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50765531",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-04T19:20:57Z",
-        "meta": {
-          "points": 50,
-          "comments": 66
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 49,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "ac1eb5aa46f1",
-        "title": "Post-Quantum GitHub SSH",
-        "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
-        "domain": "bauer.codes",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50767154",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-04T21:29:43Z",
-        "meta": {
-          "points": 51,
-          "comments": 24
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 48,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
       }
     ],
     "industry": [
+      {
+        "id": "7a8762607f96",
+        "title": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T16:45:11.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
       {
         "id": "552772799c13",
         "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -512,6 +580,31 @@
     ],
     "github": [
       {
+        "id": "6fb3a0fe553a",
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50772977",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T12:51:07Z",
+        "meta": {
+          "points": 251,
+          "comments": 119
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 68,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
+      {
         "id": "1df613d9bd9b",
         "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
         "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
@@ -536,6 +629,33 @@
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
+        "id": "512f3f3de605",
+        "title": "nazribenla/jastxmarket — JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://j",
+        "url": "https://github.com/nazribenla/jastxmarket",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/nazribenla/jastxmarket",
+        "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T05:08:53Z",
+        "meta": {
+          "stars": 178,
+          "language": "TypeScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 44,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
+      },
+      {
         "id": "4cc951f66ddf",
         "title": "ethanplusai/designtaste — Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable m",
         "url": "https://github.com/ethanplusai/designtaste",
@@ -549,7 +669,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-03T08:39:35Z",
         "meta": {
-          "stars": 86,
+          "stars": 106,
           "language": "JavaScript"
         },
         "badges": [
@@ -566,33 +686,6 @@
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
-        "id": "ba3346306615",
-        "title": "ammarkassabli/ai-site-cloner — AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-        "url": "https://github.com/ammarkassabli/ai-site-cloner",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/ammarkassabli/ai-site-cloner",
-        "summary": "AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T18:37:41Z",
-        "meta": {
-          "stars": 120,
-          "language": "HTML"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 18,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
         "id": "adf0b0fa9efb",
         "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
         "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
@@ -606,8 +699,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T01:56:13Z",
         "meta": {
-          "points": 171,
-          "comments": 91
+          "points": 240,
+          "comments": 150
         },
         "badges": [],
         "lang": "en",
@@ -616,8 +709,33 @@
         "tags": [
           "openai"
         ],
-        "score": 61,
+        "score": 64,
         "firstSeen": "2026-12-05T07:37:42.061Z"
+      },
+      {
+        "id": "0ff6fe705a29",
+        "title": "Why not rewrite ESLint in Rust?",
+        "url": "https://github.com/eslint/eslint/discussions/21626",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50773224",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T13:19:55Z",
+        "meta": {
+          "points": 122,
+          "comments": 110
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
       },
       {
         "id": "1b5edfa0d417",
@@ -633,8 +751,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-04T18:01:59Z",
         "meta": {
-          "points": 153,
-          "comments": 1
+          "points": 165,
+          "comments": 2
         },
         "badges": [],
         "lang": "en",
@@ -660,8 +778,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-04T19:33:25Z",
         "meta": {
-          "points": 114,
-          "comments": 45
+          "points": 124,
+          "comments": 50
         },
         "badges": [],
         "lang": "en",
@@ -699,93 +817,32 @@
         "firstSeen": "2026-12-05T07:37:42.061Z"
       },
       {
-        "id": "eb9a929d037d",
-        "title": "palash-alt/youtube-ai-video-editing-system — Shape raw footage into polished stories with an AI-driven visual workflow",
-        "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+        "id": "fde640dfb22c",
+        "title": "OpenAI mcpfs: MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs",
         "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/palash-alt/youtube-ai-video-editing-system",
-        "summary": "Shape raw footage into polished stories with an AI-driven visual workflow",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50773105",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-01T10:38:10Z",
+        "publishedAt": "2026-12-05T13:06:08Z",
         "meta": {
-          "stars": 120,
-          "language": "HTML"
+          "points": 51,
+          "comments": 25
         },
-        "badges": [
-          "open-source"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
-          "video"
+          "openai",
+          "mcp"
         ],
-        "score": 18,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "e4bfa1bfff85",
-        "title": "Dayaalamfarab1/open-higgsfield-ai-generator — Open Higgsfield AI Generator: Unified AI Image and Video Creation",
-        "url": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator",
-        "summary": "Open Higgsfield AI Generator: Unified AI Image and Video Creation",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T18:55:32Z",
-        "meta": {
-          "stars": 119,
-          "language": "HTML"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "video",
-          "image"
-        ],
-        "score": 18,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
-      },
-      {
-        "id": "dd71a3eaa88a",
-        "title": "wahidmukhtar76/stable-diffusion-guide — Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
-        "url": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/wahidmukhtar76/stable-diffusion-guide",
-        "summary": "Stable Diffusion Guide: A Well-Researched, Honest, and Explored Overview",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-11-30T19:41:02Z",
-        "meta": {
-          "stars": 118,
-          "language": "HTML"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "coding",
-          "image"
-        ],
-        "score": 18,
-        "firstSeen": "2026-12-05T07:37:42.061Z"
+        "score": 51,
+        "firstSeen": "2026-12-05T17:09:34.813Z"
       }
     ],
     "founders": []
