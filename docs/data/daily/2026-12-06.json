@@ -1,66 +1,87 @@
 {
   "date": "2026-12-06",
   "issue": 13,
-  "generatedAt": "2026-12-06T13:23:07.926Z",
+  "generatedAt": "2026-12-06T22:46:27.360Z",
   "stats": {
-    "stories": 35,
+    "stories": 58,
     "sources": 9,
     "firstParty": 1,
-    "readMinutes": 12
+    "readMinutes": 20
   },
   "lead": {
-    "id": "5e0b8e738453",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe",
-    "domain": "mistral.ai",
+    "id": "f2d94beae2b6",
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "domain": "hy.tencent.ai",
     "source": "Hacker News",
     "sourceKey": "hn",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50784883",
     "summary": "",
     "why": "",
     "audience": "",
     "extraLinks": [],
-    "publishedAt": "2026-12-05T15:38:36Z",
+    "publishedAt": "2026-12-06T16:04:41Z",
     "meta": {
-      "points": 437,
-      "comments": 152
+      "points": 686,
+      "comments": 268
     },
     "badges": [],
     "lang": "en",
     "also": [],
     "category": "models",
     "tags": [
-      "agents",
-      "coding"
+      "open-source"
     ],
-    "score": 74,
-    "firstSeen": "2026-12-06T01:40:13.445Z"
+    "score": 80,
+    "firstSeen": "2026-12-06T22:46:24.952Z"
   },
   "highlights": [
     {
-      "id": "0be79c41bea7",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "domain": "blog.ovalerio.net",
+      "id": "ee15c5b8f713",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "domain": "gist.github.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50776982",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50783703",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T19:30:07Z",
+      "publishedAt": "2026-12-06T13:36:11Z",
       "meta": {
-        "points": 329,
-        "comments": 274
+        "points": 564,
+        "comments": 256
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "github",
       "tags": [],
-      "score": 73,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
+      "score": 79,
+      "firstSeen": "2026-12-06T22:46:24.952Z"
+    },
+    {
+      "id": "a7cb6d0d3c84",
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (model)",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "summary": "text-generation · gguf · 482 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-06T22:46:25.016Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
       "id": "338627ac5dbd",
@@ -70,72 +91,71 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "summary": "text-generation · 260 likes",
+      "summary": "text-generation · 293 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T13:23:05.786Z",
+      "publishedAt": "2026-12-06T22:46:25.016Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-06T13:23:05.706Z"
-    },
-    {
-      "id": "7e7720b47e12",
-      "title": "sliderforthewin/Looped-Qwen4-35B-A3B (model)",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "summary": "safetensors · 215 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-06T13:23:05.786Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 58,
+      "score": 62,
       "firstSeen": "2026-12-06T13:23:05.706Z"
     }
   ],
   "sections": {
     "models": [
       {
-        "id": "5e0b8e738453",
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "url": "https://mistral.ai/products/vibe",
-        "domain": "mistral.ai",
+        "id": "f2d94beae2b6",
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "domain": "hy.tencent.ai",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50784883",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-05T15:38:36Z",
+        "publishedAt": "2026-12-06T16:04:41Z",
         "meta": {
-          "points": 437,
-          "comments": 152
+          "points": 686,
+          "comments": 268
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "agents",
-          "coding"
+          "open-source"
         ],
-        "score": 74,
-        "firstSeen": "2026-12-06T01:40:13.445Z"
+        "score": 80,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "a7cb6d0d3c84",
+        "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (model)",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "summary": "text-generation · gguf · 482 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T22:46:25.016Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 63,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       },
       {
         "id": "338627ac5dbd",
@@ -145,40 +165,18 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-        "summary": "text-generation · 260 likes",
+        "summary": "text-generation · 293 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-06T13:23:05.786Z",
+        "publishedAt": "2026-12-06T22:46:25.016Z",
         "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [],
-        "score": 59,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
-      },
-      {
-        "id": "7e7720b47e12",
-        "title": "sliderforthewin/Looped-Qwen4-35B-A3B (model)",
-        "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-        "domain": "huggingface.co",
-        "source": "Hugging Face",
-        "sourceKey": "huggingface",
-        "sourceUrl": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-        "summary": "safetensors · 215 likes",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-06T13:23:05.786Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [],
-        "score": 58,
+        "score": 62,
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
       {
@@ -204,6 +202,34 @@
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
       {
+        "id": "5e0b8e738453",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe",
+        "domain": "mistral.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T15:38:36Z",
+        "meta": {
+          "points": 478,
+          "comments": 161
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 74,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
         "id": "4067f4c7924d",
         "title": "I gave Claude a $100 drone and some instructions",
         "url": "https://oleksgorpynich.com/blog/claude-drone",
@@ -217,8 +243,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T23:13:03Z",
         "meta": {
-          "points": 234,
-          "comments": 90
+          "points": 317,
+          "comments": 119
         },
         "badges": [],
         "lang": "en",
@@ -227,7 +253,29 @@
         "tags": [
           "anthropic"
         ],
-        "score": 62,
+        "score": 64,
+        "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "7e7720b47e12",
+        "title": "sliderforthewin/Looped-Qwen4-35B-A3B (model)",
+        "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+        "summary": "safetensors · 233 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T22:46:25.016Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 60,
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
       {
@@ -269,8 +317,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-06T00:06:27Z",
         "meta": {
-          "points": 96,
-          "comments": 64
+          "points": 125,
+          "comments": 83
         },
         "badges": [],
         "lang": "en",
@@ -284,83 +332,76 @@
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
       {
-        "id": "58b91e16b675",
-        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "domain": "hazyresearch.stanford.edu",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50780294",
-        "summary": "",
+        "id": "4889ad4e5a3e",
+        "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+        "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-06T02:30:00Z",
-        "meta": {
-          "points": 83,
-          "comments": 23
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [],
-        "score": 50,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
-      },
-      {
-        "id": "12c0107f271e",
-        "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-        "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-        "domain": "jessesingal.substack.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50769329",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T01:54:12Z",
-        "meta": {
-          "points": 42,
-          "comments": 5
-        },
+        "publishedAt": "2026-12-06T05:37:01.000Z",
+        "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "anthropic"
+          "agents"
         ],
-        "score": 41,
-        "firstSeen": "2026-12-06T01:40:13.445Z"
+        "score": 50,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       }
     ],
     "products": [
       {
-        "id": "0be79c41bea7",
-        "title": "The need for at least a third mobile OS option",
-        "url": "https://blog.ovalerio.net/archives/3359",
-        "domain": "blog.ovalerio.net",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50776982",
-        "summary": "",
+        "id": "0065d752cf56",
+        "title": "The Case for AI Systems Engineering",
+        "url": "https://latent.space/p/aisys",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "A systems thinking approach to AI Engineering",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-05T19:30:07Z",
-        "meta": {
-          "points": 329,
-          "comments": 274
-        },
+        "publishedAt": "2026-12-06T21:52:58.000Z",
+        "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 73,
-        "firstSeen": "2026-12-06T01:40:13.445Z"
+        "score": 59,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "7f70ff4c5990",
+        "title": "Apple could build an App Store for AI agents",
+        "url": "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further,…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T19:11:59.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       },
       {
         "id": "a4b9dcbbca5b",
@@ -386,13 +427,13 @@
       },
       {
         "id": "34ef841fbb5f",
-        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
         "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
         "domain": "simonwillison.net",
         "source": "Simon Willison",
         "sourceKey": "rss",
         "sourceUrl": "https://simonwillison.net/atom/everything/",
-        "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+        "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
         "why": "",
         "audience": "",
         "extraLinks": [],
@@ -410,49 +451,50 @@
         "firstSeen": "2026-12-06T01:40:13.445Z"
       },
       {
-        "id": "a388511cbc44",
-        "title": "datasette-llm 0.2a0",
-        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-        "domain": "simonwillison.net",
-        "source": "Simon Willison",
-        "sourceKey": "rss",
-        "sourceUrl": "https://simonwillison.net/atom/everything/",
-        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T23:12:52.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [
-          "agents"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-06T01:40:13.445Z"
-      },
-      {
-        "id": "7a276583ac01",
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "id": "57f715b73365",
+        "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
         "domain": "techcrunch.com",
         "source": "TechCrunch AI",
         "sourceKey": "rss",
         "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "summary": "This was probably inevitable.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-05T18:51:03.000Z",
+        "publishedAt": "2026-12-06T21:03:40.000Z",
         "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 55,
+        "score": 57,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "0be79c41bea7",
+        "title": "The need for at least a third mobile OS option",
+        "url": "https://blog.ovalerio.net/archives/3359",
+        "domain": "blog.ovalerio.net",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50776982",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T19:30:07Z",
+        "meta": {
+          "points": 440,
+          "comments": 419
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 73,
         "firstSeen": "2026-12-06T01:40:13.445Z"
       },
       {
@@ -469,8 +511,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-06T04:03:56Z",
         "meta": {
-          "points": 282,
-          "comments": 86
+          "points": 399,
+          "comments": 121
         },
         "badges": [],
         "lang": "en",
@@ -479,6 +521,31 @@
         "tags": [
           "voice"
         ],
+        "score": 72,
+        "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "98cd7671b794",
+        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+        "domain": "tldrdailynews.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50781892",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T07:53:47Z",
+        "meta": {
+          "points": 291,
+          "comments": 138
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
         "score": 67,
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
@@ -496,15 +563,15 @@
         "extraLinks": [],
         "publishedAt": "2026-12-06T02:14:12Z",
         "meta": {
-          "points": 218,
-          "comments": 87
+          "points": 326,
+          "comments": 115
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 62,
+        "score": 66,
         "firstSeen": "2026-12-06T13:23:05.706Z"
       },
       {
@@ -521,8 +588,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T20:59:58Z",
         "meta": {
-          "points": 226,
-          "comments": 145
+          "points": 259,
+          "comments": 158
         },
         "badges": [],
         "lang": "en",
@@ -530,58 +597,6 @@
         "category": "products",
         "tags": [],
         "score": 62,
-        "firstSeen": "2026-12-06T01:40:13.445Z"
-      },
-      {
-        "id": "98cd7671b794",
-        "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-        "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-        "domain": "tldrdailynews.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50781892",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-06T07:53:47Z",
-        "meta": {
-          "points": 166,
-          "comments": 76
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 60,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
-      },
-      {
-        "id": "94cee7c0585c",
-        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-        "domain": "latinamericanpost.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50777949",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-05T21:20:56Z",
-        "meta": {
-          "points": 190,
-          "comments": 76
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [
-          "google"
-        ],
-        "score": 59,
         "firstSeen": "2026-12-06T01:40:13.445Z"
       }
     ],
@@ -607,6 +622,30 @@
         "tags": [],
         "score": 58,
         "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "2a38e38936a2",
+        "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T20:29:22.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       },
       {
         "id": "f2480000c215",
@@ -647,7 +686,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T15:34:07Z",
         "meta": {
-          "points": 81,
+          "points": 82,
           "comments": 12
         },
         "badges": [],
@@ -660,6 +699,31 @@
       }
     ],
     "research": [
+      {
+        "id": "8f1c82b2bf35",
+        "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+        "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T21:40:29.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "coding",
+          "video"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
       {
         "id": "4e3a8ed43e49",
         "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -684,9 +748,59 @@
         ],
         "score": 57,
         "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "92867ef7c25d",
+        "title": "StudyBolt – Every AI study tool combined into one platform",
+        "url": "https://studybolt.ai",
+        "domain": "studybolt.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50787683",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T20:59:31Z",
+        "meta": {
+          "points": 101,
+          "comments": 0
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       }
     ],
     "github": [
+      {
+        "id": "ee15c5b8f713",
+        "title": "LLM UI smells and how to avoid them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "domain": "gist.github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50783703",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T13:36:11Z",
+        "meta": {
+          "points": 564,
+          "comments": 256
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 79,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
       {
         "id": "819f28e69b8a",
         "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -715,6 +829,137 @@
         "firstSeen": "2026-12-06T01:40:13.445Z"
       },
       {
+        "id": "a8957376c9b4",
+        "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/HKUDS/Game-Anything",
+        "summary": "Game-Anything: Play Games. Learn Anything",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T05:12:35Z",
+        "meta": {
+          "stars": 592,
+          "language": "JavaScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 49,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "e95a8f50308b",
+        "title": "d3xvn/pawn — A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "url": "https://github.com/d3xvn/pawn",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/d3xvn/pawn",
+        "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T10:39:07Z",
+        "meta": {
+          "stars": 103,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "google"
+        ],
+        "score": 43,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "5995cf01a403",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50781297",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T05:37:18Z",
+        "meta": {
+          "points": 400,
+          "comments": 152
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 74,
+        "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "5f6ffa6a47dc",
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "url": "https://github.com/ActionRetro/nugget-linux",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50779630",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T00:37:45Z",
+        "meta": {
+          "points": 182,
+          "comments": 50
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 55,
+        "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "37bb3177f460",
+        "title": "Practical Quantum Safe Bitcoin",
+        "url": "https://github.com/EspressoSystems/PQSB",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50780464",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T03:01:19Z",
+        "meta": {
+          "points": 48,
+          "comments": 42
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 45,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
         "id": "53ebc9d96de4",
         "title": "kuraneko1/gemini-desktop-commander-mcp — Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
         "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
@@ -728,7 +973,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-05T00:51:42Z",
         "meta": {
-          "stars": 123,
+          "stars": 139,
           "language": "Python"
         },
         "badges": [
@@ -743,6 +988,38 @@
         ],
         "score": 33,
         "firstSeen": "2026-12-06T13:23:05.706Z"
+      },
+      {
+        "id": "fa2c9f542311",
+        "title": "0xTaoZ/brain-recall — Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of th",
+        "url": "https://github.com/0xTaoZ/brain-recall",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/0xTaoZ/brain-recall",
+        "summary": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-04T22:14:52Z",
+        "meta": {
+          "stars": 37,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "google",
+          "agents",
+          "mcp"
+        ],
+        "score": 26,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
       },
       {
         "id": "7034eb09d531",
@@ -773,85 +1050,55 @@
         ],
         "score": 25,
         "firstSeen": "2026-12-06T01:40:13.445Z"
-      },
-      {
-        "id": "5995cf01a403",
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50781297",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-06T05:37:18Z",
-        "meta": {
-          "points": 261,
-          "comments": 58
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 65,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
-      },
-      {
-        "id": "5f6ffa6a47dc",
-        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-        "url": "https://github.com/ActionRetro/nugget-linux",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50779630",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-06T00:37:45Z",
-        "meta": {
-          "points": 154,
-          "comments": 42
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 55,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
-      },
-      {
-        "id": "56e14aeddbfb",
-        "title": "iamvista/awesome-ai-academic-research-zh — AI 賦能學術研究與寫作：給臺灣研究生與研究者的開源資源地圖（研究流程十站、工具總表、AI 使用界線）",
-        "url": "https://github.com/iamvista/awesome-ai-academic-research-zh",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/iamvista/awesome-ai-academic-research-zh",
-        "summary": "AI 賦能學術研究與寫作：給臺灣研究生與研究者的開源資源地圖（研究流程十站、工具總表、AI 使用界線）",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-03T09:39:30Z",
-        "meta": {
-          "stars": 48,
-          "language": "JavaScript"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "zh",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 17,
-        "firstSeen": "2026-12-06T13:23:05.706Z"
       }
     ],
-    "founders": []
+    "founders": [
+      {
+        "id": "7e6dd98f875f",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T21:42:49.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "coding"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      },
+      {
+        "id": "fb3623615be2",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T16:32:36.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-06T22:46:24.952Z"
+      }
+    ]
   }
 }
