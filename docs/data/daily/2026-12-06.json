@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-06",
+  "issue": 13,
+  "generatedAt": "2026-12-06T01:40:15.859Z",
+  "stats": {
+    "stories": 20,
+    "sources": 6,
+    "firstParty": 1,
+    "readMinutes": 7
+  },
+  "lead": {
+    "id": "5e0b8e738453",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe",
+    "domain": "mistral.ai",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-05T15:38:36Z",
+    "meta": {
+      "points": 324,
+      "comments": 119
+    },
+    "badges": [],
+    "lang": "en",
+    "also": [],
+    "category": "models",
+    "tags": [
+      "agents",
+      "coding"
+    ],
+    "score": 71,
+    "firstSeen": "2026-12-06T01:40:13.445Z"
+  },
+  "highlights": [
+    {
+      "id": "94cee7c0585c",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "domain": "latinamericanpost.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50777949",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T21:20:56Z",
+      "meta": {
+        "points": 154,
+        "comments": 50
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "google"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
+    },
+    {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai",
+        "anthropic"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
+    },
+    {
+      "id": "a4b9dcbbca5b",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "5e0b8e738453",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe",
+        "domain": "mistral.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T15:38:36Z",
+        "meta": {
+          "points": 324,
+          "comments": 119
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 71,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "9ed20d42d186",
+        "title": "Quoting Joint statement from OpenAI and Anthropic",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T18:13:53.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai",
+          "anthropic"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "12c0107f271e",
+        "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+        "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+        "domain": "jessesingal.substack.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50769329",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T01:54:12Z",
+        "meta": {
+          "points": 42,
+          "comments": 5
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 41,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "94cee7c0585c",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+        "domain": "latinamericanpost.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50777949",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T21:20:56Z",
+        "meta": {
+          "points": 154,
+          "comments": 50
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "a4b9dcbbca5b",
+        "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "url": "https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T22:46:47.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "34ef841fbb5f",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T23:57:34.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents",
+          "video"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "a388511cbc44",
+        "title": "datasette-llm 0.2a0",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T23:12:52.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "7a276583ac01",
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T18:51:03.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 55,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "a5f16e9eb6a5",
+        "title": "Cryptography rumors are getting more specific",
+        "url": "https://johndcook.com/blog/2026/12/05/dlp-attack",
+        "domain": "johndcook.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50777765",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T20:59:58Z",
+        "meta": {
+          "points": 119,
+          "comments": 82
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "0be79c41bea7",
+        "title": "The need for at least a third mobile OS option",
+        "url": "https://blog.ovalerio.net/archives/3359",
+        "domain": "blog.ovalerio.net",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50776982",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T19:30:07Z",
+        "meta": {
+          "points": 115,
+          "comments": 79
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "efc461748eb8",
+        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "domain": "journals.sagepub.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50773867",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T14:23:49Z",
+        "meta": {
+          "points": 110,
+          "comments": 45
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "409f49288762",
+        "title": "I'm Archiving the GTK Bindings",
+        "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+        "domain": "forum.crystal-lang.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50777899",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T21:14:57Z",
+        "meta": {
+          "points": 61,
+          "comments": 40
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "49b843588943",
+        "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "url": "https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa",
+        "domain": "xda-developers.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50775498",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T17:04:27Z",
+        "meta": {
+          "points": 56,
+          "comments": 5
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google"
+        ],
+        "score": 49,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "f2480000c215",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T19:49:32.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "openai",
+          "anthropic"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "817d02069a64",
+        "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+        "domain": "ctvnews.ca",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50774533",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T15:34:07Z",
+        "meta": {
+          "points": 77,
+          "comments": 11
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "4e3a8ed43e49",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T20:22:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai",
+          "anthropic"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "819f28e69b8a",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "anthropic"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      },
+      {
+        "id": "7034eb09d531",
+        "title": "jwuthri-cloud/QuireAi — An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit a",
+        "url": "https://github.com/jwuthri-cloud/QuireAi",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/jwuthri-cloud/QuireAi",
+        "summary": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-03T20:01:52Z",
+        "meta": {
+          "stars": 92,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "coding"
+        ],
+        "score": 25,
+        "firstSeen": "2026-12-06T01:40:13.445Z"
+      }
+    ],
+    "founders": []
+  }
+}

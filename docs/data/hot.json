@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:09:34.813Z",
+  "generatedAt": "2026-12-06T01:40:13.445Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 4949 likes",
+      "summary": "image-text-to-text · transformers · 5228 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T17:09:34.878Z",
+      "publishedAt": "2026-12-06T01:40:13.468Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -44,8 +44,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-04T16:00:11Z",
       "meta": {
-        "points": 965,
-        "comments": 649
+        "points": 982,
+        "comments": 668
       },
       "badges": [],
       "lang": "en",
@@ -69,8 +69,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-05T00:32:42Z",
       "meta": {
-        "points": 756,
-        "comments": 384
+        "points": 797,
+        "comments": 411
       },
       "badges": [],
       "lang": "en",
@@ -96,8 +96,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-04T13:35:38Z",
       "meta": {
-        "points": 609,
-        "comments": 343
+        "points": 612,
+        "comments": 349
       },
       "badges": [],
       "lang": "en",
@@ -108,58 +108,6 @@
       ],
       "score": 80,
       "firstSeen": "2026-12-04T20:44:53.602Z"
-    },
-    {
-      "id": "8c9d6e96813e",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google"
-      ],
-      "score": 65,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
-    },
-    {
-      "id": "1ae9b4efe7bd",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T17:43:50.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "nvidia"
-      ],
-      "score": 65,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
     },
     {
       "id": "9d2088865661",
@@ -245,11 +193,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "summary": "image-text-to-text · transformers · 319 likes",
+      "summary": "image-text-to-text · transformers · 375 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T17:09:34.878Z",
+      "publishedAt": "2026-12-06T01:40:13.468Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -270,11 +218,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "summary": "image-text-to-text · 1701 likes",
+      "summary": "image-text-to-text · 1834 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T17:09:34.878Z",
+      "publishedAt": "2026-12-06T01:40:13.468Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -284,56 +232,6 @@
         "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "dbb2285f26a4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 61,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "ef6f5fe531be",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T23:53:06.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "nvidia"
-      ],
-      "score": 61,
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
@@ -408,79 +306,78 @@
       "firstSeen": "2026-12-04T20:44:53.602Z"
     },
     {
-      "id": "cf0ab3901613",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com",
+      "source": "OpenAI News",
       "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more…",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-03T23:41:53.000Z",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "industry",
+      "category": "github",
       "tags": [
-        "nvidia"
+        "openai",
+        "anthropic"
       ],
-      "score": 59,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
+      "score": 58,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
     },
     {
-      "id": "c3c4b3b0cd85",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-03T17:36:34.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "nvidia",
-        "coding"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
-    },
-    {
-      "id": "e4a60f519768",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "id": "a4b9dcbbca5b",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
       "domain": "theverge.com",
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate…",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "publishedAt": "2026-12-05T22:46:47.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "products",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
+    },
+    {
+      "id": "34ef841fbb5f",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
       "tags": [
-        "google"
+        "agents",
+        "video"
       ],
-      "score": 59,
-      "firstSeen": "2026-12-03T18:07:32.167Z"
+      "score": 58,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
     },
     {
       "id": "eb0fa7118555",
@@ -601,30 +498,29 @@
       "firstSeen": "2026-12-04T20:44:53.602Z"
     },
     {
-      "id": "36c7f1e7a273",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
+      "id": "4e3a8ed43e49",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
       "meta": {},
-      "badges": [
-        "first-party"
-      ],
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "research",
       "tags": [
-        "google"
+        "openai",
+        "anthropic"
       ],
-      "score": 58,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
+      "score": 57,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
     },
     {
       "id": "46dcd412a3bf",
@@ -743,6 +639,96 @@
         "agents"
       ],
       "score": 57,
+      "firstSeen": "2026-12-04T10:15:37.586Z"
+    },
+    {
+      "id": "32d906247a97",
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.04365v1 Announce Type: new Abstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether data at the opposite extreme also helps, a corpus of multi-hop deduction…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-04T10:15:37.586Z"
+    },
+    {
+      "id": "75eae5574217",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [],
+      "score": 55,
+      "firstSeen": "2026-12-04T20:44:53.602Z"
+    },
+    {
+      "id": "6cf8383edeab",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.04420v1 Announce Type: new Abstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn. We…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-04T10:15:37.586Z"
+    },
+    {
+      "id": "458e19f38d12",
+      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+      "url": "https://arxiv.org/abs/2612.04461",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.04461v1 Announce Type: new Abstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include variation in model…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 55,
       "firstSeen": "2026-12-04T10:15:37.586Z"
     }
   ]

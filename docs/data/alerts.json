@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-05T17:09:34.813Z",
+  "updatedAt": "2026-12-06T01:40:13.445Z",
   "items": [
+    {
+      "id": "25d5d3cfc24c",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand",
+      "link": "https://microsoft.github.io/FreeHand",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 73,
+      "sentAt": "2026-12-06T01:40:13.445Z",
+      "channels": []
+    },
+    {
+      "id": "5e0b8e738453",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe",
+      "link": "https://mistral.ai/products/vibe",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 71,
+      "sentAt": "2026-12-06T01:40:13.445Z",
+      "channels": []
+    },
+    {
+      "id": "0ff6fe705a29",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "link": "https://github.com/eslint/eslint/discussions/21626",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 67,
+      "sentAt": "2026-12-06T01:40:13.445Z",
+      "channels": []
+    },
+    {
+      "id": "adf0b0fa9efb",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 64,
+      "sentAt": "2026-12-06T01:40:13.445Z",
+      "channels": []
+    },
+    {
+      "id": "bcd077b20f26",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-06T01:40:13.445Z",
+      "channels": []
+    },
     {
       "id": "977b13d55e77",
       "title": "Claude still falls for old jailbreak exploits",
@@ -1136,30 +1196,6 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
       "why": "过去约 24 小时最重要的模型发布之一，今日 Product Hunt 日榜亦有上榜讨论。它补在 Carbon（最难的长程任务）和 Hydrogen（日常快速执行）之间，强调相近能力下更低的单任务成本。",
       "source": "AI Product Radar",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-11-24T15:58:10.591Z",
-      "channels": []
-    },
-    {
-      "id": "549a77347d5e",
-      "title": "GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "why": "过去约 24 小时最重要的模型发布之一，今日 Product Hunt 仍在讨论。Astra 强调专业文档、代码和科学任务，Sol 强调日常默认模型的性价比。",
-      "source": "AI Product Radar",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-11-24T15:58:10.591Z",
-      "channels": []
-    },
-    {
-      "id": "99ccc673a30f",
-      "title": "thinkingmachines/Inkling-2-Mini (model)",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "link": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "why": "image-text-to-text · transformers · 5682 likes",
-      "source": "Hugging Face",
       "category": "models",
       "score": 63,
       "sentAt": "2026-11-24T15:58:10.591Z",
