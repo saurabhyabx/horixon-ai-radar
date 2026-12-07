@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-07T07:58:33.835Z",
+  "updatedAt": "2026-12-07T21:49:46.047Z",
   "items": [
+    {
+      "id": "067366d28532",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "link": "https://news.ycombinator.com/item?id=50798828",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 76,
+      "sentAt": "2026-12-07T21:49:46.047Z",
+      "channels": []
+    },
+    {
+      "id": "34b6cb99c4dc",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 69,
+      "sentAt": "2026-12-07T21:49:46.047Z",
+      "channels": []
+    },
+    {
+      "id": "d081aecc0d0f",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "why": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests…",
+      "source": "AWS Machine Learning",
+      "category": "models",
+      "score": 65,
+      "sentAt": "2026-12-07T21:49:46.047Z",
+      "channels": []
+    },
+    {
+      "id": "a8957376c9b4",
+      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "link": "https://github.com/HKUDS/Game-Anything",
+      "why": "Game-Anything: Play Games. Learn Anything",
+      "source": "GitHub",
+      "category": "github",
+      "score": 64,
+      "sentAt": "2026-12-07T21:49:46.047Z",
+      "channels": []
+    },
+    {
+      "id": "84c676fec84a",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "why": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "source": "Google AI Blog",
+      "category": "founders",
+      "score": 63,
+      "sentAt": "2026-12-07T21:49:46.047Z",
+      "channels": []
+    },
     {
       "id": "89562927aef5",
       "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 64,
       "sentAt": "2026-11-26T13:50:33.325Z",
-      "channels": []
-    },
-    {
-      "id": "d3aa48daa62d",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "models",
-      "score": 60,
-      "sentAt": "2026-11-26T13:50:33.325Z",
-      "channels": []
-    },
-    {
-      "id": "b45d58e25dc6",
-      "title": "How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "link": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
-      "why": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-      "source": "GitHub Blog",
-      "category": "products",
-      "score": 60,
-      "sentAt": "2026-11-26T13:50:33.325Z",
-      "channels": []
-    },
-    {
-      "id": "abef7dcffe0c",
-      "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
-      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "link": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 79,
-      "sentAt": "2026-11-26T00:17:24.949Z",
-      "channels": []
-    },
-    {
-      "id": "777816c50f03",
-      "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-      "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-      "link": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 74,
-      "sentAt": "2026-11-26T00:17:24.949Z",
-      "channels": []
-    },
-    {
-      "id": "37b5c9ba9326",
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "products",
-      "score": 63,
-      "sentAt": "2026-11-26T00:17:24.949Z",
       "channels": []
     }
   ]
