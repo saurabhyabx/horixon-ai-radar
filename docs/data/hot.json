@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:46:24.952Z",
+  "generatedAt": "2026-12-07T07:58:33.835Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 5803 likes",
+      "summary": "image-text-to-text · transformers · 6024 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T22:46:25.016Z",
+      "publishedAt": "2026-12-07T07:58:33.878Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -39,8 +39,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-06T16:04:41Z",
       "meta": {
-        "points": 686,
-        "comments": 268
+        "points": 870,
+        "comments": 308
       },
       "badges": [],
       "lang": "en",
@@ -53,33 +53,6 @@
       "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
-      "id": "2ced144ca303",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "domain": "echo.ls",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50768834",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T00:32:42Z",
-      "meta": {
-        "points": 811,
-        "comments": 428
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai"
-      ],
-      "score": 80,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
-    },
-    {
       "id": "ee15c5b8f713",
       "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
@@ -87,22 +60,54 @@
       "source": "Hacker News",
       "sourceKey": "hn",
       "sourceUrl": "https://news.ycombinator.com/item?id=50783703",
-      "summary": "",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected…",
       "why": "",
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-06T13:36:11Z",
       "meta": {
-        "points": 564,
-        "comments": 256
+        "points": 914,
+        "comments": 300
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/atom/everything/"
+        }
+      ],
+      "category": "github",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 80,
+      "firstSeen": "2026-12-06T22:46:24.952Z"
+    },
+    {
+      "id": "6fb3a0fe553a",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50772977",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T12:51:07Z",
+      "meta": {
+        "points": 628,
+        "comments": 341
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "github",
       "tags": [],
-      "score": 79,
-      "firstSeen": "2026-12-06T22:46:24.952Z"
+      "score": 78,
+      "firstSeen": "2026-12-05T17:09:34.813Z"
     },
     {
       "id": "a7cb6d0d3c84",
@@ -112,11 +117,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "summary": "text-generation · gguf · 482 likes",
+      "summary": "text-generation · gguf · 658 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T22:46:25.016Z",
+      "publishedAt": "2026-12-07T07:58:33.878Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -127,29 +132,26 @@
       "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
-      "id": "32db6589726b",
-      "title": "google/medgemma-2-26B-A4B-it (model)",
-      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "id": "338627ac5dbd",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata (model)",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "summary": "image-text-to-text · transformers · 398 likes",
+      "sourceUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "summary": "text-generation · 353 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T13:23:05.786Z",
+      "publishedAt": "2026-12-07T07:58:33.878Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [
-        "google",
-        "image"
-      ],
+      "tags": [],
       "score": 63,
-      "firstSeen": "2026-12-04T20:44:53.602Z"
+      "firstSeen": "2026-12-06T13:23:05.706Z"
     },
     {
       "id": "7e6dd98f875f",
@@ -245,6 +247,52 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-05T17:09:34.813Z"
+    },
+    {
+      "id": "5a0e934a8430",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
+    },
+    {
+      "id": "a17e105b2fa2",
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.06444v1 Announce Type: new Abstract: Large language models can solve multi-step problems with explicit chain-of-thought reasoning, but generating these extra tokens makes inference slow and expensive, especially when an LLM processes many records in a big data analytics pipeline. Continuous latent reasoning…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
     },
     {
       "id": "7f70ff4c5990",
@@ -389,28 +437,6 @@
       "firstSeen": "2026-12-05T17:09:34.813Z"
     },
     {
-      "id": "c7f27c3cd858",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T06:14:18.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
-    },
-    {
       "id": "57f715b73365",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
@@ -431,6 +457,30 @@
       "tags": [],
       "score": 57,
       "firstSeen": "2026-12-06T22:46:24.952Z"
+    },
+    {
+      "id": "a388511cbc44",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-06T01:40:13.445Z"
     },
     {
       "id": "46dcd412a3bf",
@@ -457,29 +507,77 @@
       "firstSeen": "2026-12-05T17:09:34.813Z"
     },
     {
-      "id": "a44dfd924a6c",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "domain": "latent.space",
-      "source": "Latent Space",
+      "id": "ce96d387f385",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "December 4, 2026 — Is this loss?",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T02:53:58.000Z",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "research",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
+    },
+    {
+      "id": "d9fc9d8a0d17",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.06456v1 Announce Type: new Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
       "tags": [
-        "openai",
-        "anthropic"
+        "coding"
       ],
-      "score": 57,
-      "firstSeen": "2026-12-05T07:37:42.061Z"
+      "score": 56,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
+    },
+    {
+      "id": "a8957376c9b4",
+      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/HKUDS/Game-Anything",
+      "summary": "Game-Anything: Play Games. Learn Anything",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-06T05:12:35Z",
+      "meta": {
+        "stars": 1220,
+        "language": "JavaScript"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
       "id": "c30945aff533",
@@ -504,58 +602,76 @@
       "firstSeen": "2026-12-06T13:23:05.706Z"
     },
     {
-      "id": "a8957376c9b4",
-      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/HKUDS/Game-Anything",
-      "summary": "Game-Anything: Play Games. Learn Anything",
+      "id": "b9b8f94e0c93",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T05:12:35Z",
-      "meta": {
-        "stars": 592,
-        "language": "JavaScript"
-      },
-      "badges": [
-        "open-source"
-      ],
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 49,
-      "firstSeen": "2026-12-06T22:46:24.952Z"
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
     },
     {
-      "id": "512f3f3de605",
-      "title": "nazribenla/jastxmarket — JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://j",
-      "url": "https://github.com/nazribenla/jastxmarket",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/nazribenla/jastxmarket",
-      "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+      "id": "61612f98502a",
+      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+      "url": "https://arxiv.org/abs/2612.06464",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.06464v1 Announce Type: new Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to enhancing the performance of Text-to-Speech (TTS) and Automatic Speech Recognition (ASR) systems. Despite significant…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T05:08:53Z",
-      "meta": {
-        "stars": 219,
-        "language": "TypeScript"
-      },
-      "badges": [
-        "open-source"
-      ],
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 44,
-      "firstSeen": "2026-12-05T17:09:34.813Z"
+      "category": "research",
+      "tags": [
+        "voice"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
+    },
+    {
+      "id": "4889ad4e5a3e",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "agents"
+      ],
+      "score": 50,
+      "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
       "id": "e95a8f50308b",
@@ -571,7 +687,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-06T10:39:07Z",
       "meta": {
-        "stars": 103,
+        "stars": 155,
         "language": "Python"
       },
       "badges": [
@@ -587,159 +703,31 @@
       "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
-      "id": "6fb3a0fe553a",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "domain": "github.com",
+      "id": "89562927aef5",
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "url": "https://chetaslua.github.io/pelican-ride",
+      "domain": "chetaslua.github.io",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50772977",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50790743",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T12:51:07Z",
+      "publishedAt": "2026-12-07T03:41:28Z",
       "meta": {
-        "points": 622,
-        "comments": 333
+        "points": 383,
+        "comments": 81
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 78,
-      "firstSeen": "2026-12-05T17:09:34.813Z"
-    },
-    {
-      "id": "5995cf01a403",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50781297",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-06T05:37:18Z",
-      "meta": {
-        "points": 400,
-        "comments": 152
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 74,
-      "firstSeen": "2026-12-06T13:23:05.706Z"
-    },
-    {
-      "id": "5e0b8e738453",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe",
-      "domain": "mistral.ai",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T15:38:36Z",
-      "meta": {
-        "points": 478,
-        "comments": 161
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
+      "category": "products",
       "tags": [
-        "agents",
         "coding"
       ],
-      "score": 74,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
-    },
-    {
-      "id": "0be79c41bea7",
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "domain": "blog.ovalerio.net",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50776982",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T19:30:07Z",
-      "meta": {
-        "points": 440,
-        "comments": 419
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 73,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
-    },
-    {
-      "id": "25d5d3cfc24c",
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand",
-      "domain": "microsoft.github.io",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50770612",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T05:29:40Z",
-      "meta": {
-        "points": 429,
-        "comments": 199
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 73,
-      "firstSeen": "2026-12-05T17:09:34.813Z"
-    },
-    {
-      "id": "6a7d365698bd",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
-      "domain": "microsoft.ai",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50780836",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-06T04:03:56Z",
-      "meta": {
-        "points": 399,
-        "comments": 121
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "voice"
-      ],
-      "score": 72,
-      "firstSeen": "2026-12-06T13:23:05.706Z"
+      "score": 76,
+      "firstSeen": "2026-12-07T07:58:33.835Z"
     }
   ]
 }
