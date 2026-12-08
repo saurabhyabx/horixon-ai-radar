@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-08T10:53:14.485Z",
+  "updatedAt": "2026-12-08T23:30:18.012Z",
   "items": [
+    {
+      "id": "2b3c72b7cea8",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "link": "https://ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 81,
+      "sentAt": "2026-12-08T23:30:18.012Z",
+      "channels": []
+    },
+    {
+      "id": "babec62046a1",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "why": "",
+      "source": "Hacker News",
+      "category": "industry",
+      "score": 80,
+      "sentAt": "2026-12-08T23:30:18.012Z",
+      "channels": []
+    },
+    {
+      "id": "7f54199f24ce",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "why": "",
+      "source": "Hugging Face Blog",
+      "category": "products",
+      "score": 64,
+      "sentAt": "2026-12-08T23:30:18.012Z",
+      "channels": []
+    },
+    {
+      "id": "e4507a5db644",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "why": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over…",
+      "source": "AWS Machine Learning",
+      "category": "models",
+      "score": 64,
+      "sentAt": "2026-12-08T23:30:18.012Z",
+      "channels": []
+    },
+    {
+      "id": "76cc91978765",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "why": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "category": "github",
+      "score": 64,
+      "sentAt": "2026-12-08T23:30:18.012Z",
+      "channels": []
+    },
     {
       "id": "7a4614fb2c09",
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
@@ -1139,66 +1199,6 @@
       "category": "products",
       "score": 76,
       "sentAt": "2026-11-27T13:48:22.457Z",
-      "channels": []
-    },
-    {
-      "id": "1f02c916626f",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
-      "link": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 75,
-      "sentAt": "2026-11-27T13:48:22.457Z",
-      "channels": []
-    },
-    {
-      "id": "c83866a1dbc9",
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com",
-      "link": "https://diseasescuredbyai.com",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 72,
-      "sentAt": "2026-11-27T13:48:22.457Z",
-      "channels": []
-    },
-    {
-      "id": "91ef480232c5",
-      "title": "Intel One Mono font (2023)",
-      "url": "https://github.com/intel/intel-one-mono",
-      "link": "https://github.com/intel/intel-one-mono",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 77,
-      "sentAt": "2026-11-27T00:33:56.775Z",
-      "channels": []
-    },
-    {
-      "id": "9ca28a7fecf2",
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "url": "https://github.com/antonpictures/youtube-punisher",
-      "link": "https://github.com/antonpictures/youtube-punisher",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 73,
-      "sentAt": "2026-11-27T00:33:56.775Z",
-      "channels": []
-    },
-    {
-      "id": "91b0d57339c9",
-      "title": "gary23w/f-ck_data_brokers — fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "link": "https://github.com/gary23w/f-ck_data_brokers",
-      "why": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "source": "GitHub",
-      "category": "github",
-      "score": 64,
-      "sentAt": "2026-11-27T00:33:56.775Z",
       "channels": []
     }
   ]
