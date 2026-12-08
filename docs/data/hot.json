@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:49:46.047Z",
+  "generatedAt": "2026-12-08T10:53:14.485Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 6398 likes",
+      "summary": "image-text-to-text · transformers · 6655 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-07T21:49:46.071Z",
+      "publishedAt": "2026-12-08T10:53:14.522Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -39,8 +39,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-06T16:04:41Z",
       "meta": {
-        "points": 966,
-        "comments": 339
+        "points": 976,
+        "comments": 342
       },
       "badges": [],
       "lang": "en",
@@ -66,8 +66,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-06T13:36:11Z",
       "meta": {
-        "points": 1077,
-        "comments": 346
+        "points": 1115,
+        "comments": 350
       },
       "badges": [],
       "lang": "en",
@@ -85,28 +85,28 @@
       "firstSeen": "2026-12-06T22:46:24.952Z"
     },
     {
-      "id": "067366d28532",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "domain": "news.ycombinator.com",
+      "id": "7a4614fb2c09",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://openwall.com/lists/oss-security/2026/12/07/3",
+      "domain": "openwall.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50798828",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50800677",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-07T18:46:09Z",
+      "publishedAt": "2026-12-07T21:06:26Z",
       "meta": {
-        "points": 388,
-        "comments": 57
+        "points": 634,
+        "comments": 146
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 76,
+      "score": 77,
       "firstSeen": "2026-12-07T21:49:46.047Z"
     },
     {
@@ -134,31 +134,28 @@
       "firstSeen": "2026-12-07T21:49:46.047Z"
     },
     {
-      "id": "a8957376c9b4",
-      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/HKUDS/Game-Anything",
-      "summary": "Game-Anything: Play Games. Learn Anything",
+      "id": "efa3ee19f2b5",
+      "title": "CohereLabs/cohere-transcribe-2.0 (model)",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "summary": "automatic-speech-recognition · transformers · 335 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-06T05:12:35Z",
-      "meta": {
-        "stars": 2245,
-        "language": "JavaScript"
-      },
-      "badges": [
-        "open-source"
-      ],
+      "publishedAt": "2026-12-08T10:53:14.522Z",
+      "meta": {},
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 64,
-      "firstSeen": "2026-12-06T22:46:24.952Z"
+      "category": "models",
+      "tags": [
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
     },
     {
       "id": "84c676fec84a",
@@ -215,42 +212,18 @@
       "firstSeen": "2026-12-07T21:49:46.047Z"
     },
     {
-      "id": "a7cb6d0d3c84",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (model)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "id": "4627e3adc323",
+      "title": "black-forest-labs/flung-8b (model)",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "summary": "image-text-to-text · gguf · 824 likes",
+      "sourceUrl": "https://huggingface.co/black-forest-labs/flung-8b",
+      "summary": "text-generation · transformers · 327 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-07T21:49:46.071Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-06T22:46:24.952Z"
-    },
-    {
-      "id": "338627ac5dbd",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata (model)",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "summary": "text-generation · 353 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-07T07:58:33.878Z",
+      "publishedAt": "2026-12-08T10:53:14.522Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -258,7 +231,7 @@
       "category": "models",
       "tags": [],
       "score": 63,
-      "firstSeen": "2026-12-06T13:23:05.706Z"
+      "firstSeen": "2026-12-07T07:58:33.835Z"
     },
     {
       "id": "664c1a72d801",
@@ -286,6 +259,57 @@
       ],
       "score": 62,
       "firstSeen": "2026-12-07T21:49:46.047Z"
+    },
+    {
+      "id": "58b934a41ffd",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 60,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
+    },
+    {
+      "id": "7f97220b93e4",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-07T23:05:46.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia",
+        "coding"
+      ],
+      "score": 60,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
     },
     {
       "id": "0b2eba8cf081",
@@ -409,6 +433,56 @@
       "tags": [],
       "score": 59,
       "firstSeen": "2026-12-06T22:46:24.952Z"
+    },
+    {
+      "id": "87a56e89b68e",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. He thinks his company White Circle offers an alternative.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-08T08:53:06.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
+    },
+    {
+      "id": "cda57030a0e5",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney,…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-07T22:09:17.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
     },
     {
       "id": "342b02683d2c",
@@ -576,51 +650,52 @@
       "firstSeen": "2026-12-06T13:23:05.706Z"
     },
     {
-      "id": "a4b9dcbbca5b",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
+      "id": "4bb387ccff0f",
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts…",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T22:46:47.000Z",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
     },
     {
-      "id": "34ef841fbb5f",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
+      "id": "08c2d60ca56d",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
       "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking…",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "research",
       "tags": [
-        "agents",
-        "video"
+        "image"
       ],
-      "score": 58,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
+      "score": 57,
+      "firstSeen": "2026-12-08T10:53:14.485Z"
     },
     {
       "id": "8e8c2c00b599",
@@ -645,30 +720,6 @@
       "firstSeen": "2026-12-07T21:49:46.047Z"
     },
     {
-      "id": "a388511cbc44",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-05T23:12:52.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-06T01:40:13.445Z"
-    },
-    {
       "id": "8a585589d4ec",
       "title": "Ars Live: How to make sure AI benefits society",
       "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
@@ -689,52 +740,6 @@
       "tags": [],
       "score": 57,
       "firstSeen": "2026-12-04T20:44:53.602Z"
-    },
-    {
-      "id": "40bcf391c440",
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 56,
-      "firstSeen": "2026-12-07T21:49:46.047Z"
-    },
-    {
-      "id": "1a185777888c",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
-      "domain": "arstechnica.com",
-      "source": "Ars Technica AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://arstechnica.com/ai/feed/",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-07T17:52:54.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 56,
-      "firstSeen": "2026-12-07T21:49:46.047Z"
     }
   ]
 }
