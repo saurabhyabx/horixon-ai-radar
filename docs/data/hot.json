@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:30:18.012Z",
+  "generatedAt": "2026-12-09T11:11:40.891Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 6965 likes",
+      "summary": "image-text-to-text · transformers · 7236 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-08T23:30:18.053Z",
+      "publishedAt": "2026-12-09T11:11:40.924Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -39,8 +39,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-08T18:09:27Z",
       "meta": {
-        "points": 533,
-        "comments": 276
+        "points": 565,
+        "comments": 300
       },
       "badges": [],
       "lang": "en",
@@ -66,8 +66,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-08T17:03:55Z",
       "meta": {
-        "points": 754,
-        "comments": 371
+        "points": 1094,
+        "comments": 513
       },
       "badges": [],
       "lang": "en",
@@ -91,8 +91,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-08T14:25:02Z",
       "meta": {
-        "points": 555,
-        "comments": 292
+        "points": 913,
+        "comments": 503
       },
       "badges": [],
       "lang": "en",
@@ -208,11 +208,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/google/medgemma-2-E4B-it",
-      "summary": "any-to-any · transformers · 471 likes",
+      "summary": "any-to-any · transformers · 542 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-08T23:30:18.053Z",
+      "publishedAt": "2026-12-09T11:11:40.924Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -277,28 +277,29 @@
       "firstSeen": "2026-12-08T23:30:18.012Z"
     },
     {
-      "id": "efa3ee19f2b5",
-      "title": "CohereLabs/cohere-transcribe-2.0 (model)",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "id": "6345bdb0cad1",
+      "title": "GensPI/Vidu-S3 (model)",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "summary": "automatic-speech-recognition · transformers · 452 likes",
+      "sourceUrl": "https://huggingface.co/GensPI/Vidu-S3",
+      "summary": "image-to-video · pytorch · 382 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-08T23:30:18.053Z",
+      "publishedAt": "2026-12-09T11:11:40.924Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [
-        "voice"
+        "video",
+        "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-08T10:53:14.485Z"
+      "firstSeen": "2026-12-08T23:30:18.012Z"
     },
     {
       "id": "84c676fec84a",
@@ -519,7 +520,7 @@
     },
     {
       "id": "a60ac911e7b4",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
       "domain": "techcrunch.com",
       "source": "TechCrunch AI",
@@ -738,28 +739,28 @@
       "firstSeen": "2026-12-07T21:49:46.047Z"
     },
     {
-      "id": "5a0e934a8430",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
+      "id": "1a7155e62889",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
       "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the…",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "publishedAt": "2026-12-09T05:52:48.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "research",
+      "category": "models",
       "tags": [
-        "agents"
+        "video"
       ],
-      "score": 58,
-      "firstSeen": "2026-12-07T07:58:33.835Z"
+      "score": 57,
+      "firstSeen": "2026-12-09T11:11:40.891Z"
     }
   ]
 }

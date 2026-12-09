@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-09",
+  "issue": 16,
+  "generatedAt": "2026-12-09T11:11:44.303Z",
+  "stats": {
+    "stories": 28,
+    "sources": 6,
+    "firstParty": 0,
+    "readMinutes": 10
+  },
+  "lead": {
+    "id": "c6fc9559d330",
+    "title": "Anneal – Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal",
+    "domain": "github.com",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50818064",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-09T03:30:24Z",
+    "meta": {
+      "points": 367,
+      "comments": 114
+    },
+    "badges": [],
+    "lang": "en",
+    "also": [],
+    "category": "github",
+    "tags": [],
+    "score": 75,
+    "firstSeen": "2026-12-09T11:11:40.891Z"
+  },
+  "highlights": [
+    {
+      "id": "6130e30c0c4d",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50812260",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-08T18:25:27Z",
+      "meta": {
+        "points": 180,
+        "comments": 386
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 67,
+      "firstSeen": "2026-12-09T11:11:40.891Z"
+    },
+    {
+      "id": "1a7155e62889",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T05:52:48.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "video"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-09T11:11:40.891Z"
+    },
+    {
+      "id": "610b0155c102",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-09T11:11:40.891Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "1a7155e62889",
+        "title": "datasette 1.0a48",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:52:48.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "video"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "028d5d75929c",
+        "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+        "url": "https://anthropic.com/legal/aup",
+        "domain": "anthropic.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50819079",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T06:18:25Z",
+        "meta": {
+          "points": 49,
+          "comments": 3
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 49,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "6130e30c0c4d",
+        "title": "I am curious about the anti-AI motivations",
+        "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+        "domain": "twitter.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50812260",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T18:25:27Z",
+        "meta": {
+          "points": 180,
+          "comments": 386
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 67,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "9a633cb62f88",
+        "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+        "url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T04:01:29.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "video",
+          "image"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "3f850ce7c1cd",
+        "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+        "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T23:54:44.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "3c2921f4ee40",
+        "title": "AI made me quit my developer career",
+        "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+        "domain": "isellsoap.net",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50816789",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T00:33:18Z",
+        "meta": {
+          "points": 86,
+          "comments": 106
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "coding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "b20956a064cf",
+        "title": "A.I. may threaten vital tool for digital security, NSA fears",
+        "url": "https://nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+        "domain": "nytimes.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50812735",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T18:55:56Z",
+        "meta": {
+          "points": 54,
+          "comments": 76
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 48,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "15941f8b5516",
+        "title": "Building a networking switch ASIC chip",
+        "url": "https://essenceia.github.io/projects/expresso",
+        "domain": "essenceia.github.io",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50818230",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T03:59:54Z",
+        "meta": {
+          "points": 71,
+          "comments": 5
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "610b0155c102",
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "url": "https://arxiv.org/abs/2612.11759",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "051a08813405",
+        "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+        "url": "https://arxiv.org/abs/2612.11742",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.11742v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add hundreds of milliseconds per request…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "397b93882283",
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "url": "https://arxiv.org/abs/2612.11765",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "37ef355da384",
+        "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+        "url": "https://arxiv.org/abs/2612.11743",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.11743v1 Announce Type: new Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated:…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "b82c40f62662",
+        "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+        "url": "https://arxiv.org/abs/2612.11766",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents",
+          "image"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "ad7dea88ed16",
+        "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+        "url": "https://arxiv.org/abs/2612.11744",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a drafted action is safe. Each such…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "4054b79624bd",
+        "title": "The Datasette JSON API (Datasette Advent Day 8)",
+        "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T23:58:28.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "video"
+        ],
+        "score": 52,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "b698096323fe",
+        "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+        "url": "https://arxiv.org/abs/2612.11771",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 52,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "104d90dd833d",
+        "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+        "url": "https://arxiv.org/abs/2612.11745",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.11745v1 Announce Type: new Abstract: Decision models answer a typed question in one forward pass and return a probability for every option. I tested one hosted decision model, Jev, ten open decision models and one general-purpose language model on five Bengali tasks, zero-shot. Jev scored highest on all…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "0357812ed795",
+        "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+        "url": "https://arxiv.org/abs/2612.11820",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for a risk-sensitive reinforcement learning based model to reduce severe…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "coding"
+        ],
+        "score": 51,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "c6fc9559d330",
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50818064",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T03:30:24Z",
+        "meta": {
+          "points": 367,
+          "comments": 114
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 75,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "11838c419db6",
+        "title": "superstresser/claude-jailbreak — A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt inject",
+        "url": "https://github.com/superstresser/claude-jailbreak",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/superstresser/claude-jailbreak",
+        "summary": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T20:22:37Z",
+        "meta": {
+          "stars": 38,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "agents",
+          "coding"
+        ],
+        "score": 41,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "46f53f87334f",
+        "title": "keirioriawy1989/freelane — Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in Power",
+        "url": "https://github.com/keirioriawy1989/freelane",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/keirioriawy1989/freelane",
+        "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T22:05:56Z",
+        "meta": {
+          "stars": 176,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "coding"
+        ],
+        "score": 24,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "5f2a21e9819a",
+        "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+        "url": "https://github.com/riseandignite/minimail",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50807502",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-08T12:47:36Z",
+        "meta": {
+          "points": 42,
+          "comments": 24
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents"
+        ],
+        "score": 43,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "1741f50e6bd4",
+        "title": "mingzi206-gh/GemBridge — Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (",
+        "url": "https://github.com/mingzi206-gh/GemBridge",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/mingzi206-gh/GemBridge",
+        "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T10:15:39Z",
+        "meta": {
+          "stars": 179,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "google",
+          "mcp"
+        ],
+        "score": 19,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "8c494a7f891f",
+        "title": "michaelheina/threejs-cinematic-skill-for-agents — Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Code",
+        "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+        "summary": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-04T14:33:25Z",
+        "meta": {
+          "stars": 178,
+          "language": "JavaScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "agents",
+          "coding"
+        ],
+        "score": 19,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "0fd73ec89871",
+        "title": "yoorrard/hangeul-gosu — 한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인",
+        "url": "https://github.com/yoorrard/hangeul-gosu",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/yoorrard/hangeul-gosu",
+        "summary": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-06T13:43:54Z",
+        "meta": {
+          "stars": 121,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "anthropic",
+          "google",
+          "mcp"
+        ],
+        "score": 19,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      },
+      {
+        "id": "f62e36ccd75c",
+        "title": "pddamq/ReelFlow — Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/",
+        "url": "https://github.com/pddamq/ReelFlow",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/pddamq/ReelFlow",
+        "summary": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-04T02:52:50Z",
+        "meta": {
+          "stars": 125,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "zh",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "mcp",
+          "video"
+        ],
+        "score": 18,
+        "firstSeen": "2026-12-09T11:11:40.891Z"
+      }
+    ],
+    "founders": []
+  }
+}

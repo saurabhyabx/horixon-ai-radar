@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-08T23:30:18.012Z",
+  "updatedAt": "2026-12-09T11:11:40.891Z",
   "items": [
+    {
+      "id": "c76ae3362f17",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 79,
+      "sentAt": "2026-12-09T11:11:40.891Z",
+      "channels": []
+    },
+    {
+      "id": "9381283c9090",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "link": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 79,
+      "sentAt": "2026-12-09T11:11:40.891Z",
+      "channels": []
+    },
+    {
+      "id": "ba2b6b4d30f1",
+      "title": "google/medgemma-2-E4B-it (model)",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "link": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "why": "any-to-any · transformers · 542 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-09T11:11:40.891Z",
+      "channels": []
+    },
+    {
+      "id": "32a73805d662",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "why": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source": "OpenAI News",
+      "category": "products",
+      "score": 63,
+      "sentAt": "2026-12-09T11:11:40.891Z",
+      "channels": []
+    },
+    {
+      "id": "085e8ace2e03",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "why": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "source": "AWS Machine Learning",
+      "category": "products",
+      "score": 63,
+      "sentAt": "2026-12-09T11:11:40.891Z",
+      "channels": []
+    },
     {
       "id": "2b3c72b7cea8",
       "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 61,
       "sentAt": "2026-11-28T00:01:48.672Z",
-      "channels": []
-    },
-    {
-      "id": "74c0c0ba388d",
-      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (model)",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "link": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "why": "text-generation · gguf · 267 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 60,
-      "sentAt": "2026-11-28T00:01:48.672Z",
-      "channels": []
-    },
-    {
-      "id": "64f11cc42feb",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com",
-      "link": "https://bouncemarket.minhanhday.com",
-      "why": "",
-      "source": "Hacker News",
-      "category": "industry",
-      "score": 71,
-      "sentAt": "2026-11-28T00:01:48.672Z",
-      "channels": []
-    },
-    {
-      "id": "74835a583675",
-      "title": "The group chat where your AI talks behind your back",
-      "url": "https://construct22.com",
-      "link": "https://construct22.com",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 80,
-      "sentAt": "2026-11-27T13:48:22.457Z",
-      "channels": []
-    },
-    {
-      "id": "f809947e587d",
-      "title": "Hard Drive pricing has gotten bad",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
-      "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
-      "why": "",
-      "source": "Hacker News",
-      "category": "founders",
-      "score": 78,
-      "sentAt": "2026-11-27T13:48:22.457Z",
-      "channels": []
-    },
-    {
-      "id": "19dd4641586d",
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "link": "https://janlukas.blog/posts/ai-self-hosting",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 76,
-      "sentAt": "2026-11-27T13:48:22.457Z",
       "channels": []
     }
   ]
