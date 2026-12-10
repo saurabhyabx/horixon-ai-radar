@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-10T02:56:43.436Z",
+  "updatedAt": "2026-12-10T19:35:42.763Z",
   "items": [
+    {
+      "id": "9f60b26a6115",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "link": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 80,
+      "sentAt": "2026-12-10T19:35:42.763Z",
+      "channels": []
+    },
+    {
+      "id": "c75683e9a058",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "link": "https://github.com/QwenLM/Qwen-SVG",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 80,
+      "sentAt": "2026-12-10T19:35:42.763Z",
+      "channels": []
+    },
+    {
+      "id": "309d0c9ecfc1",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "why": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "source": "Google DeepMind",
+      "category": "products",
+      "score": 69,
+      "sentAt": "2026-12-10T19:35:42.763Z",
+      "channels": []
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "why": "",
+      "source": "Hugging Face Blog",
+      "category": "models",
+      "score": 65,
+      "sentAt": "2026-12-10T19:35:42.763Z",
+      "channels": []
+    },
+    {
+      "id": "af1207ad2425",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "why": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
+      "source": "AWS Machine Learning",
+      "category": "products",
+      "score": 65,
+      "sentAt": "2026-12-10T19:35:42.763Z",
+      "channels": []
+    },
     {
       "id": "1717187d1159",
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
@@ -1139,66 +1199,6 @@
       "category": "github",
       "score": 81,
       "sentAt": "2026-11-28T16:49:51.583Z",
-      "channels": []
-    },
-    {
-      "id": "00b58e4385b8",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 80,
-      "sentAt": "2026-11-28T16:49:51.583Z",
-      "channels": []
-    },
-    {
-      "id": "6e1690b6807c",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 78,
-      "sentAt": "2026-11-28T16:49:51.583Z",
-      "channels": []
-    },
-    {
-      "id": "f21d90605390",
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "link": "https://thesoapbox.email/archive/3",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 67,
-      "sentAt": "2026-11-28T07:40:17.240Z",
-      "channels": []
-    },
-    {
-      "id": "e3fd524c3c50",
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "link": "https://github.com/convex/convex-backend-skill/issues/64",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 65,
-      "sentAt": "2026-11-28T07:40:17.240Z",
-      "channels": []
-    },
-    {
-      "id": "3575fe1f68c2",
-      "title": "New York and California age gating rules go into effect in the new year",
-      "url": "https://eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-      "link": "https://eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 64,
-      "sentAt": "2026-11-28T07:40:17.240Z",
       "channels": []
     }
   ]

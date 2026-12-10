@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
   "issue": 17,
-  "generatedAt": "2026-12-10T02:56:45.708Z",
+  "generatedAt": "2026-12-10T19:35:45.734Z",
   "stats": {
-    "stories": 64,
-    "sources": 15,
-    "firstParty": 13,
+    "stories": 133,
+    "sources": 19,
+    "firstParty": 33,
     "readMinutes": 21
   },
   "lead": {
@@ -22,8 +22,8 @@
     "extraLinks": [],
     "publishedAt": "2026-12-09T21:16:45Z",
     "meta": {
-      "points": 412,
-      "comments": 221
+      "points": 719,
+      "comments": 342
     },
     "badges": [],
     "lang": "en",
@@ -35,29 +35,29 @@
   },
   "highlights": [
     {
-      "id": "0c723064f3e2",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "domain": "discuss.hashicorp.com",
+      "id": "9f60b26a6115",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "domain": "hyperknot.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50825254",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50837118",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-09T17:01:47Z",
+      "publishedAt": "2026-12-10T12:11:35Z",
       "meta": {
-        "points": 420,
-        "comments": 145
+        "points": 2598,
+        "comments": 684
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 79,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
+      "score": 80,
+      "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
       "id": "e76431827bf2",
@@ -91,18 +91,18 @@
       "firstSeen": "2026-12-10T02:56:43.436Z"
     },
     {
-      "id": "14fd495f21ac",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
+      "id": "309d0c9ecfc1",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "domain": "deepmind.google",
+      "source": "Google DeepMind",
       "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
       "meta": {},
       "badges": [
         "first-party"
@@ -111,17 +111,13 @@
       "also": [
         {
           "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50830140"
+          "url": "https://news.ycombinator.com/item?id=50838361"
         }
       ],
-      "category": "models",
-      "tags": [
-        "google",
-        "agents",
-        "coding"
-      ],
-      "score": 68,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
+      "category": "products",
+      "tags": [],
+      "score": 69,
+      "firstSeen": "2026-12-10T19:35:42.763Z"
     }
   ],
   "sections": {
@@ -191,6 +187,80 @@
         "firstSeen": "2026-12-10T02:56:43.436Z"
       },
       {
+        "id": "d144f5d457de",
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T19:15:09.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 65,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "4da6176eedd3",
+        "title": "ideogram-ai/Ideogram-4.6-dev (model)",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+        "summary": "image-to-image · diffusers · 559 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T19:35:42.805Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "9a54030e7cf3",
+        "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+        "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T18:52:09.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "coding"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
         "id": "4895bb8bd793",
         "title": "Nanbeige/Nanbeige4.3-3B (model)",
         "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
@@ -198,11 +268,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-        "summary": "text-generation · transformers · 473 likes",
+        "summary": "text-generation · transformers · 585 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-10T02:56:43.480Z",
+        "publishedAt": "2026-12-10T19:35:42.805Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -213,56 +283,75 @@
         "firstSeen": "2026-12-10T02:56:43.436Z"
       },
       {
-        "id": "4fd2cc89ad01",
-        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-        "domain": "huggingface.co",
-        "source": "Hugging Face Blog",
+        "id": "462c3e4ce92d",
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
         "sourceKey": "rss",
-        "sourceUrl": "https://huggingface.co/blog/feed.xml",
-        "summary": "",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T19:14:53.000Z",
+        "publishedAt": "2026-12-10T18:49:39.000Z",
         "meta": {},
-        "badges": [
-          "first-party"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "nvidia"
+          "google",
+          "coding"
         ],
-        "score": 62,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 59,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
-        "id": "550e879ddd76",
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "domain": "openai.com",
-        "source": "OpenAI News",
+        "id": "4d9ab6bff8e1",
+        "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+        "url": "https://wired.com/story/great-the-robots-are-speaking-in-tongues-now",
+        "domain": "wired.com",
+        "source": "Wired AI",
         "sourceKey": "rss",
-        "sourceUrl": "https://openai.com/news/rss.xml",
-        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "publishedAt": "2026-12-10T18:38:50.000Z",
         "meta": {},
-        "badges": [
-          "first-party"
-        ],
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "a53e8e7f73d0",
+        "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+        "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T17:25:57.000Z",
+        "meta": {},
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "models",
         "tags": [
-          "openai"
+          "google"
         ],
-        "score": 61,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 58,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
         "id": "88bb3f2e1967",
@@ -290,107 +379,6 @@
         ],
         "score": 58,
         "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "c5b376396022",
-        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "url": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-        "domain": "theverge.com",
-        "source": "The Verge AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T23:19:04.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "openai"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "e1b34cb7b142",
-        "title": "[AINews] Nano Banana 3: Editability is All You Need",
-        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
-        "domain": "latent.space",
-        "source": "Latent Space",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.latent.space/feed",
-        "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T12:07:44.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "google",
-          "image"
-        ],
-        "score": 53,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "ca703b2957d0",
-        "title": "Theta – A foundation model trained on neural network weights directly",
-        "url": "https://weightspacelabs.ai/theta",
-        "domain": "weightspacelabs.ai",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50823377",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T14:59:58Z",
-        "meta": {
-          "points": 495,
-          "comments": 167
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [],
-        "score": 78,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "ea44eb69e4ac",
-        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-        "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-        "domain": "aisi.gov.uk",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50826435",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T18:24:12Z",
-        "meta": {
-          "points": 343,
-          "comments": 120
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "anthropic"
-        ],
-        "score": 73,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
       }
     ],
     "products": [
@@ -408,8 +396,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-09T21:16:45Z",
         "meta": {
-          "points": 412,
-          "comments": 221
+          "points": 719,
+          "comments": 342
         },
         "badges": [],
         "lang": "en",
@@ -420,43 +408,72 @@
         "firstSeen": "2026-12-10T02:56:43.436Z"
       },
       {
-        "id": "0c723064f3e2",
-        "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-        "domain": "discuss.hashicorp.com",
+        "id": "9f60b26a6115",
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+        "domain": "hyperknot.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50825254",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50837118",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T17:01:47Z",
+        "publishedAt": "2026-12-10T12:11:35Z",
         "meta": {
-          "points": 420,
-          "comments": 145
+          "points": 2598,
+          "comments": 684
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 79,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 80,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
-        "id": "5f4904d937a4",
-        "title": "Enable safe agentic payments through your agent with AgentCore payments",
-        "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+        "id": "309d0c9ecfc1",
+        "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+        "domain": "deepmind.google",
+        "source": "Google DeepMind",
+        "sourceKey": "rss",
+        "sourceUrl": "https://deepmind.google/blog/rss.xml",
+        "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T13:59:25.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50838361"
+          }
+        ],
+        "category": "products",
+        "tags": [],
+        "score": 69,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "af1207ad2425",
+        "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+        "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
         "domain": "aws.amazon.com",
         "source": "AWS Machine Learning",
         "sourceKey": "rss",
         "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+        "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T17:59:42.000Z",
+        "publishedAt": "2026-12-10T19:11:01.000Z",
         "meta": {},
         "badges": [
           "first-party"
@@ -467,22 +484,22 @@
         "tags": [
           "agents"
         ],
-        "score": 61,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 65,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
-        "id": "d51a8aa4f9d5",
-        "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-        "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
-        "domain": "aws.amazon.com",
-        "source": "AWS Machine Learning",
+        "id": "a89af57cf2dd",
+        "title": "New updates to SynthID Detector",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
         "sourceKey": "rss",
-        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "publishedAt": "2026-12-10T17:00:00.000Z",
         "meta": {},
         "badges": [
           "first-party"
@@ -491,156 +508,167 @@
         "also": [],
         "category": "products",
         "tags": [
-          "agents",
-          "coding"
+          "google"
         ],
-        "score": 60,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 64,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
-        "id": "0ecba7bc17e6",
-        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
+        "id": "2ec9060bd953",
+        "title": "Accurate, robust transcription for real-world audio",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+        "domain": "deepmind.google",
+        "source": "Google DeepMind",
         "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "sourceUrl": "https://deepmind.google/blog/rss.xml",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-10T02:00:00.000Z",
+        "publishedAt": "2026-12-10T17:06:40.000Z",
         "meta": {},
-        "badges": [],
+        "badges": [
+          "first-party"
+        ],
         "lang": "en",
         "also": [],
         "category": "products",
-        "tags": [],
-        "score": 59,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "tags": [
+          "voice"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
-        "id": "eb05ed311a74",
-        "title": "datasette-llama-server-mac 1.1.1a0",
-        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
-        "domain": "simonwillison.net",
-        "source": "Simon Willison",
+        "id": "1112027d5901",
+        "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+        "domain": "blogs.nvidia.com",
+        "source": "NVIDIA Blog",
         "sourceKey": "rss",
-        "sourceUrl": "https://simonwillison.net/atom/everything/",
-        "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command:…",
+        "sourceUrl": "https://blogs.nvidia.com/feed/",
+        "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios,…",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T22:58:54.000Z",
+        "publishedAt": "2026-12-10T17:00:35.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "nvidia",
+          "agents",
+          "coding"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "6038bf24f14a",
+        "title": "Investing in San Francisco",
+        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T15:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "cf110853a2fa",
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google"
+        ],
+        "score": 62,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "49638c0a8c9f",
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T19:29:32.000Z",
         "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [
-          "meta",
-          "agents",
-          "video"
+          "google",
+          "coding",
+          "voice"
         ],
-        "score": 56,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "e515b2b40b59",
-        "title": "Fraud prevention as a catalyst for growth",
-        "url": "https://technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
-        "domain": "technologyreview.com",
-        "source": "MIT Technology Review AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T14:22:13.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 52,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "a4f44e3c4820",
-        "title": "hf-Asdqqq/wan2-2-i2v-v3 (Space)",
-        "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-        "domain": "huggingface.co",
-        "source": "Hugging Face",
-        "sourceKey": "huggingface",
-        "sourceUrl": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-        "summary": "Trending demo · gradio · 133 likes",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-10T02:56:43.480Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 49,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "d724972858ae",
-        "title": "Why are we taking AI executives seriously?",
-        "url": "https://news.ycombinator.com/item?id=50822944",
-        "domain": "news.ycombinator.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50822944",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T14:23:33Z",
-        "meta": {
-          "points": 746,
-          "comments": 702
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 78,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "34d2663a43ca",
-        "title": "Ask HN: What are the best resources/examples for writing well?",
-        "url": "https://news.ycombinator.com/item?id=50820868",
-        "domain": "news.ycombinator.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50820868",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T10:29:58Z",
-        "meta": {
-          "points": 276,
-          "comments": 190
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 67,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "score": 59,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       }
     ],
     "industry": [
+      {
+        "id": "9143555c617d",
+        "title": "Cryptography for normies",
+        "url": "https://theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T17:37:01.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
       {
         "id": "632d89193a91",
         "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -688,154 +716,9 @@
         ],
         "score": 57,
         "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "31333bd81bd6",
-        "title": "Nvidia just issued a slew of new warnings about problems with its business",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-10T00:38:14.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "industry",
-        "tags": [
-          "nvidia"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "2a21f106b4b7",
-        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-        "url": "https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-        "domain": "theverge.com",
-        "source": "The Verge AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T18:20:18.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "industry",
-        "tags": [],
-        "score": 54,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "0a885c896214",
-        "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-        "url": "https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
-        "domain": "reuters.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50823054",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T14:33:33Z",
-        "meta": {
-          "points": 117,
-          "comments": 169
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "industry",
-        "tags": [
-          "nvidia"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "f4d0bb4938f2",
-        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T21:48:56.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "industry",
-        "tags": [
-          "nvidia"
-        ],
-        "score": 51,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "1eb0fd16f6a8",
-        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T20:53:13.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "industry",
-        "tags": [],
-        "score": 48,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
       }
     ],
     "research": [
-      {
-        "id": "756019390af2",
-        "title": "We’re co-designing an AI research assistant for policymakers.",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-        "domain": "blog.google",
-        "source": "Google AI Blog",
-        "sourceKey": "rss",
-        "sourceUrl": "https://blog.google/technology/ai/rss/",
-        "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T17:00:00.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [
-          "google"
-        ],
-        "score": 59,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
       {
         "id": "541f845477ae",
         "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -859,6 +742,98 @@
         ],
         "score": 54,
         "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "d8f8da51adca",
+        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+        "url": "https://arxiv.org/abs/2612.13797",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "coding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "fc55a24f9ad7",
+        "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+        "url": "https://arxiv.org/abs/2612.13750",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "meta"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "7af97cd9fa28",
+        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+        "url": "https://arxiv.org/abs/2612.13798",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "9346221def51",
+        "title": "Large language models' biased associations towards people with HIV",
+        "url": "https://arxiv.org/abs/2612.13754",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.13754v1 Announce Type: new Abstract: As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated their responses to two survey questions…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
         "id": "cb517d005a38",
@@ -885,28 +860,6 @@
           "agents"
         ],
         "score": 59,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "bbd0e49b6ee3",
-        "title": "AI’s Jevons paradox may be losing steam",
-        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T20:04:30.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [],
-        "score": 46,
         "firstSeen": "2026-12-10T02:56:43.436Z"
       }
     ],
@@ -962,56 +915,6 @@
         "firstSeen": "2026-12-10T02:56:43.436Z"
       },
       {
-        "id": "ea9365aaf40a",
-        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-        "domain": "huggingface.co",
-        "source": "Hugging Face Blog",
-        "sourceKey": "rss",
-        "sourceUrl": "https://huggingface.co/blog/feed.xml",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T17:04:49.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "agents"
-        ],
-        "score": 59,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "9afdedf84164",
-        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-        "url": "https://wired.com/story/openai-power-users-water-and-energy-use",
-        "domain": "wired.com",
-        "source": "Wired AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T21:00:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "openai"
-        ],
-        "score": 55,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
         "id": "8497bf0be790",
         "title": "fiendpelicanmarch/OllamaDesktop — Windows desktop interface for Ollama with local LLM chat, model management, conversation history and",
         "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
@@ -1054,7 +957,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-09T13:15:21Z",
         "meta": {
-          "stars": 118,
+          "stars": 121,
           "language": null
         },
         "badges": [
@@ -1070,18 +973,95 @@
         "firstSeen": "2026-12-10T02:56:43.436Z"
       },
       {
-        "id": "e97d2670864d",
-        "title": "12 years of the GitHub Security Bug Bounty program",
-        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
-        "domain": "blog.github.com",
-        "source": "GitHub Blog",
-        "sourceKey": "rss",
-        "sourceUrl": "https://github.blog/feed/",
-        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+        "id": "c75683e9a058",
+        "title": "Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50837516",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T17:01:50.000Z",
+        "publishedAt": "2026-12-10T12:50:21Z",
+        "meta": {
+          "points": 493,
+          "comments": 73
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 80,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "c90ae25b73dd",
+        "title": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50833569",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T04:39:10Z",
+        "meta": {
+          "points": 477,
+          "comments": 166
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 77,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "e48dacd50913",
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50832741",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T02:39:35Z",
+        "meta": {
+          "points": 321,
+          "comments": 202
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "meta"
+        ],
+        "score": 70,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
+      },
+      {
+        "id": "26704865ba4f",
+        "title": "Honoring human rights defenders",
+        "url": "https://openai.com/index/honoring-human-rights-defenders",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T14:00:00.000Z",
         "meta": {},
         "badges": [
           "first-party"
@@ -1089,9 +1069,11 @@
         "lang": "en",
         "also": [],
         "category": "github",
-        "tags": [],
-        "score": 58,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "tags": [
+          "openai"
+        ],
+        "score": 61,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       },
       {
         "id": "0d82f49dcbda",
@@ -1107,101 +1089,42 @@
         "extraLinks": [],
         "publishedAt": "2026-12-09T19:05:35Z",
         "meta": {
-          "points": 159,
-          "comments": 39
+          "points": 290,
+          "comments": 94
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [],
-        "score": 57,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "3e3d6cd3c0b4",
-        "title": "MayorBurst81/TanStack-AI-Toolkit — TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal ex",
-        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
-        "summary": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T13:14:34Z",
-        "meta": {
-          "stars": 116,
-          "language": null
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "agents",
-          "coding"
-        ],
-        "score": 42,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
-      },
-      {
-        "id": "c57ededb6d40",
-        "title": "NavyAccountant/AI-SDK-TypeScript-Toolkit — AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
-        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
-        "summary": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-09T13:14:37Z",
-        "meta": {
-          "stars": 116,
-          "language": null
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "agents"
-        ],
-        "score": 42,
+        "score": 61,
         "firstSeen": "2026-12-10T02:56:43.436Z"
       }
     ],
     "founders": [
       {
-        "id": "386249681c5e",
-        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
+        "id": "1db7d8237c51",
+        "title": "Our work with the Farm Bureau to support U.S. farmers",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
         "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-09T22:19:32.000Z",
+        "publishedAt": "2026-12-10T16:00:00.000Z",
         "meta": {},
-        "badges": [],
+        "badges": [
+          "first-party"
+        ],
         "lang": "en",
         "also": [],
         "category": "founders",
-        "tags": [
-          "funding"
-        ],
-        "score": 53,
-        "firstSeen": "2026-12-10T02:56:43.436Z"
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-10T19:35:42.763Z"
       }
     ]
   }
