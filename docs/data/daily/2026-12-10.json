@@ -1,0 +1,1208 @@
+{
+  "date": "2026-12-10",
+  "issue": 17,
+  "generatedAt": "2026-12-10T02:56:45.708Z",
+  "stats": {
+    "stories": 64,
+    "sources": 15,
+    "firstParty": 13,
+    "readMinutes": 21
+  },
+  "lead": {
+    "id": "1717187d1159",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+    "domain": "oaklandside.org",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50828982",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-09T21:16:45Z",
+    "meta": {
+      "points": 412,
+      "comments": 221
+    },
+    "badges": [],
+    "lang": "en",
+    "also": [],
+    "category": "products",
+    "tags": [],
+    "score": 81,
+    "firstSeen": "2026-12-10T02:56:43.436Z"
+  },
+  "highlights": [
+    {
+      "id": "0c723064f3e2",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "domain": "discuss.hashicorp.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50825254",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T17:01:47Z",
+      "meta": {
+        "points": 420,
+        "comments": 145
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 79,
+      "firstSeen": "2026-12-10T02:56:43.436Z"
+    },
+    {
+      "id": "e76431827bf2",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50828791"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 70,
+      "firstSeen": "2026-12-10T02:56:43.436Z"
+    },
+    {
+      "id": "14fd495f21ac",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50830140"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "google",
+        "agents",
+        "coding"
+      ],
+      "score": 68,
+      "firstSeen": "2026-12-10T02:56:43.436Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "e76431827bf2",
+        "title": "How much water and electricity does AI use?",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T09:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50828791"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 70,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "14fd495f21ac",
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T22:30:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50830140"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "google",
+          "agents",
+          "coding"
+        ],
+        "score": 68,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "4895bb8bd793",
+        "title": "Nanbeige/Nanbeige4.3-3B (model)",
+        "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+        "summary": "text-generation · transformers · 473 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T02:56:43.480Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 63,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "4fd2cc89ad01",
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T19:14:53.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 62,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "550e879ddd76",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 61,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "88bb3f2e1967",
+        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T23:56:27.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "meta",
+          "agents",
+          "coding",
+          "video"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "c5b376396022",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "url": "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T23:19:04.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "e1b34cb7b142",
+        "title": "[AINews] Nano Banana 3: Editability is All You Need",
+        "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T12:07:44.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google",
+          "image"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "ca703b2957d0",
+        "title": "Theta – A foundation model trained on neural network weights directly",
+        "url": "https://weightspacelabs.ai/theta",
+        "domain": "weightspacelabs.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50823377",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T14:59:58Z",
+        "meta": {
+          "points": 495,
+          "comments": 167
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 78,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "ea44eb69e4ac",
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "domain": "aisi.gov.uk",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50826435",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T18:24:12Z",
+        "meta": {
+          "points": 343,
+          "comments": 120
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 73,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "1717187d1159",
+        "title": "After Oakland installed classroom air purifiers, kids missed less school",
+        "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+        "domain": "oaklandside.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50828982",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T21:16:45Z",
+        "meta": {
+          "points": 412,
+          "comments": 221
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 81,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "0c723064f3e2",
+        "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "domain": "discuss.hashicorp.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50825254",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:01:47Z",
+        "meta": {
+          "points": 420,
+          "comments": 145
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 79,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "5f4904d937a4",
+        "title": "Enable safe agentic payments through your agent with AgentCore payments",
+        "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same conversation.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:59:42.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 61,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "d51a8aa4f9d5",
+        "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+        "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:59:36.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 60,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "0ecba7bc17e6",
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T02:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "eb05ed311a74",
+        "title": "datasette-llama-server-mac 1.1.1a0",
+        "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command:…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T22:58:54.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "meta",
+          "agents",
+          "video"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "e515b2b40b59",
+        "title": "Fraud prevention as a catalyst for growth",
+        "url": "https://technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T14:22:13.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "a4f44e3c4820",
+        "title": "hf-Asdqqq/wan2-2-i2v-v3 (Space)",
+        "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+        "summary": "Trending demo · gradio · 133 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T02:56:43.480Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 49,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "d724972858ae",
+        "title": "Why are we taking AI executives seriously?",
+        "url": "https://news.ycombinator.com/item?id=50822944",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50822944",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T14:23:33Z",
+        "meta": {
+          "points": 746,
+          "comments": 702
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 78,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "34d2663a43ca",
+        "title": "Ask HN: What are the best resources/examples for writing well?",
+        "url": "https://news.ycombinator.com/item?id=50820868",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50820868",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T10:29:58Z",
+        "meta": {
+          "points": 276,
+          "comments": 190
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 67,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "632d89193a91",
+        "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+        "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T21:15:28.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "13c0fb3d7ca2",
+        "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+        "url": "https://wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T22:45:59.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "31333bd81bd6",
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T00:38:14.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "2a21f106b4b7",
+        "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+        "url": "https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T18:20:18.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "0a885c896214",
+        "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+        "url": "https://reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09",
+        "domain": "reuters.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50823054",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T14:33:33Z",
+        "meta": {
+          "points": 117,
+          "comments": 169
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "f4d0bb4938f2",
+        "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+        "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T21:48:56.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 51,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "1eb0fd16f6a8",
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T20:53:13.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 48,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "756019390af2",
+        "title": "We’re co-designing an AI research assistant for policymakers.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "google"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "541f845477ae",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T14:54:05.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "cb517d005a38",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai",
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "bbd0e49b6ee3",
+        "title": "AI’s Jevons paradox may be losing steam",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T20:04:30.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 46,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "474adca662cd",
+        "title": "GitHub availability report: November 2026",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-10T01:36:41.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 64,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "44846521f1a0",
+        "title": "Creative coding from algoraves to quantum computing",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T18:29:37.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "coding"
+        ],
+        "score": 60,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "ea9365aaf40a",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:04:49.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "9afdedf84164",
+        "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+        "url": "https://wired.com/story/openai-power-users-water-and-energy-use",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T21:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "8497bf0be790",
+        "title": "fiendpelicanmarch/OllamaDesktop — Windows desktop interface for Ollama with local LLM chat, model management, conversation history and",
+        "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+        "summary": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T23:12:19Z",
+        "meta": {
+          "stars": 592,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "meta"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "de1cf3a6b0a7",
+        "title": "QuarkLocksmithDetect/AI-Engineering-Lab — AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-wo",
+        "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+        "summary": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T13:15:21Z",
+        "meta": {
+          "stars": 118,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents"
+        ],
+        "score": 42,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "e97d2670864d",
+        "title": "12 years of the GitHub Security Bug Bounty program",
+        "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T17:01:50.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "0d82f49dcbda",
+        "title": "GPUI Has Its Own Repository",
+        "url": "https://zed.dev/blog/gpui-own-repository",
+        "domain": "zed.dev",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50827147",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T19:05:35Z",
+        "meta": {
+          "points": 159,
+          "comments": 39
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "3e3d6cd3c0b4",
+        "title": "MayorBurst81/TanStack-AI-Toolkit — TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal ex",
+        "url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+        "summary": "TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T13:14:34Z",
+        "meta": {
+          "stars": 116,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 42,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      },
+      {
+        "id": "c57ededb6d40",
+        "title": "NavyAccountant/AI-SDK-TypeScript-Toolkit — AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+        "url": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit",
+        "summary": "AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T13:14:37Z",
+        "meta": {
+          "stars": 116,
+          "language": null
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents"
+        ],
+        "score": 42,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ],
+    "founders": [
+      {
+        "id": "386249681c5e",
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T22:19:32.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "funding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-10T02:56:43.436Z"
+      }
+    ]
+  }
+}
