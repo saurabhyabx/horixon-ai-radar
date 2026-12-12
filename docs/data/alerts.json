@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-11T10:11:23.722Z",
+  "updatedAt": "2026-12-12T05:49:09.055Z",
   "items": [
+    {
+      "id": "a0beaac744c1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "why": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI News",
+      "category": "models",
+      "score": 91,
+      "sentAt": "2026-12-12T05:49:09.055Z",
+      "channels": []
+    },
+    {
+      "id": "ecd947f27e2c",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 77,
+      "sentAt": "2026-12-12T05:49:09.055Z",
+      "channels": []
+    },
+    {
+      "id": "a11d57f90ec8",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 77,
+      "sentAt": "2026-12-12T05:49:09.055Z",
+      "channels": []
+    },
+    {
+      "id": "a3d134d1bc04",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+      "why": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security and observability…",
+      "source": "AWS Machine Learning",
+      "category": "products",
+      "score": 60,
+      "sentAt": "2026-12-12T05:49:09.055Z",
+      "channels": []
+    },
+    {
+      "id": "8c1be17c4ba0",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
+      "why": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "category": "github",
+      "score": 60,
+      "sentAt": "2026-12-12T05:49:09.055Z",
+      "channels": []
+    },
     {
       "id": "eccf946fc529",
       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 63,
       "sentAt": "2026-11-30T21:22:19.928Z",
-      "channels": []
-    },
-    {
-      "id": "d29d74c6430c",
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "link": "https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 72,
-      "sentAt": "2026-11-30T08:08:34.432Z",
-      "channels": []
-    },
-    {
-      "id": "1af241637b31",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "link": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 70,
-      "sentAt": "2026-11-30T08:08:34.432Z",
-      "channels": []
-    },
-    {
-      "id": "00d9fb80f81b",
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "why": "",
-      "source": "Hacker News",
-      "category": "industry",
-      "score": 67,
-      "sentAt": "2026-11-30T08:08:34.432Z",
-      "channels": []
-    },
-    {
-      "id": "df7354f9899b",
-      "title": "Google account banned due to Gemini usage?",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 79,
-      "sentAt": "2026-11-29T22:39:32.135Z",
-      "channels": []
-    },
-    {
-      "id": "abb9f28457f6",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "link": "https://arxiv.org/abs/2611.27425",
-      "why": "",
-      "source": "Hacker News",
-      "category": "research",
-      "score": 60,
-      "sentAt": "2026-11-29T22:39:32.135Z",
       "channels": []
     }
   ]

@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-11T10:11:23.722Z",
+  "generatedAt": "2026-12-12T05:49:09.055Z",
   "items": [
+    {
+      "id": "a0beaac744c1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        },
+        {
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/atom/everything/"
+        }
+      ],
+      "category": "models",
+      "tags": [],
+      "score": 91,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
     {
       "id": "d7c31a933606",
       "title": "Qwen/Qwen4-35B-A3B (model)",
@@ -9,11 +42,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 8213 likes",
+      "summary": "image-text-to-text · transformers · 8642 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T10:11:23.761Z",
+      "publishedAt": "2026-12-12T05:49:09.086Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -24,31 +57,6 @@
       ],
       "score": 82,
       "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "1717187d1159",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
-      "domain": "oaklandside.org",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50828982",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-09T21:16:45Z",
-      "meta": {
-        "points": 734,
-        "comments": 364
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 81,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
     },
     {
       "id": "eccf946fc529",
@@ -64,8 +72,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-11T02:39:54Z",
       "meta": {
-        "points": 597,
-        "comments": 299
+        "points": 939,
+        "comments": 483
       },
       "badges": [],
       "lang": "en",
@@ -89,8 +97,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-11T05:00:21Z",
       "meta": {
-        "points": 438,
-        "comments": 93
+        "points": 1113,
+        "comments": 195
       },
       "badges": [],
       "lang": "en",
@@ -101,6 +109,31 @@
       ],
       "score": 80,
       "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "9f60b26a6115",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "domain": "hyperknot.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50837118",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-10T12:11:35Z",
+      "meta": {
+        "points": 3089,
+        "comments": 885
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 80,
+      "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
       "id": "34d40a7d42d2",
@@ -116,7 +149,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-10T16:25:28Z",
       "meta": {
-        "stars": 2881,
+        "stars": 5221,
         "language": "Python"
       },
       "badges": [
@@ -159,39 +192,6 @@
       "tags": [],
       "score": 70,
       "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "14fd495f21ac",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-09T22:30:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50830140"
-        }
-      ],
-      "category": "models",
-      "tags": [
-        "google",
-        "agents",
-        "coding"
-      ],
-      "score": 68,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
     },
     {
       "id": "d144f5d457de",
@@ -324,30 +324,6 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "474adca662cd",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
-      "domain": "blog.github.com",
-      "source": "GitHub Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://github.blog/feed/",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T01:36:41.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 64,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
-    },
-    {
       "id": "4da6176eedd3",
       "title": "ideogram-ai/Ideogram-4.6-dev (model)",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
@@ -355,11 +331,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "summary": "image-to-image · diffusers · 720 likes",
+      "summary": "image-to-image · diffusers · 847 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T10:11:23.761Z",
+      "publishedAt": "2026-12-12T05:49:09.086Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -457,11 +433,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "summary": "text-generation · transformers · 670 likes",
+      "summary": "text-generation · transformers · 1165 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T10:11:23.761Z",
+      "publishedAt": "2026-12-12T05:49:09.086Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -498,32 +474,6 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "4fd2cc89ad01",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-09T19:14:53.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "nvidia"
-      ],
-      "score": 62,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
-    },
-    {
       "id": "26704865ba4f",
       "title": "Honoring human rights defenders",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
@@ -545,6 +495,33 @@
       "category": "github",
       "tags": [
         "openai"
+      ],
+      "score": 61,
+      "firstSeen": "2026-12-10T19:35:42.763Z"
+    },
+    {
+      "id": "bc75fa071059",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "google",
+        "voice"
       ],
       "score": 61,
       "firstSeen": "2026-12-10T19:35:42.763Z"
@@ -576,32 +553,6 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "550e879ddd76",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
-    },
-    {
       "id": "8c1be17c4ba0",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
@@ -626,30 +577,28 @@
       "firstSeen": "2026-12-11T10:11:23.722Z"
     },
     {
-      "id": "44846521f1a0",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "domain": "blog.github.com",
-      "source": "GitHub Blog",
+      "id": "dd771960aa9c",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "domain": "deepmind.google",
+      "source": "Google DeepMind",
       "sourceKey": "rss",
-      "sourceUrl": "https://github.blog/feed/",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "github",
-      "tags": [
-        "coding"
-      ],
-      "score": 60,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
+      "category": "products",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
       "id": "560b7169823c",
@@ -670,6 +619,30 @@
       "also": [],
       "category": "products",
       "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "5f3bbff17d39",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding"
+      ],
       "score": 59,
       "firstSeen": "2026-12-11T10:11:23.722Z"
     },
@@ -747,26 +720,54 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "0ecba7bc17e6",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+      "id": "b4ac807f8d77",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai",
+        "video",
+        "voice"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "f5ce7f711bc0",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
       "domain": "techcrunch.com",
       "source": "TechCrunch AI",
       "sourceKey": "rss",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
+      "tags": [
+        "agents"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
     }
   ]
 }
