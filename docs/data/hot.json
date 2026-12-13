@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:49:09.055Z",
+  "generatedAt": "2026-12-13T00:00:11.941Z",
   "items": [
     {
       "id": "a0beaac744c1",
@@ -21,10 +21,6 @@
       "lang": "en",
       "also": [
         {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50857431"
-        },
-        {
           "source": "Simon Willison",
           "url": "https://simonwillison.net/atom/everything/"
         }
@@ -42,11 +38,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 8642 likes",
+      "summary": "image-text-to-text · transformers · 8885 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T05:49:09.086Z",
+      "publishedAt": "2026-12-13T00:00:11.970Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -72,8 +68,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-11T02:39:54Z",
       "meta": {
-        "points": 939,
-        "comments": 483
+        "points": 970,
+        "comments": 499
       },
       "badges": [],
       "lang": "en",
@@ -97,8 +93,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-11T05:00:21Z",
       "meta": {
-        "points": 1113,
-        "comments": 195
+        "points": 1144,
+        "comments": 200
       },
       "badges": [],
       "lang": "en",
@@ -111,231 +107,69 @@
       "firstSeen": "2026-12-11T10:11:23.722Z"
     },
     {
-      "id": "9f60b26a6115",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
-      "domain": "hyperknot.com",
+      "id": "ecd947f27e2c",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "domain": "twitter.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50837118",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50855390",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-10T12:11:35Z",
+      "publishedAt": "2026-12-11T16:36:22Z",
       "meta": {
-        "points": 3089,
-        "comments": 885
+        "points": 508,
+        "comments": 355
       },
       "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 80,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "34d40a7d42d2",
-      "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/51bodila/all-uncensored-ai",
-      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T16:25:28Z",
-      "meta": {
-        "stars": 5221,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "meta"
-      ],
-      "score": 74,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "309d0c9ecfc1",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "domain": "deepmind.google",
-      "source": "Google DeepMind",
-      "sourceKey": "rss",
-      "sourceUrl": "https://deepmind.google/blog/rss.xml",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50838361"
-        }
-      ],
-      "category": "products",
-      "tags": [],
-      "score": 70,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "d144f5d457de",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T19:15:09.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [],
-      "score": 65,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "af1207ad2425",
-      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fixed them.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T19:11:01.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
       "tags": [
-        "agents"
+        "anthropic"
       ],
-      "score": 65,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
+      "score": 77,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
-      "id": "a89af57cf2dd",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google"
-      ],
-      "score": 64,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "2ec9060bd953",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "domain": "deepmind.google",
-      "source": "Google DeepMind",
-      "sourceKey": "rss",
-      "sourceUrl": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:06:40.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "voice"
-      ],
-      "score": 64,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "1112027d5901",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios,…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:00:35.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "nvidia",
-        "agents",
-        "coding"
-      ],
-      "score": 64,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "4da6176eedd3",
-      "title": "ideogram-ai/Ideogram-4.6-dev (model)",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "id": "e1a81779045a",
+      "title": "ACE-Music/ACE-Music-V1-Flash (model)",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "summary": "image-to-image · diffusers · 847 likes",
+      "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "summary": "text-to-audio · ace-music · 429 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T05:49:09.086Z",
+      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "50a8688eec22",
+      "title": "ukisai/Swift-Qwen4-35B-A3B (model)",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "summary": "image-text-to-text · transformers · 296 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T00:00:11.970Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -345,236 +179,7 @@
         "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "6038bf24f14a",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "42d3eac7fee0",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "9a54030e7cf3",
-      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T18:52:09.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "coding"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "4895bb8bd793",
-      "title": "Nanbeige/Nanbeige4.3-3B (model)",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "summary": "text-generation · transformers · 1165 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:49:09.086Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 63,
-      "firstSeen": "2026-12-10T02:56:43.436Z"
-    },
-    {
-      "id": "cf110853a2fa",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google"
-      ],
-      "score": 62,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "26704865ba4f",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "openai"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "bc75fa071059",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google",
-        "voice"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "617c5fe85343",
-      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tuning a small model…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T17:09:29.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "agents"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "8c1be17c4ba0",
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "domain": "blog.github.com",
-      "source": "GitHub Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://github.blog/feed/",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T22:01:44.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 60,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
+      "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
       "id": "dd771960aa9c",
@@ -597,6 +202,33 @@
       "also": [],
       "category": "products",
       "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "4763bfe7d1fa",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "anthropic",
+        "agents"
+      ],
       "score": 59,
       "firstSeen": "2026-12-12T05:49:09.055Z"
     },
@@ -647,77 +279,57 @@
       "firstSeen": "2026-12-11T10:11:23.722Z"
     },
     {
-      "id": "462c3e4ce92d",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+      "id": "534a152f98bc",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
       "domain": "techcrunch.com",
       "source": "TechCrunch AI",
       "sourceKey": "rss",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-10T18:49:39.000Z",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "founders",
       "tags": [
-        "google",
-        "coding"
+        "google"
       ],
-      "score": 59,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
+      "score": 58,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
-      "id": "49638c0a8c9f",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
+      "id": "ee664cb86545",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google…",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-10T19:29:32.000Z",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google",
-        "coding",
-        "voice"
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50869544"
+        }
       ],
-      "score": 59,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "4d9ab6bff8e1",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "url": "https://wired.com/story/great-the-robots-are-speaking-in-tongues-now",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-10T18:38:50.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-10T19:35:42.763Z"
+      "category": "github",
+      "tags": [
+        "openai"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
       "id": "b4ac807f8d77",
@@ -768,6 +380,360 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "4ca305deafd7",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T08:30:19.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "15f1b804cfa5",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "agents",
+        "video"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "8582da8610c6",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "246982eb155e",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "8b483920e327",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "894290e0b7f9",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "google"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "5355003ce5c8",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "open-source"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "2c61b796a68c",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding",
+        "video",
+        "image",
+        "voice"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "4f4bac182df7",
+      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+      "url": "https://wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T00:00:13.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "1cb048ba5fe5",
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry in the context…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "093b2a1bbde4",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 54,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "1b10d6a7f715",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "domain": "technologyreview.com",
+      "source": "MIT Technology Review AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 54,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "b5a8f93887bb",
+      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+      "url": "https://arxiv.org/abs/2612.15511",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 54,
+      "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "a23d0fd29f30",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents",
+        "coding",
+        "video"
+      ],
+      "score": 53,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "6abf35e9d2b5",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T10:30:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 52,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
     }
   ]
 }

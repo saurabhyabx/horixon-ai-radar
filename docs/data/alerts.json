@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-12T05:49:09.055Z",
+  "updatedAt": "2026-12-13T00:00:11.941Z",
   "items": [
+    {
+      "id": "e1872195c96c",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+      "link": "https://danshapiro.com/blog/2026/12/search-smuggling",
+      "why": "",
+      "source": "Hacker News",
+      "category": "research",
+      "score": 76,
+      "sentAt": "2026-12-13T00:00:11.941Z",
+      "channels": []
+    },
+    {
+      "id": "c1f065810919",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 76,
+      "sentAt": "2026-12-13T00:00:11.941Z",
+      "channels": []
+    },
+    {
+      "id": "e1a81779045a",
+      "title": "ACE-Music/ACE-Music-V1-Flash (model)",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "why": "text-to-audio · ace-music · 429 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-13T00:00:11.941Z",
+      "channels": []
+    },
+    {
+      "id": "50a8688eec22",
+      "title": "ukisai/Swift-Qwen4-35B-A3B (model)",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "why": "image-text-to-text · transformers · 296 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-13T00:00:11.941Z",
+      "channels": []
+    },
+    {
+      "id": "66d8794ac0dd",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co",
+      "link": "https://openface.co",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 74,
+      "sentAt": "2026-12-13T00:00:11.941Z",
+      "channels": []
+    },
     {
       "id": "a0beaac744c1",
       "title": "Introducing GPT‑6.3 Astra",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 63,
       "sentAt": "2026-12-01T15:58:38.457Z",
-      "channels": []
-    },
-    {
-      "id": "ced071965c2e",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev",
-      "link": "https://weights-as-code.pages.dev",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 80,
-      "sentAt": "2026-11-30T21:22:19.928Z",
-      "channels": []
-    },
-    {
-      "id": "bb62c582697b",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "link": "https://github.com/QuixiAI/nvdriver",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 79,
-      "sentAt": "2026-11-30T21:22:19.928Z",
-      "channels": []
-    },
-    {
-      "id": "ab032c4e5037",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "link": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "why": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-      "source": "AWS Machine Learning",
-      "category": "models",
-      "score": 64,
-      "sentAt": "2026-11-30T21:22:19.928Z",
-      "channels": []
-    },
-    {
-      "id": "bfe2889e22df",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "why": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "source": "Google AI Blog",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-11-30T21:22:19.928Z",
-      "channels": []
-    },
-    {
-      "id": "4dbb5820bd85",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-11-30T21:22:19.928Z",
       "channels": []
     }
   ]
