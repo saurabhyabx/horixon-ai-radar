@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-13T00:00:11.941Z",
+  "updatedAt": "2026-12-13T13:19:00.592Z",
   "items": [
+    {
+      "id": "d9f55bf9074b",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 79,
+      "sentAt": "2026-12-13T13:19:00.592Z",
+      "channels": []
+    },
+    {
+      "id": "672f85fba041",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 75,
+      "sentAt": "2026-12-13T13:19:00.592Z",
+      "channels": []
+    },
+    {
+      "id": "b802c9540d92",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "link": "https://github.com/McFredward/TableTop-Beamer",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 67,
+      "sentAt": "2026-12-13T13:19:00.592Z",
+      "channels": []
+    },
+    {
+      "id": "f6d8f6cbb29f",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io",
+      "link": "https://safe-c-project.github.io",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 64,
+      "sentAt": "2026-12-13T13:19:00.592Z",
+      "channels": []
+    },
+    {
+      "id": "1195a2b09fa1",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "link": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "why": "OpenAI reportedly missed most of its revenue targets in November.",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 64,
+      "sentAt": "2026-12-13T13:19:00.592Z",
+      "channels": []
+    },
     {
       "id": "e1872195c96c",
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 63,
       "sentAt": "2026-12-02T13:51:11.156Z",
-      "channels": []
-    },
-    {
-      "id": "a4f0bd60150e",
-      "title": "People report Claude sabotages any ML-related projects/tasks",
-      "url": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-      "link": "https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 79,
-      "sentAt": "2026-12-01T15:58:38.457Z",
-      "channels": []
-    },
-    {
-      "id": "00d0ad161b5f",
-      "title": "Hetzner Inference API",
-      "url": "https://hetzner.com/ai/inference-api",
-      "link": "https://hetzner.com/ai/inference-api",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 78,
-      "sentAt": "2026-12-01T15:58:38.457Z",
-      "channels": []
-    },
-    {
-      "id": "8ce253a3f85c",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "products",
-      "score": 65,
-      "sentAt": "2026-12-01T15:58:38.457Z",
-      "channels": []
-    },
-    {
-      "id": "9481c9bad7bc",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "products",
-      "score": 64,
-      "sentAt": "2026-12-01T15:58:38.457Z",
-      "channels": []
-    },
-    {
-      "id": "2f6c5d38d7db",
-      "title": "baidu/Unlimited-SVG (model)",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "https://huggingface.co/baidu/Unlimited-SVG",
-      "why": "image-text-to-text · transformers · 580 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-01T15:58:38.457Z",
       "channels": []
     }
   ]

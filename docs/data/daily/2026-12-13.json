@@ -1,62 +1,62 @@
 {
   "date": "2026-12-13",
   "issue": 20,
-  "generatedAt": "2026-12-13T00:01:40.891Z",
+  "generatedAt": "2026-12-13T13:19:02.872Z",
   "stats": {
-    "stories": 29,
-    "sources": 6,
+    "stories": 52,
+    "sources": 7,
     "firstParty": 0,
-    "readMinutes": 10
+    "readMinutes": 18
   },
   "lead": {
-    "id": "e1872195c96c",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
-    "domain": "danshapiro.com",
+    "id": "d9f55bf9074b",
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "domain": "news.ycombinator.com",
     "source": "Hacker News",
     "sourceKey": "hn",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
     "summary": "",
     "why": "",
     "audience": "",
     "extraLinks": [],
-    "publishedAt": "2026-12-12T06:09:21Z",
+    "publishedAt": "2026-12-13T04:16:47Z",
     "meta": {
-      "points": 698,
-      "comments": 198
+      "points": 262,
+      "comments": 530
     },
     "badges": [],
     "lang": "en",
     "also": [],
-    "category": "research",
+    "category": "products",
     "tags": [],
-    "score": 76,
-    "firstSeen": "2026-12-13T00:00:11.941Z"
+    "score": 79,
+    "firstSeen": "2026-12-13T13:19:00.592Z"
   },
   "highlights": [
     {
-      "id": "b802c9540d92",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "domain": "github.com",
+      "id": "e1872195c96c",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+      "domain": "danshapiro.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T17:02:50Z",
+      "publishedAt": "2026-12-12T06:09:21Z",
       "meta": {
-        "points": 246,
-        "comments": 54
+        "points": 734,
+        "comments": 205
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
+      "category": "research",
       "tags": [],
-      "score": 64,
+      "score": 76,
       "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
@@ -67,11 +67,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "text-to-audio · ace-music · 429 likes",
+      "summary": "text-to-audio · ace-music · 505 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "publishedAt": "2026-12-13T13:19:00.655Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -91,11 +91,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 296 likes",
+      "summary": "image-text-to-text · transformers · 352 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "publishedAt": "2026-12-13T13:19:00.655Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -118,11 +118,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-        "summary": "text-to-audio · ace-music · 429 likes",
+        "summary": "text-to-audio · ace-music · 505 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-13T00:00:11.970Z",
+        "publishedAt": "2026-12-13T13:19:00.655Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -142,11 +142,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-        "summary": "image-text-to-text · transformers · 296 likes",
+        "summary": "image-text-to-text · transformers · 352 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-13T00:00:11.970Z",
+        "publishedAt": "2026-12-13T13:19:00.655Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -157,6 +157,31 @@
         ],
         "score": 63,
         "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "93b9caf11b7c",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T11:30:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google",
+          "image"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
       {
         "id": "f34af1f34ed1",
@@ -196,8 +221,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T21:12:15Z",
         "meta": {
-          "points": 54,
-          "comments": 58
+          "points": 64,
+          "comments": 69
         },
         "badges": [],
         "lang": "en",
@@ -211,6 +236,31 @@
       }
     ],
     "products": [
+      {
+        "id": "d9f55bf9074b",
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T04:16:47Z",
+        "meta": {
+          "points": 262,
+          "comments": 530
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 79,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
       {
         "id": "093b2a1bbde4",
         "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -234,26 +284,29 @@
         "firstSeen": "2026-12-13T00:00:11.941Z"
       },
       {
-        "id": "6abf35e9d2b5",
-        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-        "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-        "domain": "wired.com",
-        "source": "Wired AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "id": "f6d8f6cbb29f",
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io",
+        "domain": "safe-c-project.github.io",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50873078",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-12T10:30:00.000Z",
-        "meta": {},
+        "publishedAt": "2026-12-13T05:21:47Z",
+        "meta": {
+          "points": 221,
+          "comments": 118
+        },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 52,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "score": 64,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
       {
         "id": "902f85496f91",
@@ -320,12 +373,34 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T12:34:40Z",
         "meta": {
-          "points": 86,
-          "comments": 63
+          "points": 182,
+          "comments": 124
         },
         "badges": [
           "launch"
         ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 55,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "6abf35e9d2b5",
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T10:30:00.000Z",
+        "meta": {},
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
@@ -369,8 +444,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T21:13:04Z",
         "meta": {
-          "points": 61,
-          "comments": 0
+          "points": 136,
+          "comments": 5
         },
         "badges": [],
         "lang": "en",
@@ -396,8 +471,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T21:12:56Z",
         "meta": {
-          "points": 41,
-          "comments": 15
+          "points": 55,
+          "comments": 21
         },
         "badges": [],
         "lang": "en",
@@ -405,60 +480,6 @@
         "category": "products",
         "tags": [],
         "score": 50,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
-      },
-      {
-        "id": "3b1a8741b8dd",
-        "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
-        "url": "https://news.ycombinator.com/item?id=50859956",
-        "domain": "news.ycombinator.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50859956",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-11T22:04:24Z",
-        "meta": {
-          "points": 81,
-          "comments": 110
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [
-          "anthropic"
-        ],
-        "score": 47,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
-      },
-      {
-        "id": "bc3b3e84c2ee",
-        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-        "url": "https://eraofai.org",
-        "domain": "eraofai.org",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50861666",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-12T01:34:36Z",
-        "meta": {
-          "points": 95,
-          "comments": 39
-        },
-        "badges": [
-          "launch"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 47,
         "firstSeen": "2026-12-13T00:00:11.941Z"
       }
     ],
@@ -478,8 +499,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T06:09:21Z",
         "meta": {
-          "points": 698,
-          "comments": 198
+          "points": 734,
+          "comments": 205
         },
         "badges": [],
         "lang": "en",
@@ -513,34 +534,58 @@
         ],
         "score": 57,
         "firstSeen": "2026-12-13T00:00:11.941Z"
-      }
-    ],
-    "github": [
+      },
       {
-        "id": "b802c9540d92",
-        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-        "url": "https://github.com/McFredward/TableTop-Beamer",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
-        "summary": "",
+        "id": "945658d8b671",
+        "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-12T17:02:50Z",
-        "meta": {
-          "points": 246,
-          "comments": 54
-        },
+        "publishedAt": "2026-12-12T23:54:53.000Z",
+        "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 64,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "category": "research",
+        "tags": [
+          "video"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
+      {
+        "id": "40c794d129c7",
+        "title": "datasette-auth-atproto 0.1",
+        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T23:35:39.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai",
+          "video"
+        ],
+        "score": 52,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      }
+    ],
+    "github": [
       {
         "id": "ee664cb86545",
         "title": "OpenAI reportedly sees major revenue slowdown",
@@ -584,7 +629,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-11T21:31:11Z",
         "meta": {
-          "stars": 853,
+          "stars": 956,
           "language": "Python"
         },
         "badges": [
@@ -614,7 +659,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-12T03:51:51Z",
         "meta": {
-          "stars": 422,
+          "stars": 637,
           "language": "Python"
         },
         "badges": [
@@ -633,21 +678,103 @@
         "firstSeen": "2026-12-13T00:00:11.941Z"
       },
       {
-        "id": "c916c64f99f3",
-        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-        "url": "https://github.com/tuct/alpstuga-esphome",
+        "id": "672f85fba041",
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
         "domain": "github.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50868134",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50867875",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-12T18:35:46Z",
+        "publishedAt": "2026-12-12T18:11:14Z",
         "meta": {
-          "points": 47,
-          "comments": 16
+          "points": 579,
+          "comments": 536
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 75,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "b802c9540d92",
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T17:02:50Z",
+        "meta": {
+          "points": 351,
+          "comments": 72
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 67,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "1195a2b09fa1",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "domain": "wsj.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869544",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:00:02Z",
+        "meta": {
+          "points": 183,
+          "comments": 155
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "0496d1737e98",
+        "title": "Show HN: Building a peer to peer \"internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50864434",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T10:35:10Z",
+        "meta": {
+          "points": 229,
+          "comments": 137
         },
         "badges": [
           "launch"
@@ -656,158 +783,87 @@
         "also": [],
         "category": "github",
         "tags": [],
-        "score": 50,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "score": 58,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
       {
-        "id": "d409900e09d7",
-        "title": "blsssdsavip/ai-trading-desk — A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills,",
-        "url": "https://github.com/blsssdsavip/ai-trading-desk",
+        "id": "3c2f00d5815b",
+        "title": "RScode: A VSCode Clone in Rust",
+        "url": "https://github.com/rokartur/rscode",
         "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/blsssdsavip/ai-trading-desk",
-        "summary": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872936",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-11T16:41:29Z",
+        "publishedAt": "2026-12-13T04:45:00Z",
         "meta": {
-          "stars": 89,
-          "language": "Python"
+          "points": 102,
+          "comments": 73
         },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "mcp",
-          "open-source"
-        ],
-        "score": 34,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
-      },
-      {
-        "id": "0e2b4dd20cc6",
-        "title": "priyankavergadia/fde-cookbook — How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (on",
-        "url": "https://github.com/priyankavergadia/fde-cookbook",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/priyankavergadia/fde-cookbook",
-        "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-11T06:53:10Z",
-        "meta": {
-          "stars": 71,
-          "language": "Python"
-        },
-        "badges": [
-          "open-source"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
           "coding"
         ],
-        "score": 30,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "score": 54,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
       {
-        "id": "4aa2d0c27ddd",
-        "title": "51bodila/jailbreak-ai — Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please re",
-        "url": "https://github.com/51bodila/jailbreak-ai",
+        "id": "2ad5f6db6efd",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
         "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/51bodila/jailbreak-ai",
-        "summary": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869920",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-10T20:59:15Z",
+        "publishedAt": "2026-12-12T21:35:37Z",
         "meta": {
-          "stars": 220,
-          "language": "Python"
+          "points": 120,
+          "comments": 78
         },
-        "badges": [
-          "open-source"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [
-          "anthropic",
-          "google"
+          "openai"
         ],
-        "score": 29,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       },
       {
-        "id": "e48f91181da8",
-        "title": "ThinkOffApp/tensorfold-android — Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with Te",
-        "url": "https://github.com/ThinkOffApp/tensorfold-android",
+        "id": "291323e13ec4",
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
         "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/ThinkOffApp/tensorfold-android",
-        "summary": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872883",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-08T08:49:38Z",
+        "publishedAt": "2026-12-13T04:34:55Z",
         "meta": {
-          "stars": 127,
-          "language": "Java"
+          "points": 126,
+          "comments": 12
         },
-        "badges": [
-          "open-source"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
-        "tags": [
-          "voice"
-        ],
-        "score": 18,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
-      },
-      {
-        "id": "cd12b3aec284",
-        "title": "adam0307a/freemux — Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads",
-        "url": "https://github.com/adam0307a/freemux",
-        "domain": "github.com",
-        "source": "GitHub",
-        "sourceKey": "github",
-        "sourceUrl": "https://github.com/adam0307a/freemux",
-        "summary": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-07T22:17:10Z",
-        "meta": {
-          "stars": 100,
-          "language": "Rust"
-        },
-        "badges": [
-          "open-source"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [
-          "anthropic",
-          "google",
-          "mcp",
-          "coding"
-        ],
-        "score": 18,
-        "firstSeen": "2026-12-13T00:00:11.941Z"
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
       }
     ],
     "founders": [

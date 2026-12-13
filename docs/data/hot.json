@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:00:11.941Z",
+  "generatedAt": "2026-12-13T13:19:00.592Z",
   "items": [
     {
       "id": "a0beaac744c1",
@@ -21,6 +21,10 @@
       "lang": "en",
       "also": [
         {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        },
+        {
           "source": "Simon Willison",
           "url": "https://simonwillison.net/atom/everything/"
         }
@@ -38,11 +42,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 8885 likes",
+      "summary": "image-text-to-text · transformers · 9083 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "publishedAt": "2026-12-13T13:19:00.655Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -55,56 +59,29 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
-      "id": "eccf946fc529",
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "domain": "twitter.com",
+      "id": "d9f55bf9074b",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "domain": "news.ycombinator.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50847856",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T02:39:54Z",
+      "publishedAt": "2026-12-13T04:16:47Z",
       "meta": {
-        "points": 970,
-        "comments": 499
+        "points": 262,
+        "comments": 530
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "products",
       "tags": [],
-      "score": 80,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "f41254cd83eb",
-      "title": "Is your son an open source AI hacker?",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "domain": "trustmebrocertificateauthority.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50848787",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T05:00:21Z",
-      "meta": {
-        "points": 1144,
-        "comments": 200
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "open-source"
-      ],
-      "score": 80,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
+      "score": 79,
+      "firstSeen": "2026-12-13T13:19:00.592Z"
     },
     {
       "id": "ecd947f27e2c",
@@ -120,8 +97,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-11T16:36:22Z",
       "meta": {
-        "points": 508,
-        "comments": 355
+        "points": 519,
+        "comments": 356
       },
       "badges": [],
       "lang": "en",
@@ -134,6 +111,31 @@
       "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
+      "id": "e1872195c96c",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+      "domain": "danshapiro.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "meta": {
+        "points": 734,
+        "comments": 205
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 76,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
       "id": "e1a81779045a",
       "title": "ACE-Music/ACE-Music-V1-Flash (model)",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
@@ -141,11 +143,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "text-to-audio · ace-music · 429 likes",
+      "summary": "text-to-audio · ace-music · 505 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "publishedAt": "2026-12-13T13:19:00.655Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -165,11 +167,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 296 likes",
+      "summary": "image-text-to-text · transformers · 352 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T00:00:11.970Z",
+      "publishedAt": "2026-12-13T13:19:00.655Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -233,28 +235,6 @@
       "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
-      "id": "560b7169823c",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T09:07:13.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
       "id": "5f3bbff17d39",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "url": "https://arxiv.org/abs/2612.15599",
@@ -277,6 +257,31 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-11T10:11:23.722Z"
+    },
+    {
+      "id": "93b9caf11b7c",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "url": "https://wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "google",
+        "image"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-13T13:19:00.592Z"
     },
     {
       "id": "534a152f98bc",
@@ -358,52 +363,6 @@
       "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
-      "id": "f5ce7f711bc0",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T07:41:20.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "4ca305deafd7",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now.…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T08:30:19.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
       "id": "15f1b804cfa5",
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -429,6 +388,28 @@
       "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
+      "id": "f94172acd1ba",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
       "id": "8582da8610c6",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
@@ -451,28 +432,6 @@
       ],
       "score": 57,
       "firstSeen": "2026-12-12T05:49:09.055Z"
-    },
-    {
-      "id": "246982eb155e",
-      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
-      "url": "https://arxiv.org/abs/2612.15506",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
     },
     {
       "id": "8b483920e327",
@@ -574,52 +533,28 @@
       "firstSeen": "2026-12-11T10:11:23.722Z"
     },
     {
-      "id": "4f4bac182df7",
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "url": "https://wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
-      "domain": "wired.com",
-      "source": "Wired AI",
+      "id": "f34af1f34ed1",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T00:00:13.000Z",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "industry",
+      "category": "models",
       "tags": [
-        "nvidia"
+        "openai"
       ],
       "score": 55,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "1cb048ba5fe5",
-      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
-      "url": "https://arxiv.org/abs/2612.15508",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry. Putting the complete registry in the context…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-11T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "agents"
-      ],
-      "score": 55,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
+      "firstSeen": "2026-12-13T00:00:11.941Z"
     },
     {
       "id": "093b2a1bbde4",
@@ -666,26 +601,28 @@
       "firstSeen": "2026-12-12T05:49:09.055Z"
     },
     {
-      "id": "b5a8f93887bb",
-      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
-      "url": "https://arxiv.org/abs/2612.15511",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
+      "id": "945658d8b671",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
       "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.15511v1 Announce Type: new Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical values that remain…",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "publishedAt": "2026-12-12T23:54:53.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "research",
-      "tags": [],
-      "score": 54,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
+      "tags": [
+        "video"
+      ],
+      "score": 53,
+      "firstSeen": "2026-12-13T13:19:00.592Z"
     },
     {
       "id": "a23d0fd29f30",
@@ -734,6 +671,95 @@
       "tags": [],
       "score": 52,
       "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "c67584a4b24b",
+      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T21:31:11Z",
+      "meta": {
+        "stars": 956,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai",
+        "agents"
+      ],
+      "score": 50,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "151b4374c1e6",
+      "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code /",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/hejingzhouai/geminidock",
+      "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T03:51:51Z",
+      "meta": {
+        "stars": 637,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "zh",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "anthropic",
+        "google",
+        "mcp",
+        "coding"
+      ],
+      "score": 45,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "8d4ae5fb12c6",
+      "title": "MANMAY01-bug/local-llm-chat-ui — Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a bro",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "summary": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-11T19:20:08Z",
+      "meta": {
+        "stars": 224,
+        "language": "CMake"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 45,
+      "firstSeen": "2026-12-12T05:49:09.055Z"
     }
   ]
 }
