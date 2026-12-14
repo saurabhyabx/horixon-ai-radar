@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-13T13:19:00.592Z",
+  "generatedAt": "2026-12-14T06:24:11.741Z",
   "sources": {
     "producthunt": {
       "status": "skipped",
       "count": 0,
-      "ms": 0,
+      "ms": 1,
       "note": "PRODUCT_HUNT_TOKEN not set"
     },
     "huggingface": {
       "status": "ok",
       "count": 23,
-      "ms": 190
+      "ms": 98
     },
     "radarPicks": {
       "status": "empty",
       "count": 0,
-      "ms": 1144
+      "ms": 725
     },
     "rss": {
       "status": "ok",
-      "count": 64,
-      "ms": 1983,
+      "count": 43,
+      "ms": 887,
       "errors": [
         "VentureBeat AI: HTTP 429 https://venturebeat.com/category/ai/feed/",
         "Import AI: HTTP 403 https://importai.substack.com/feed"
@@ -28,18 +28,18 @@
     },
     "hn": {
       "status": "ok",
-      "count": 40,
-      "ms": 2129
+      "count": 32,
+      "ms": 1723
     },
     "github": {
       "status": "ok",
-      "count": 35,
-      "ms": 2174
+      "count": 31,
+      "ms": 2062
     }
   },
   "enrich": {
     "skipped": true
   },
-  "collected": 162,
-  "afterDedupe": 154
+  "collected": 129,
+  "afterDedupe": 122
 }

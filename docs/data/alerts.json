@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-13T13:19:00.592Z",
+  "updatedAt": "2026-12-14T06:24:11.741Z",
   "items": [
+    {
+      "id": "aa1b61e8b5e6",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 81,
+      "sentAt": "2026-12-14T06:24:11.741Z",
+      "channels": []
+    },
+    {
+      "id": "fca28a214c1b",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "link": "https://sid.ai/research/llm-output-vs-human-text",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 78,
+      "sentAt": "2026-12-14T06:24:11.741Z",
+      "channels": []
+    },
+    {
+      "id": "e3773e5db6a6",
+      "title": "google/magenta-realtime-3 (model)",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "link": "https://huggingface.co/google/magenta-realtime-3",
+      "why": "audio-to-audio · magenta-realtime-3 · 459 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-14T06:24:11.741Z",
+      "channels": []
+    },
+    {
+      "id": "ed455fa4563c",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 69,
+      "sentAt": "2026-12-14T06:24:11.741Z",
+      "channels": []
+    },
+    {
+      "id": "2468dc43ad8e",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical",
+      "link": "https://vurt.org/articles/leaving-canonical",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 65,
+      "sentAt": "2026-12-14T06:24:11.741Z",
+      "channels": []
+    },
     {
       "id": "d9f55bf9074b",
       "title": "Ask HN: What are you optimistic about?",
@@ -1139,66 +1199,6 @@
       "category": "industry",
       "score": 65,
       "sentAt": "2026-12-03T18:07:32.167Z",
-      "channels": []
-    },
-    {
-      "id": "61444d911f5b",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
-      "link": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 74,
-      "sentAt": "2026-12-02T13:51:11.156Z",
-      "channels": []
-    },
-    {
-      "id": "de02bad551da",
-      "title": "Writing a paper is no longer a signal",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
-      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal",
-      "why": "",
-      "source": "Hacker News",
-      "category": "research",
-      "score": 74,
-      "sentAt": "2026-12-02T13:51:11.156Z",
-      "channels": []
-    },
-    {
-      "id": "888da600537d",
-      "title": "Amazon-FMR/Ergo (model)",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "link": "https://huggingface.co/Amazon-FMR/Ergo",
-      "why": "text-generation · transformers · 1181 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-02T13:51:11.156Z",
-      "channels": []
-    },
-    {
-      "id": "bcda3dbe0348",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
-      "why": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial…",
-      "source": "NVIDIA Blog",
-      "category": "github",
-      "score": 63,
-      "sentAt": "2026-12-02T13:51:11.156Z",
-      "channels": []
-    },
-    {
-      "id": "d5c944aa7ac9",
-      "title": "ibm-granite/granite-docling-v2-2b (model)",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "link": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "why": "image-text-to-text · transformers · 272 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-02T13:51:11.156Z",
       "channels": []
     }
   ]

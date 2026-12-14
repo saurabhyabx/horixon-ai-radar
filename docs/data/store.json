@@ -1,6 +1,823 @@
 {
-  "updatedAt": "2026-12-13T13:19:00.592Z",
+  "updatedAt": "2026-12-14T06:24:11.741Z",
   "items": [
+    {
+      "id": "aa1b61e8b5e6",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "domain": "kidscreen.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50883914",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T01:37:28Z",
+      "engagement": 100,
+      "meta": {
+        "points": 330,
+        "comments": 377
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 81,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "fca28a214c1b",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "domain": "sid.ai",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50879862",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T19:06:06Z",
+      "engagement": 100,
+      "meta": {
+        "points": 398,
+        "comments": 254
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 78,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "ed455fa4563c",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "domain": "mlq.ai",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50869724",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T21:18:38Z",
+      "engagement": 100,
+      "meta": {
+        "points": 527,
+        "comments": 180
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 69,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "2468dc43ad8e",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical",
+      "domain": "vurt.org",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50882876",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T23:31:19Z",
+      "engagement": 58,
+      "meta": {
+        "points": 264,
+        "comments": 52
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "open-source"
+      ],
+      "score": 65,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "9b5140f983a4",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50876782",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T14:26:20Z",
+      "engagement": 61,
+      "meta": {
+        "points": 283,
+        "comments": 43
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "e3773e5db6a6",
+      "title": "google/magenta-realtime-3 (model)",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/google/magenta-realtime-3",
+      "summary": "audio-to-audio · magenta-realtime-3 · 459 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 60,
+      "meta": {},
+      "badges": [],
+      "hint": "models",
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "google",
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "2618ab9d2246",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 40,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "anthropic",
+        "funding"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "51ff62f5e12c",
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 40,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "0786e71d42a9",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50881180",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T21:00:41Z",
+      "engagement": 40,
+      "meta": {
+        "points": 169,
+        "comments": 65
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "6606d79d3b6d",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 36,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "agents"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "7875a3fd489e",
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "url": "https://arxiv.org/abs/2612.17349",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.17349v1 Announce Type: new Abstract: Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 36,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "dcc27e5ec751",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "engagement": 40,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents",
+        "video"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "2c88f3ef65db",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B,…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 32,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "6191320e795b",
+      "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+      "url": "https://arxiv.org/abs/2612.17467",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.17467v1 Announce Type: new Abstract: Softmax attention never assigns an exact zero, so every token mixes with every earlier one and each layer pulls representations toward a common average. We measure this pull with the Dobrushin coefficient $\\rho$ of each attention matrix ($\\rho<1$ means the layer…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 32,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "e92df6d02485",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "engagement": 40,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 55,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "ee9a46c1cdca",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "engagement": 36,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai",
+        "video"
+      ],
+      "score": 54,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "5ae0545e154d",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 28,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 54,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "88fe8ce7e23d",
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.17468",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.17468v1 Announce Type: new Abstract: Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their training cost depend on how these…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 28,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding"
+      ],
+      "score": 54,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "009ee34a540f",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "engagement": 36,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic",
+        "coding"
+      ],
+      "score": 53,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "2f0ab1b3682e",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 24,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 53,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "03930025b5e4",
+      "title": "Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution",
+      "url": "https://arxiv.org/abs/2612.17469",
+      "domain": "arxiv.org",
+      "source": "arXiv cs.CL",
+      "sourceKey": "rss",
+      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+      "summary": "arXiv:2612.17469v1 Announce Type: new Abstract: Auditing language models that answer from text far earlier in the sequence requires tracing a generated span to the earlier text it depends on, which may lie in a long prompt or in the response itself, far from the span being explained. We formulate this as \"long-horizon…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "engagement": 24,
+      "meta": {},
+      "badges": [],
+      "hint": "research",
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 53,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "146a1428f803",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://air.security/blog-posts/ai-hulud",
+      "domain": "air.security",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50879674",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "engagement": 26,
+      "meta": {
+        "points": 97,
+        "comments": 62
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 52,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "20e7485230e4",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "engagement": 32,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "video",
+        "image"
+      ],
+      "score": 50,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "322b9bc8fff4",
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai",
+      "domain": "fox40.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50882583",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T22:58:35Z",
+      "engagement": 12,
+      "meta": {
+        "points": 45,
+        "comments": 27
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 49,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "19c6a327d78a",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "engagement": 28,
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "video"
+      ],
+      "score": 48,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "682e7faecb2c",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50874344",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T09:30:38Z",
+      "engagement": 15,
+      "meta": {
+        "points": 42,
+        "comments": 65
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 45,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "f66f6f934626",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "domain": "jnidzwetzki.github.io",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50874099",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T08:54:24Z",
+      "engagement": 12,
+      "meta": {
+        "points": 61,
+        "comments": 0
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 43,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "fa8ced3cde6f",
+      "title": "HyunSeob/droidpod — Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/HyunSeob/droidpod",
+      "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-10T03:10:12Z",
+      "engagement": 10,
+      "meta": {
+        "stars": 205,
+        "language": "Java"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "hint": "github",
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "mcp"
+      ],
+      "score": 20,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "d8ce408c4034",
+      "title": "future-agi/omega — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agen",
+      "url": "https://github.com/future-agi/omega",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/future-agi/omega",
+      "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-10T07:24:56Z",
+      "engagement": 7,
+      "meta": {
+        "stars": 149,
+        "language": "TypeScript"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "hint": "github",
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "open-source"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
+      "id": "2126dcce05c6",
+      "title": "OwariKunai/ai-clipping-generator — AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
+      "url": "https://github.com/OwariKunai/ai-clipping-generator",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/OwariKunai/ai-clipping-generator",
+      "summary": "AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-09T21:20:16Z",
+      "engagement": 6,
+      "meta": {
+        "stars": 110,
+        "language": "HTML"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "hint": "github",
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "video"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-14T06:24:11.741Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
     {
       "id": "d9f55bf9074b",
       "title": "Ask HN: What are you optimistic about?",
@@ -16,8 +833,8 @@
       "publishedAt": "2026-12-13T04:16:47Z",
       "engagement": 100,
       "meta": {
-        "points": 262,
-        "comments": 530
+        "points": 638,
+        "comments": 1225
       },
       "badges": [],
       "lang": "en",
@@ -26,7 +843,7 @@
       "tags": [],
       "score": 79,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "672f85fba041",
@@ -43,8 +860,8 @@
       "publishedAt": "2026-12-12T18:11:14Z",
       "engagement": 100,
       "meta": {
-        "points": 579,
-        "comments": 536
+        "points": 620,
+        "comments": 583
       },
       "badges": [],
       "lang": "en",
@@ -53,7 +870,7 @@
       "tags": [],
       "score": 75,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "f6d8f6cbb29f",
@@ -68,19 +885,19 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-13T05:21:47Z",
-      "engagement": 56,
+      "engagement": 93,
       "meta": {
-        "points": 221,
-        "comments": 118
+        "points": 343,
+        "comments": 245
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 64,
+      "score": 70,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "1195a2b09fa1",
@@ -95,10 +912,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:00:02Z",
-      "engagement": 52,
+      "engagement": 58,
       "meta": {
-        "points": 183,
-        "comments": 155
+        "points": 207,
+        "comments": 170
       },
       "badges": [],
       "lang": "en",
@@ -114,7 +931,7 @@
       ],
       "score": 64,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "0496d1737e98",
@@ -129,10 +946,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T10:35:10Z",
-      "engagement": 60,
+      "engagement": 61,
       "meta": {
-        "points": 229,
-        "comments": 137
+        "points": 231,
+        "comments": 150
       },
       "badges": [
         "launch"
@@ -143,7 +960,7 @@
       "tags": [],
       "score": 58,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "93b9caf11b7c",
@@ -170,7 +987,7 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3c2f00d5815b",
@@ -185,10 +1002,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-13T04:45:00Z",
-      "engagement": 28,
+      "engagement": 50,
       "meta": {
-        "points": 102,
-        "comments": 73
+        "points": 176,
+        "comments": 146
       },
       "badges": [],
       "lang": "en",
@@ -197,9 +1014,9 @@
       "tags": [
         "coding"
       ],
-      "score": 54,
+      "score": 55,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "945658d8b671",
@@ -214,7 +1031,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T23:54:53.000Z",
-      "engagement": 40,
+      "engagement": 32,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -225,7 +1042,7 @@
       ],
       "score": 53,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "2ad5f6db6efd",
@@ -240,10 +1057,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:35:37Z",
-      "engagement": 32,
+      "engagement": 33,
       "meta": {
-        "points": 120,
-        "comments": 78
+        "points": 122,
+        "comments": 87
       },
       "badges": [],
       "lang": "en",
@@ -254,7 +1071,7 @@
       ],
       "score": 53,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "291323e13ec4",
@@ -269,10 +1086,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-13T04:34:55Z",
-      "engagement": 26,
+      "engagement": 41,
       "meta": {
-        "points": 126,
-        "comments": 12
+        "points": 192,
+        "comments": 24
       },
       "badges": [],
       "lang": "en",
@@ -281,7 +1098,7 @@
       "tags": [],
       "score": 53,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "40c794d129c7",
@@ -296,7 +1113,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T23:35:39.000Z",
-      "engagement": 36,
+      "engagement": 28,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -308,7 +1125,7 @@
       ],
       "score": 52,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "468cea1b1f56",
@@ -323,10 +1140,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T20:33:39Z",
-      "engagement": 28,
+      "engagement": 36,
       "meta": {
-        "points": 128,
-        "comments": 26
+        "points": 153,
+        "comments": 51
       },
       "badges": [],
       "lang": "en",
@@ -335,7 +1152,7 @@
       "tags": [],
       "score": 51,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "301bc62a4456",
@@ -350,10 +1167,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T22:17:45Z",
-      "engagement": 24,
+      "engagement": 27,
       "meta": {
-        "points": 109,
-        "comments": 23
+        "points": 121,
+        "comments": 31
       },
       "badges": [],
       "lang": "en",
@@ -362,7 +1179,7 @@
       "tags": [],
       "score": 50,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "d86cc47dac69",
@@ -377,10 +1194,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T14:46:13Z",
-      "engagement": 26,
+      "engagement": 28,
       "meta": {
-        "points": 114,
-        "comments": 36
+        "points": 119,
+        "comments": 38
       },
       "badges": [],
       "lang": "en",
@@ -389,7 +1206,7 @@
       "tags": [],
       "score": 48,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "02c2a0890221",
@@ -406,7 +1223,7 @@
       "publishedAt": "2026-12-12T22:26:36Z",
       "engagement": 16,
       "meta": {
-        "points": 66,
+        "points": 67,
         "comments": 23
       },
       "badges": [],
@@ -416,7 +1233,7 @@
       "tags": [],
       "score": 47,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "ebca39a39fd5",
@@ -426,12 +1243,12 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-      "summary": "Trending demo · gradio · 59 likes",
+      "summary": "Trending demo · gradio · 63 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 14,
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 15,
       "meta": {},
       "badges": [],
       "hint": "products",
@@ -441,7 +1258,7 @@
       "tags": [],
       "score": 47,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3cb8d62fca70",
@@ -456,10 +1273,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T14:06:24Z",
-      "engagement": 22,
+      "engagement": 23,
       "meta": {
-        "points": 93,
-        "comments": 36
+        "points": 97,
+        "comments": 37
       },
       "badges": [
         "launch"
@@ -472,7 +1289,7 @@
       ],
       "score": 46,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "b3ebd71ccc01",
@@ -487,10 +1304,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:42:21Z",
-      "engagement": 14,
+      "engagement": 15,
       "meta": {
-        "points": 49,
-        "comments": 43
+        "points": 51,
+        "comments": 48
       },
       "badges": [],
       "lang": "en",
@@ -499,7 +1316,7 @@
       "tags": [],
       "score": 46,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "b704cf348cec",
@@ -559,7 +1376,7 @@
       ],
       "score": 44,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "2dbbe39fefdc",
@@ -574,9 +1391,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-10T21:52:25Z",
-      "engagement": 12,
+      "engagement": 27,
       "meta": {
-        "stars": 235,
+        "stars": 539,
         "language": "Python"
       },
       "badges": [
@@ -590,9 +1407,9 @@
         "agents",
         "coding"
       ],
-      "score": 24,
+      "score": 25,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "61bd04cba34f",
@@ -607,9 +1424,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-09T23:58:25Z",
-      "engagement": 6,
+      "engagement": 10,
       "meta": {
-        "stars": 117,
+        "stars": 190,
         "language": "Python"
       },
       "badges": [
@@ -623,9 +1440,9 @@
         "agents",
         "coding"
       ],
-      "score": 18,
+      "score": 20,
       "firstSeen": "2026-12-13T13:19:00.592Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "18a07ebdfbb1",
@@ -697,10 +1514,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T17:02:50Z",
-      "engagement": 77,
+      "engagement": 90,
       "meta": {
-        "points": 351,
-        "comments": 72
+        "points": 405,
+        "comments": 85
       },
       "badges": [],
       "lang": "en",
@@ -709,7 +1526,7 @@
       "tags": [],
       "score": 67,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "e1a81779045a",
@@ -719,11 +1536,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "text-to-audio · ace-music · 505 likes",
+      "summary": "text-to-audio · ace-music · 629 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -736,7 +1553,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "50a8688eec22",
@@ -746,11 +1563,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 352 likes",
+      "summary": "image-text-to-text · transformers · 435 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -763,7 +1580,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "902f85496f91",
@@ -805,7 +1622,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T20:50:56.000Z",
-      "engagement": 40,
+      "engagement": 24,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -816,7 +1633,7 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "ee664cb86545",
@@ -874,7 +1691,7 @@
       ],
       "score": 57,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "77fc56c4ac3c",
@@ -889,7 +1706,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T18:00:00.000Z",
-      "engagement": 36,
+      "engagement": 20,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -902,7 +1719,7 @@
       ],
       "score": 55,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "f34af1f34ed1",
@@ -928,7 +1745,7 @@
       ],
       "score": 55,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "a82f5bdb68e9",
@@ -943,10 +1760,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T12:34:40Z",
-      "engagement": 49,
+      "engagement": 54,
       "meta": {
-        "points": 182,
-        "comments": 124
+        "points": 201,
+        "comments": 133
       },
       "badges": [
         "launch"
@@ -957,7 +1774,7 @@
       "tags": [],
       "score": 55,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "093b2a1bbde4",
@@ -981,7 +1798,7 @@
       "tags": [],
       "score": 54,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "eb3bbaf1174c",
@@ -996,10 +1813,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:12:15Z",
-      "engagement": 20,
+      "engagement": 21,
       "meta": {
-        "points": 64,
-        "comments": 69
+        "points": 69,
+        "comments": 73
       },
       "badges": [],
       "lang": "en",
@@ -1010,7 +1827,7 @@
       ],
       "score": 53,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "6abf35e9d2b5",
@@ -1034,7 +1851,7 @@
       "tags": [],
       "score": 52,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "5381b93a84d9",
@@ -1058,7 +1875,7 @@
       "tags": [],
       "score": 51,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "4953728843a3",
@@ -1073,10 +1890,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:13:04Z",
-      "engagement": 28,
+      "engagement": 30,
       "meta": {
-        "points": 136,
-        "comments": 5
+        "points": 145,
+        "comments": 6
       },
       "badges": [],
       "lang": "en",
@@ -1087,7 +1904,7 @@
       ],
       "score": 51,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "c67584a4b24b",
@@ -1102,9 +1919,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T21:31:11Z",
-      "engagement": 48,
+      "engagement": 50,
       "meta": {
-        "stars": 956,
+        "stars": 1006,
         "language": "Python"
       },
       "badges": [
@@ -1120,7 +1937,7 @@
       ],
       "score": 50,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "c916c64f99f3",
@@ -1135,10 +1952,10 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T18:35:46Z",
-      "engagement": 26,
+      "engagement": 30,
       "meta": {
-        "points": 106,
-        "comments": 44
+        "points": 125,
+        "comments": 48
       },
       "badges": [
         "launch"
@@ -1149,7 +1966,7 @@
       "tags": [],
       "score": 50,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "d845ed77c56a",
@@ -1164,9 +1981,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T21:12:56Z",
-      "engagement": 13,
+      "engagement": 14,
       "meta": {
-        "points": 55,
+        "points": 58,
         "comments": 21
       },
       "badges": [],
@@ -1176,7 +1993,7 @@
       "tags": [],
       "score": 50,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3b1a8741b8dd",
@@ -1251,8 +2068,8 @@
       "publishedAt": "2026-12-12T10:20:18Z",
       "engagement": 15,
       "meta": {
-        "points": 67,
-        "comments": 15
+        "points": 68,
+        "comments": 16
       },
       "badges": [],
       "lang": "en",
@@ -1261,7 +2078,7 @@
       "tags": [],
       "score": 47,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "2222901fa196",
@@ -1301,9 +2118,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T03:51:51Z",
-      "engagement": 32,
+      "engagement": 36,
       "meta": {
-        "stars": 637,
+        "stars": 719,
         "language": "Python"
       },
       "badges": [
@@ -1321,7 +2138,7 @@
       ],
       "score": 45,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "d409900e09d7",
@@ -1336,9 +2153,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T16:41:29Z",
-      "engagement": 4,
+      "engagement": 5,
       "meta": {
-        "stars": 89,
+        "stars": 95,
         "language": "Python"
       },
       "badges": [
@@ -1354,7 +2171,7 @@
       ],
       "score": 34,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "0e2b4dd20cc6",
@@ -1369,9 +2186,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T06:53:10Z",
-      "engagement": 5,
+      "engagement": 8,
       "meta": {
-        "stars": 103,
+        "stars": 154,
         "language": "Python"
       },
       "badges": [
@@ -1386,7 +2203,7 @@
       ],
       "score": 30,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "4aa2d0c27ddd",
@@ -1401,9 +2218,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-10T20:59:15Z",
-      "engagement": 12,
+      "engagement": 13,
       "meta": {
-        "stars": 243,
+        "stars": 261,
         "language": "Python"
       },
       "badges": [
@@ -1419,7 +2236,7 @@
       ],
       "score": 29,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "e48f91181da8",
@@ -1434,9 +2251,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T08:49:38Z",
-      "engagement": 6,
+      "engagement": 7,
       "meta": {
-        "stars": 128,
+        "stars": 143,
         "language": "Java"
       },
       "badges": [
@@ -1451,7 +2268,7 @@
       ],
       "score": 18,
       "firstSeen": "2026-12-13T00:00:11.941Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "cd12b3aec284",
@@ -1501,17 +2318,13 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "engagement": 100,
+      "engagement": 40,
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50857431"
-        },
         {
           "source": "Simon Willison",
           "url": "https://simonwillison.net/atom/everything/"
@@ -1521,7 +2334,7 @@
       "tags": [],
       "score": 91,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "ecd947f27e2c",
@@ -1853,7 +2666,7 @@
       "tags": [],
       "score": 59,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "4763bfe7d1fa",
@@ -1882,7 +2695,7 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "33cb3a08de18",
@@ -1937,7 +2750,7 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "f94172acd1ba",
@@ -1952,7 +2765,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-12T00:11:21.000Z",
-      "engagement": 28,
+      "engagement": 12,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -1961,7 +2774,7 @@
       "tags": [],
       "score": 57,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "8582da8610c6",
@@ -1976,7 +2789,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T23:52:35.000Z",
-      "engagement": 32,
+      "engagement": 24,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -1987,7 +2800,7 @@
       ],
       "score": 57,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "894290e0b7f9",
@@ -2013,7 +2826,7 @@
       ],
       "score": 56,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "5355003ce5c8",
@@ -2039,7 +2852,7 @@
       ],
       "score": 56,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "1205aa897c62",
@@ -2090,7 +2903,7 @@
       "tags": [],
       "score": 54,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3e6302f57c08",
@@ -2169,7 +2982,7 @@
       ],
       "score": 53,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "a23d0fd29f30",
@@ -2184,7 +2997,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T21:16:05.000Z",
-      "engagement": 24,
+      "engagement": 16,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -2197,7 +3010,7 @@
       ],
       "score": 53,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "53dcdd769bcd",
@@ -2328,7 +3141,7 @@
       "tags": [],
       "score": 50,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "fd1350157aec",
@@ -2405,7 +3218,7 @@
       ],
       "score": 48,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "06709e64f546",
@@ -2567,7 +3380,7 @@
       ],
       "score": 46,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "1de5fb7e3d22",
@@ -2624,7 +3437,7 @@
       "tags": [],
       "score": 45,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "feca29a9b6df",
@@ -2681,7 +3494,7 @@
       "tags": [],
       "score": 27,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "08928c042022",
@@ -2730,9 +3543,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T07:02:17Z",
-      "engagement": 5,
+      "engagement": 4,
       "meta": {
-        "stars": 94,
+        "stars": 88,
         "language": null
       },
       "badges": [
@@ -2748,7 +3561,7 @@
       ],
       "score": 18,
       "firstSeen": "2026-12-12T05:49:09.055Z",
-      "lastSeen": "2026-12-12T05:49:09.055Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3462c9f267f7",
@@ -2882,7 +3695,7 @@
       "publishedAt": "2026-12-10T16:25:28Z",
       "engagement": 100,
       "meta": {
-        "stars": 6059,
+        "stars": 6376,
         "language": "Python"
       },
       "badges": [
@@ -2897,7 +3710,7 @@
       ],
       "score": 74,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "1ee24c0409ba",
@@ -3181,7 +3994,7 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-11T08:30:19.000Z",
-      "engagement": 20,
+      "engagement": 12,
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -3190,7 +4003,7 @@
       "tags": [],
       "score": 58,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "8d1d48ee03e4",
@@ -4097,9 +4910,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-09T22:12:08Z",
-      "engagement": 58,
+      "engagement": 63,
       "meta": {
-        "stars": 1167,
+        "stars": 1257,
         "language": null
       },
       "badges": [
@@ -4110,9 +4923,9 @@
       "also": [],
       "category": "github",
       "tags": [],
-      "score": 37,
+      "score": 38,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "bbf298c6bb8a",
@@ -4154,9 +4967,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T16:25:20Z",
-      "engagement": 11,
+      "engagement": 12,
       "meta": {
-        "stars": 214,
+        "stars": 233,
         "language": "Python"
       },
       "badges": [
@@ -4171,7 +4984,7 @@
       ],
       "score": 21,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "8f74eb3163ed",
@@ -4188,7 +5001,7 @@
       "publishedAt": "2026-12-08T17:47:54Z",
       "engagement": 5,
       "meta": {
-        "stars": 100,
+        "stars": 102,
         "language": "Go"
       },
       "badges": [
@@ -4204,7 +5017,7 @@
       ],
       "score": 21,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "f5a65b23c346",
@@ -4219,9 +5032,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T13:59:03Z",
-      "engagement": 12,
+      "engagement": 14,
       "meta": {
-        "stars": 240,
+        "stars": 285,
         "language": "TypeScript"
       },
       "badges": [
@@ -4234,9 +5047,9 @@
       "tags": [
         "agents"
       ],
-      "score": 20,
+      "score": 21,
       "firstSeen": "2026-12-11T10:11:23.722Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "9f60b26a6115",
@@ -4580,11 +5393,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "summary": "image-to-image · diffusers · 950 likes",
+      "summary": "image-to-image · diffusers · 1023 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -4597,7 +5410,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-10T19:35:42.763Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "6038bf24f14a",
@@ -6056,9 +6869,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T14:10:39Z",
-      "engagement": 18,
+      "engagement": 20,
       "meta": {
-        "stars": 366,
+        "stars": 391,
         "language": "Swift"
       },
       "badges": [
@@ -6073,7 +6886,7 @@
       ],
       "score": 26,
       "firstSeen": "2026-12-10T19:35:42.763Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "b6a50253cecb",
@@ -6090,7 +6903,7 @@
       "publishedAt": "2026-12-08T14:02:09Z",
       "engagement": 9,
       "meta": {
-        "stars": 175,
+        "stars": 180,
         "language": "Python"
       },
       "badges": [
@@ -6106,7 +6919,7 @@
       ],
       "score": 26,
       "firstSeen": "2026-12-10T19:35:42.763Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "1717187d1159",
@@ -6398,11 +7211,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "summary": "text-generation · transformers · 1227 likes",
+      "summary": "text-generation · transformers · 1433 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -6413,7 +7226,7 @@
       "tags": [],
       "score": 63,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "4fd2cc89ad01",
@@ -6582,6 +7395,31 @@
       "score": 60,
       "firstSeen": "2026-12-10T02:56:43.436Z",
       "lastSeen": "2026-12-12T05:49:09.055Z"
+    },
+    {
+      "id": "a4f44e3c4820",
+      "title": "hf-Asdqqq/wan2-2-i2v-v3 (Space)",
+      "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+      "summary": "Trending demo · gradio · 481 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 51,
+      "meta": {},
+      "badges": [],
+      "hint": "products",
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 60,
+      "firstSeen": "2026-12-10T02:56:43.436Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "0ecba7bc17e6",
@@ -6933,31 +7771,6 @@
       "score": 57,
       "firstSeen": "2026-12-10T02:56:43.436Z",
       "lastSeen": "2026-12-10T19:35:42.763Z"
-    },
-    {
-      "id": "a4f44e3c4820",
-      "title": "hf-Asdqqq/wan2-2-i2v-v3 (Space)",
-      "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
-      "summary": "Trending demo · gradio · 379 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 42,
-      "meta": {},
-      "badges": [],
-      "hint": "products",
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
     },
     {
       "id": "eb05ed311a74",
@@ -7593,7 +8406,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "3e3d6cd3c0b4",
@@ -7626,7 +8439,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "c57ededb6d40",
@@ -7658,7 +8471,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "d449fbffff10",
@@ -7690,7 +8503,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "8cde6826aab4",
@@ -7723,7 +8536,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "80c857e5fd06",
@@ -7756,7 +8569,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "875140f66fad",
@@ -7788,7 +8601,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "d7c320dbcb8c",
@@ -7820,7 +8633,7 @@
       ],
       "score": 42,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "5288e6aa6701",
@@ -7835,9 +8648,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T10:20:32Z",
-      "engagement": 6,
+      "engagement": 7,
       "meta": {
-        "stars": 127,
+        "stars": 133,
         "language": "JavaScript"
       },
       "badges": [
@@ -7852,7 +8665,7 @@
       ],
       "score": 31,
       "firstSeen": "2026-12-10T02:56:43.436Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "6eeca501682e",
@@ -9045,11 +9858,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/GensPI/Vidu-S3",
-      "summary": "image-to-video · vidu-s3 · 627 likes",
+      "summary": "image-to-video · vidu-s3 · 675 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -9063,7 +9876,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-08T23:30:18.012Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "5356b7cf09b6",
@@ -10199,9 +11012,9 @@
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-08T11:07:44Z",
-      "engagement": 57,
+      "engagement": 63,
       "meta": {
-        "stars": 1137,
+        "stars": 1256,
         "language": "Rust"
       },
       "badges": [
@@ -10214,7 +11027,7 @@
       "tags": [],
       "score": 44,
       "firstSeen": "2026-12-08T23:30:18.012Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "35a862ba1c63",
@@ -10370,11 +11183,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "summary": "automatic-speech-recognition · transformers · 928 likes",
+      "summary": "automatic-speech-recognition · transformers · 981 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -10387,7 +11200,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-08T10:53:14.485Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "58b934a41ffd",
@@ -12056,12 +12869,12 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-      "summary": "Trending demo · docker · 798 likes",
+      "summary": "Trending demo · docker · 805 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 31,
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 30,
       "meta": {},
       "badges": [],
       "hint": "products",
@@ -12071,7 +12884,7 @@
       "tags": [],
       "score": 53,
       "firstSeen": "2026-12-07T21:49:46.047Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "89b592d2572d",
@@ -13206,11 +14019,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "summary": "image-text-to-text · gguf · 1992 likes",
+      "summary": "image-text-to-text · gguf · 2112 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -13223,7 +14036,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-06T22:46:24.952Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "7e6dd98f875f",
@@ -16536,11 +17349,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 9083 likes",
+      "summary": "image-text-to-text · transformers · 9371 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -16553,7 +17366,7 @@
       ],
       "score": 82,
       "firstSeen": "2026-12-04T10:15:37.586Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "6adc200fb4c4",
@@ -16727,11 +17540,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "summary": "image-text-to-text · 3664 likes",
+      "summary": "image-text-to-text · 3783 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -16744,7 +17557,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-04T10:15:37.586Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "00183b004892",
@@ -23063,11 +23876,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/baidu/Unlimited-SVG",
-      "summary": "image-text-to-text · transformers · 3212 likes",
+      "summary": "image-text-to-text · transformers · 3256 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -23080,7 +23893,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-01T15:58:38.457Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "bcda3dbe0348",
@@ -27588,8 +28401,8 @@
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 21,
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 19,
       "meta": {},
       "badges": [],
       "hint": "products",
@@ -27601,7 +28414,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-11-29T13:17:55.901Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "5beaf7e2b3dd",
@@ -35851,11 +36664,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Lightricks/LTX-2.5",
-      "summary": "image-to-video · diffusion-single-file · 15405 likes",
+      "summary": "image-to-video · diffusion-single-file · 15509 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "publishedAt": "2026-12-14T06:24:11.784Z",
       "engagement": 60,
       "meta": {},
       "badges": [],
@@ -35869,7 +36682,7 @@
       ],
       "score": 63,
       "firstSeen": "2026-11-24T15:24:12.381Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "4958e8f6f01d",
@@ -36673,12 +37486,12 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-      "summary": "Trending demo · gradio · 616 likes",
+      "summary": "Trending demo · gradio · 628 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 17,
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 19,
       "meta": {},
       "badges": [],
       "hint": "products",
@@ -36690,7 +37503,7 @@
       ],
       "score": 54,
       "firstSeen": "2026-11-24T15:24:12.381Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
+      "lastSeen": "2026-12-14T06:24:11.741Z"
     },
     {
       "id": "a9dba7a83e26",
@@ -37294,6 +38107,31 @@
       "lastSeen": "2026-12-05T07:37:42.061Z"
     },
     {
+      "id": "40e45d3a0ec2",
+      "title": "hugging-apps/bfs-best-face-swap (Space)",
+      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+      "summary": "Trending demo · gradio · 1342 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "engagement": 23,
+      "meta": {},
+      "badges": [],
+      "hint": "products",
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 50,
+      "firstSeen": "2026-11-24T15:24:12.381Z",
+      "lastSeen": "2026-12-14T06:24:11.741Z"
+    },
+    {
       "id": "b7d843146d1a",
       "title": "Manufact",
       "url": "https://manufact.com",
@@ -37572,31 +38410,6 @@
       "score": 49,
       "firstSeen": "2026-11-24T15:24:12.381Z",
       "lastSeen": "2026-11-25T14:15:25.678Z"
-    },
-    {
-      "id": "40e45d3a0ec2",
-      "title": "hugging-apps/bfs-best-face-swap (Space)",
-      "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
-      "summary": "Trending demo · gradio · 1309 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-13T13:19:00.655Z",
-      "engagement": 20,
-      "meta": {},
-      "badges": [],
-      "hint": "products",
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 49,
-      "firstSeen": "2026-11-24T15:24:12.381Z",
-      "lastSeen": "2026-12-13T13:19:00.592Z"
     },
     {
       "id": "3120537bb3c8",
