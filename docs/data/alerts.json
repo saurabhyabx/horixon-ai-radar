@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-14T06:24:11.741Z",
+  "updatedAt": "2026-12-15T04:59:56.776Z",
   "items": [
+    {
+      "id": "7887a50cfe26",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent",
+      "link": "https://gemini.google/overview/agent",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 78,
+      "sentAt": "2026-12-15T04:59:56.776Z",
+      "channels": []
+    },
+    {
+      "id": "b0864f3f4110",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 77,
+      "sentAt": "2026-12-15T04:59:56.776Z",
+      "channels": []
+    },
+    {
+      "id": "6dd2adaed787",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "why": "image-text-to-text · transformers · 2224 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 68,
+      "sentAt": "2026-12-15T04:59:56.776Z",
+      "channels": []
+    },
+    {
+      "id": "ee9a46c1cdca",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "why": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+      "source": "Simon Willison",
+      "category": "models",
+      "score": 65,
+      "sentAt": "2026-12-15T04:59:56.776Z",
+      "channels": []
+    },
+    {
+      "id": "f01895ac661b",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (model)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "link": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "why": "image-text-to-text · gguf · 3659 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-15T04:59:56.776Z",
+      "channels": []
+    },
     {
       "id": "aa1b61e8b5e6",
       "title": "Young viewers are losing interest in AI-made content",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 63,
       "sentAt": "2026-12-04T10:15:37.586Z",
-      "channels": []
-    },
-    {
-      "id": "dd8a18a033fe",
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "link": "https://ai-killchain.airwars.org",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 79,
-      "sentAt": "2026-12-03T18:07:32.167Z",
-      "channels": []
-    },
-    {
-      "id": "902bface9520",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 74,
-      "sentAt": "2026-12-03T18:07:32.167Z",
-      "channels": []
-    },
-    {
-      "id": "d98472028de2",
-      "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI,",
-      "url": "https://github.com/wrong-nebula/forma",
-      "link": "https://github.com/wrong-nebula/forma",
-      "why": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "source": "GitHub",
-      "category": "github",
-      "score": 71,
-      "sentAt": "2026-12-03T18:07:32.167Z",
-      "channels": []
-    },
-    {
-      "id": "8c9d6e96813e",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
-      "why": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "source": "Google AI Blog",
-      "category": "products",
-      "score": 65,
-      "sentAt": "2026-12-03T18:07:32.167Z",
-      "channels": []
-    },
-    {
-      "id": "1ae9b4efe7bd",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
-      "why": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster…",
-      "source": "NVIDIA Blog",
-      "category": "industry",
-      "score": 65,
-      "sentAt": "2026-12-03T18:07:32.167Z",
       "channels": []
     }
   ]

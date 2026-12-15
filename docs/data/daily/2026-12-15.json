@@ -1,0 +1,1077 @@
+{
+  "date": "2026-12-15",
+  "issue": 22,
+  "generatedAt": "2026-12-15T04:59:59.231Z",
+  "stats": {
+    "stories": 74,
+    "sources": 13,
+    "firstParty": 11,
+    "readMinutes": 21
+  },
+  "lead": {
+    "id": "7887a50cfe26",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent",
+    "domain": "gemini.google",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50893169",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-14T17:12:31Z",
+    "meta": {
+      "points": 471,
+      "comments": 232
+    },
+    "badges": [],
+    "lang": "en",
+    "also": [],
+    "category": "models",
+    "tags": [
+      "google",
+      "agents"
+    ],
+    "score": 78,
+    "firstSeen": "2026-12-15T04:59:56.776Z"
+  },
+  "highlights": [
+    {
+      "id": "b0864f3f4110",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T14:50:12Z",
+      "meta": {
+        "points": 599,
+        "comments": 682
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 77,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "6dd2adaed787",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "image-text-to-text · transformers · 2224 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T04:59:56.819Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50888693"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 68,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "f01895ac661b",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (model)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "image-text-to-text · gguf · 3659 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T04:59:56.819Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "7887a50cfe26",
+        "title": "Gemini Agent",
+        "url": "https://gemini.google/overview/agent",
+        "domain": "gemini.google",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50893169",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:12:31Z",
+        "meta": {
+          "points": 471,
+          "comments": 232
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google",
+          "agents"
+        ],
+        "score": 78,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "6dd2adaed787",
+        "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "summary": "image-text-to-text · transformers · 2224 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T04:59:56.819Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50888693"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 68,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "f01895ac661b",
+        "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (model)",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "summary": "image-text-to-text · gguf · 3659 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T04:59:56.819Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "91f25bb73689",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T21:49:44.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 62,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "7b716b1d146e",
+        "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+        "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+        "domain": "blogs.nvidia.com",
+        "source": "NVIDIA Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blogs.nvidia.com/feed/",
+        "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:00:57.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 60,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "fa07d9e72515",
+        "title": "Google Takes on Meta’s Muse With Gemini Agent",
+        "url": "https://wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:01:57.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "google",
+          "meta",
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "250fe17bbcbb",
+        "title": "Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai",
+          "coding",
+          "voice"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "db67de52b93f",
+        "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+        "url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T19:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "44017b05ab16",
+        "title": "thinkingmachines/Inkling-2-Mini-Base (model)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+        "summary": "image-text-to-text · transformers · 378 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T04:59:56.819Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "2ae692234071",
+        "title": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF (model)",
+        "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+        "summary": "image-text-to-text · 531 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T04:59:56.819Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "b0864f3f4110",
+        "title": "Ask HN: How do you deal with AI anxiety?",
+        "url": "https://news.ycombinator.com/item?id=50890747",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50890747",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T14:50:12Z",
+        "meta": {
+          "points": 599,
+          "comments": 682
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 77,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "596894ac2d3e",
+        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T20:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai"
+        ],
+        "score": 61,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "69939fd402df",
+        "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+        "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T20:02:11.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 61,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "886889efae63",
+        "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+        "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:44:07.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "9225170b8e4b",
+        "title": "Quoting Sarah Drasner",
+        "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T23:01:10.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "d6ede1bb534f",
+        "title": "The free Gemini Agent begins rolling out in Gemini app today",
+        "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:00:04.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google",
+          "agents"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "5762eba7da0e",
+        "title": "The AI clone economy",
+        "url": "https://technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:07:49.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "775c8000274e",
+        "title": "Apple’s iOS 27.3 update expands Siri AI",
+        "url": "https://theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:32:19.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "coding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "95f2b6eff27f",
+        "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+        "url": "https://wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "video"
+        ],
+        "score": 51,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "e10e49d05efc",
+        "title": "HashiCorp HCP Terraform is still down after the weekend",
+        "url": "https://status.hashicorp.com",
+        "domain": "status.hashicorp.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50889233",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T12:58:59Z",
+        "meta": {
+          "points": 595,
+          "comments": 368
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 76,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "47fe56ce1349",
+        "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T12:00:59.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "google"
+        ],
+        "score": 51,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "10df514bfdeb",
+        "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+        "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T11:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia",
+          "coding"
+        ],
+        "score": 47,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "6d9e85c50382",
+        "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+        "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T23:52:55.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "7efd36d351eb",
+        "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+        "url": "https://technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T10:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "d56d88630d63",
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "url": "https://twitter.com/paulg/status/2132515722815316160",
+        "domain": "twitter.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50894420",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:25:33Z",
+        "meta": {
+          "points": 127,
+          "comments": 137
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "6b47347d51fb",
+        "title": "Is insurance the answer?",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "763f7b94f118",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "989871892266",
+        "title": "zeeekh35k/ai-trading-agent — AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Fact",
+        "url": "https://github.com/zeeekh35k/ai-trading-agent",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/zeeekh35k/ai-trading-agent",
+        "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T11:11:21Z",
+        "meta": {
+          "stars": 101,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "agents",
+          "mcp"
+        ],
+        "score": 30,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "a71024fee4ad",
+        "title": "corpdock-ai/corpdock — CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% K",
+        "url": "https://github.com/corpdock-ai/corpdock",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/corpdock-ai/corpdock",
+        "summary": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-09T11:25:47Z",
+        "meta": {
+          "stars": 155,
+          "language": "TypeScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "zh",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "meta",
+          "agents"
+        ],
+        "score": 19,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "c46a3b3e481f",
+        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+        "domain": "tadhglewis.dev",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50888574",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T11:52:31Z",
+        "meta": {
+          "points": 1682,
+          "comments": 263
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "open-source"
+        ],
+        "score": 76,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "4ce359c16313",
+        "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50888073",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T10:40:24Z",
+        "meta": {
+          "points": 521,
+          "comments": 215
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "google"
+        ],
+        "score": 75,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "a93e48f13411",
+        "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+        "url": "https://github.com/ds-kimi/keytremor",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50896804",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T20:43:21Z",
+        "meta": {
+          "points": 237,
+          "comments": 75
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 64,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "a482e3502e61",
+        "title": "GPUI Kit 1.0",
+        "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50890140",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T14:04:36Z",
+        "meta": {
+          "points": 211,
+          "comments": 54
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "a23d8ac84e77",
+        "title": "Show HN: Grad – open-source post-training stack for developers",
+        "url": "https://github.com/gradiated/grad",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50893397",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:25:06Z",
+        "meta": {
+          "points": 177,
+          "comments": 16
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "open-source",
+          "coding"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ],
+    "founders": [
+      {
+        "id": "375bba7ee0e5",
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T00:46:47.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "1efe02627213",
+        "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Perplexity's pivot to enterprise AI is working.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T20:41:52.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "nvidia",
+          "funding"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      },
+      {
+        "id": "159b9c9c724d",
+        "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T17:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "funding"
+        ],
+        "score": 48,
+        "firstSeen": "2026-12-15T04:59:56.776Z"
+      }
+    ]
+  }
+}

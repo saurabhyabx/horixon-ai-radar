@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:24:11.741Z",
+  "generatedAt": "2026-12-15T04:59:56.776Z",
   "items": [
     {
       "id": "d7c31a933606",
@@ -9,11 +9,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 9371 likes",
+      "summary": "image-text-to-text · transformers · 9670 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "publishedAt": "2026-12-15T04:59:56.819Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -39,8 +39,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-14T01:37:28Z",
       "meta": {
-        "points": 330,
-        "comments": 377
+        "points": 572,
+        "comments": 790
       },
       "badges": [],
       "lang": "en",
@@ -51,29 +51,32 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
-      "id": "d9f55bf9074b",
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "domain": "news.ycombinator.com",
+      "id": "7887a50cfe26",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent",
+      "domain": "gemini.google",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50893169",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T04:16:47Z",
+      "publishedAt": "2026-12-14T17:12:31Z",
       "meta": {
-        "points": 638,
-        "comments": 1225
+        "points": 471,
+        "comments": 232
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 79,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
+      "category": "models",
+      "tags": [
+        "google",
+        "agents"
+      ],
+      "score": 78,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
       "id": "fca28a214c1b",
@@ -89,8 +92,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-13T19:06:06Z",
       "meta": {
-        "points": 398,
-        "comments": 254
+        "points": 444,
+        "comments": 289
       },
       "badges": [],
       "lang": "en",
@@ -101,53 +104,272 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
-      "id": "e3773e5db6a6",
-      "title": "google/magenta-realtime-3 (model)",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "id": "6dd2adaed787",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/google/magenta-realtime-3",
-      "summary": "audio-to-audio · magenta-realtime-3 · 459 likes",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "summary": "image-text-to-text · transformers · 2224 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "publishedAt": "2026-12-15T04:59:56.819Z",
       "meta": {},
       "badges": [],
       "lang": "en",
-      "also": [],
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50888693"
+        }
+      ],
       "category": "models",
       "tags": [
-        "google",
-        "voice"
+        "image"
       ],
-      "score": 63,
+      "score": 68,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "ee9a46c1cdca",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899404"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "openai",
+        "video"
+      ],
+      "score": 65,
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
-      "id": "e1a81779045a",
-      "title": "ACE-Music/ACE-Music-V1-Flash (model)",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "id": "f01895ac661b",
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF (model)",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "text-to-audio · ace-music · 629 likes",
+      "sourceUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "summary": "image-text-to-text · gguf · 3659 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T06:24:11.784Z",
+      "publishedAt": "2026-12-15T04:59:56.819Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [
-        "voice"
+        "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "91f25bb73689",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 62,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "596894ac2d3e",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "openai"
+      ],
+      "score": 61,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "69939fd402df",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T20:02:11.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 61,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "7b716b1d146e",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 60,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "fa07d9e72515",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T17:01:57.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "google",
+        "meta",
+        "agents"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "250fe17bbcbb",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai",
+        "coding",
+        "voice"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "886889efae63",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T18:44:07.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
       "id": "2618ab9d2246",
@@ -222,57 +444,48 @@
       "firstSeen": "2026-12-13T13:19:00.592Z"
     },
     {
-      "id": "534a152f98bc",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "id": "375bba7ee0e5",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
       "domain": "techcrunch.com",
       "source": "TechCrunch AI",
       "sourceKey": "rss",
       "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "publishedAt": "2026-12-15T00:46:47.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "founders",
-      "tags": [
-        "google"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
-      "id": "ee664cb86545",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
+      "id": "6d9e85c50382",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
       "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "publishedAt": "2026-12-14T23:52:55.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50869544"
-        }
-      ],
-      "category": "github",
-      "tags": [
-        "openai"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
       "id": "6606d79d3b6d",
@@ -321,29 +534,31 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
-      "id": "15f1b804cfa5",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
+      "id": "6b47347d51fb",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "domain": "openai.com",
+      "source": "OpenAI News",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form…",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
       "meta": {},
-      "badges": [],
+      "badges": [
+        "first-party"
+      ],
       "lang": "en",
       "also": [],
       "category": "research",
       "tags": [
         "agents",
-        "video"
+        "coding"
       ],
-      "score": 57,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
+      "score": 56,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
       "id": "dcc27e5ec751",
@@ -415,6 +630,30 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
+      "id": "db67de52b93f",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
       "id": "e92df6d02485",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
@@ -437,304 +676,76 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
-      "id": "f34af1f34ed1",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
+      "id": "d6ede1bb534f",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today",
+      "domain": "arstechnica.com",
+      "source": "Ars Technica AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of…",
+      "sourceUrl": "https://arstechnica.com/ai/feed/",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "publishedAt": "2026-12-14T17:00:04.000Z",
       "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 55,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "ee9a46c1cdca",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "video"
-      ],
-      "score": 54,
-      "firstSeen": "2026-12-14T06:24:11.741Z"
-    },
-    {
-      "id": "093b2a1bbde4",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 54,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "945658d8b671",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T23:54:53.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "video"
-      ],
-      "score": 53,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "6abf35e9d2b5",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 52,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "5381b93a84d9",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 51,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "672f85fba041",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50867875",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T18:11:14Z",
-      "meta": {
-        "points": 620,
-        "comments": 583
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 75,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "f6d8f6cbb29f",
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io",
-      "domain": "safe-c-project.github.io",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50873078",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-13T05:21:47Z",
-      "meta": {
-        "points": 343,
-        "comments": 245
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 70,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "ed455fa4563c",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
-      "domain": "mlq.ai",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50869724",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T21:18:38Z",
-      "meta": {
-        "points": 527,
-        "comments": 180
-      },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [
+        "google",
         "agents"
       ],
-      "score": 69,
-      "firstSeen": "2026-12-14T06:24:11.741Z"
+      "score": 54,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
-      "id": "b802c9540d92",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
-      "summary": "",
+      "id": "5762eba7da0e",
+      "title": "The AI clone economy",
+      "url": "https://technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "domain": "technologyreview.com",
+      "source": "MIT Technology Review AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-12T17:02:50Z",
-      "meta": {
-        "points": 405,
-        "comments": 85
-      },
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
+      "category": "products",
       "tags": [],
-      "score": 67,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
+      "score": 54,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
-      "id": "2468dc43ad8e",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical",
-      "domain": "vurt.org",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50882876",
-      "summary": "",
+      "id": "1efe02627213",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-13T23:31:19Z",
-      "meta": {
-        "points": 264,
-        "comments": 52
-      },
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "github",
+      "category": "founders",
       "tags": [
-        "open-source"
+        "nvidia",
+        "funding"
       ],
-      "score": 65,
-      "firstSeen": "2026-12-14T06:24:11.741Z"
-    },
-    {
-      "id": "1195a2b09fa1",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "domain": "wsj.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50869544",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T21:00:02Z",
-      "meta": {
-        "points": 207,
-        "comments": 170
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [
-        {
-          "source": "TechCrunch AI",
-          "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-        }
-      ],
-      "category": "github",
-      "tags": [
-        "openai"
-      ],
-      "score": 64,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
+      "score": 54,
+      "firstSeen": "2026-12-15T04:59:56.776Z"
     }
   ]
 }
