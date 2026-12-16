@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:41:45.076Z",
+  "generatedAt": "2026-12-16T15:20:40.416Z",
   "items": [
     {
       "id": "9a14ba09816f",
@@ -15,8 +15,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T15:26:14Z",
       "meta": {
-        "points": 584,
-        "comments": 425
+        "points": 638,
+        "comments": 452
       },
       "badges": [],
       "lang": "en",
@@ -45,8 +45,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T00:36:57Z",
       "meta": {
-        "points": 417,
-        "comments": 191
+        "points": 1007,
+        "comments": 331
       },
       "badges": [],
       "lang": "en",
@@ -66,11 +66,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 9966 likes",
+      "summary": "image-text-to-text · transformers · 10077 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T03:41:45.116Z",
+      "publishedAt": "2026-12-16T15:20:40.448Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -83,29 +83,29 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
-      "id": "9665f5212c75",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0",
-      "domain": "blog.comma.ai",
+      "id": "ec9656834597",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "domain": "radaibench.org",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50909348",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50917761",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T19:14:36Z",
+      "publishedAt": "2026-12-16T11:02:32Z",
       "meta": {
-        "points": 646,
-        "comments": 248
+        "points": 530,
+        "comments": 309
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "github",
       "tags": [],
-      "score": 79,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "score": 81,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
       "id": "b3e2e463e3f2",
@@ -121,7 +121,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T00:03:35Z",
       "meta": {
-        "stars": 8487,
+        "stars": 15159,
         "language": "Python"
       },
       "badges": [
@@ -147,20 +147,15 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 2903 likes",
+      "summary": "image-text-to-text · transformers · 3112 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T03:41:45.116Z",
+      "publishedAt": "2026-12-16T15:20:40.448Z",
       "meta": {},
       "badges": [],
       "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50888693"
-        }
-      ],
+      "also": [],
       "category": "models",
       "tags": [
         "image"
@@ -229,26 +224,28 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "e899730d6ec9",
-      "title": "SteelmanLabs/Dexter-1-0.8B (model)",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "id": "2a8ecb857ec4",
+      "title": "Cloudflare/clef-2 (model)",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "summary": "robotics · 506 likes",
+      "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
+      "summary": "image-text-to-text · transformers · 434 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T03:41:45.116Z",
+      "publishedAt": "2026-12-16T15:20:40.448Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [],
+      "tags": [
+        "image"
+      ],
       "score": 63,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
       "id": "37677f219d8a",
@@ -583,51 +580,172 @@
       "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
-      "id": "2618ab9d2246",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
+      "id": "c871c7e258dc",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean…",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "research",
+      "category": "products",
       "tags": [
-        "anthropic",
-        "funding"
+        "image"
       ],
       "score": 58,
-      "firstSeen": "2026-12-14T06:24:11.741Z"
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
-      "id": "51ff62f5e12c",
-      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
-      "url": "https://arxiv.org/abs/2612.17348",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
+      "id": "6667f978ff10",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.17348v1 Announce Type: new Abstract: Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first…",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "publishedAt": "2026-12-16T13:13:06.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "research",
+      "category": "models",
+      "tags": [
+        "openai",
+        "anthropic",
+        "google",
+        "meta"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "a629fa486f7f",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
+      "domain": "arstechnica.com",
+      "source": "Ars Technica AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://arstechnica.com/ai/feed/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T12:15:53.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "c4a0bb46488b",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "domain": "technologyreview.com",
+      "source": "MIT Technology Review AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
       "tags": [],
       "score": 58,
-      "firstSeen": "2026-12-14T06:24:11.741Z"
+      "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "403a009e3eec",
+      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+      "url": "https://wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T11:45:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "meta"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "6ed63faabc21",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai",
+        "voice"
+      ],
+      "score": 57,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "b2d0e62c1595",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "domain": "technologyreview.com",
+      "source": "MIT Technology Review AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
       "id": "6e041aacb596",
@@ -650,127 +768,6 @@
       "tags": [],
       "score": 57,
       "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "69595733d577",
-      "title": "Gemini’s computer use is now free on Mac",
-      "url": "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T21:45:14.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "4ff0dc14799f",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T23:54:07.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "agents",
-        "coding"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "54640eda3720",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T21:51:03.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "d2e5e381a1ad",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "google"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "375bba7ee0e5",
-      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T00:46:47.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "founders",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
     }
   ]
 }
