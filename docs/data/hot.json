@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-16T15:20:40.416Z",
+  "generatedAt": "2026-12-16T23:01:03.396Z",
   "items": [
+    {
+      "id": "6d1aade10c4e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50921547"
+        },
+        {
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/rss.xml"
+        }
+      ],
+      "category": "models",
+      "tags": [
+        "google"
+      ],
+      "score": 93,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
     {
       "id": "9a14ba09816f",
       "title": "Ask HN: How do I stop getting dumber",
@@ -15,8 +50,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T15:26:14Z",
       "meta": {
-        "points": 638,
-        "comments": 452
+        "points": 656,
+        "comments": 460
       },
       "badges": [],
       "lang": "en",
@@ -45,8 +80,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T00:36:57Z",
       "meta": {
-        "points": 1007,
-        "comments": 331
+        "points": 1155,
+        "comments": 390
       },
       "badges": [],
       "lang": "en",
@@ -66,11 +101,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10077 likes",
+      "summary": "image-text-to-text · transformers · 10157 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T15:20:40.448Z",
+      "publishedAt": "2026-12-16T23:01:03.498Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -96,8 +131,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T11:02:32Z",
       "meta": {
-        "points": 530,
-        "comments": 309
+        "points": 557,
+        "comments": 335
       },
       "badges": [],
       "lang": "en",
@@ -121,7 +156,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T00:03:35Z",
       "meta": {
-        "stars": 15159,
+        "stars": 17970,
         "language": "Python"
       },
       "badges": [
@@ -147,11 +182,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3112 likes",
+      "summary": "image-text-to-text · transformers · 3240 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T15:20:40.448Z",
+      "publishedAt": "2026-12-16T23:01:03.498Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -193,6 +228,59 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
+      "id": "057414f2b5dc",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "domain": "deepmind.google",
+      "source": "Google DeepMind",
+      "sourceKey": "rss",
+      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "google"
+      ],
+      "score": 64,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
+    {
+      "id": "57752613ef62",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents",
+        "mcp"
+      ],
+      "score": 64,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
+    {
       "id": "4a027f04eea3",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
@@ -224,6 +312,33 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
+      "id": "43c0f01b1d2e",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "domain": "blog.github.com",
+      "source": "GitHub Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://github.blog/feed/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "microsoft",
+        "coding"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
+    {
       "id": "2a8ecb857ec4",
       "title": "Cloudflare/clef-2 (model)",
       "url": "https://huggingface.co/Cloudflare/clef-2",
@@ -231,11 +346,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
-      "summary": "image-text-to-text · transformers · 434 likes",
+      "summary": "image-text-to-text · transformers · 459 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T15:20:40.448Z",
+      "publishedAt": "2026-12-16T23:01:03.498Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -246,6 +361,32 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-16T15:20:40.416Z"
+    },
+    {
+      "id": "691e64a24bee",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "agents"
+      ],
+      "score": 62,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
       "id": "37677f219d8a",
@@ -274,9 +415,9 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "91f25bb73689",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "domain": "huggingface.co",
       "source": "Hugging Face Blog",
       "sourceKey": "rss",
@@ -285,17 +426,17 @@
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "products",
       "tags": [],
-      "score": 62,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
+      "score": 61,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
       "id": "3234257a61f6",
@@ -376,56 +517,6 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "596894ac2d3e",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-14T20:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
-    },
-    {
-      "id": "69939fd402df",
-      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-14T20:02:11.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 61,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
-    },
-    {
       "id": "66e7b70f0312",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
@@ -480,42 +571,64 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "73c23ddeead2",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
+      "id": "0e555d8606ec",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
       "meta": {},
-      "badges": [
-        "first-party"
-      ],
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 60,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "category": "models",
+      "tags": [
+        "google"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "7b716b1d146e",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
-      "domain": "blogs.nvidia.com",
-      "source": "NVIDIA Blog",
+      "id": "a4d92262a4cb",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
       "sourceKey": "rss",
-      "sourceUrl": "https://blogs.nvidia.com/feed/",
-      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production…",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "publishedAt": "2026-12-16T22:17:40.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 59,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
+    {
+      "id": "bab42aca1526",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T00:00:00.000Z",
       "meta": {},
       "badges": [
         "first-party"
@@ -524,10 +637,10 @@
       "also": [],
       "category": "models",
       "tags": [
-        "nvidia"
+        "openai"
       ],
-      "score": 60,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
+      "score": 59,
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
       "id": "ba2aeecae33d",
@@ -554,30 +667,28 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "fa07d9e72515",
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "url": "https://wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+      "id": "47cfb2afdcb5",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
       "domain": "wired.com",
       "source": "Wired AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-14T17:01:57.000Z",
+      "publishedAt": "2026-12-16T20:45:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
+      "category": "products",
       "tags": [
-        "google",
-        "meta",
         "agents"
       ],
-      "score": 59,
-      "firstSeen": "2026-12-15T04:59:56.776Z"
+      "score": 58,
+      "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
       "id": "c871c7e258dc",
@@ -675,99 +786,6 @@
       "tags": [],
       "score": 58,
       "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
-      "id": "403a009e3eec",
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "url": "https://wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T11:45:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "meta"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
-      "id": "6ed63faabc21",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T13:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "voice"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
-      "id": "b2d0e62c1595",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-      "domain": "technologyreview.com",
-      "source": "MIT Technology Review AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T13:30:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
-      "id": "6e041aacb596",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T23:48:41.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
     }
   ]
 }

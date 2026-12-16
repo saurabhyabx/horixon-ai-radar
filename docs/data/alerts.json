@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-16T15:20:40.416Z",
+  "updatedAt": "2026-12-16T23:01:03.396Z",
   "items": [
+    {
+      "id": "6d1aade10c4e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "why": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "source": "Google AI Blog",
+      "category": "models",
+      "score": 93,
+      "sentAt": "2026-12-16T23:01:03.396Z",
+      "channels": []
+    },
+    {
+      "id": "9416cef38355",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "link": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 80,
+      "sentAt": "2026-12-16T23:01:03.396Z",
+      "channels": []
+    },
+    {
+      "id": "5e50b562eab3",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://allstate.com/serviceupdate",
+      "link": "https://allstate.com/serviceupdate",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 80,
+      "sentAt": "2026-12-16T23:01:03.396Z",
+      "channels": []
+    },
+    {
+      "id": "057414f2b5dc",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "why": "",
+      "source": "Google DeepMind",
+      "category": "models",
+      "score": 64,
+      "sentAt": "2026-12-16T23:01:03.396Z",
+      "channels": []
+    },
+    {
+      "id": "57752613ef62",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "why": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "source": "AWS Machine Learning",
+      "category": "products",
+      "score": 64,
+      "sentAt": "2026-12-16T23:01:03.396Z",
+      "channels": []
+    },
     {
       "id": "ec9656834597",
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
@@ -1139,66 +1199,6 @@
       "category": "products",
       "score": 68,
       "sentAt": "2026-12-05T17:09:34.813Z",
-      "channels": []
-    },
-    {
-      "id": "2ced144ca303",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc",
-      "link": "https://echo.ls/dots-cwc",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 80,
-      "sentAt": "2026-12-05T07:37:42.061Z",
-      "channels": []
-    },
-    {
-      "id": "25e8d7178483",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "link": "https://noemamag.com/intellectual-debt-after-generative-ai",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 77,
-      "sentAt": "2026-12-05T07:37:42.061Z",
-      "channels": []
-    },
-    {
-      "id": "32db6589726b",
-      "title": "google/medgemma-2-26B-A4B-it (model)",
-      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "link": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "why": "image-text-to-text · transformers · 289 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 62,
-      "sentAt": "2026-12-05T07:37:42.061Z",
-      "channels": []
-    },
-    {
-      "id": "f81eabfffb44",
-      "title": "alesha-pro/Looped-Qwen3.8-Flash-Next (model)",
-      "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "link": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
-      "why": "307 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 61,
-      "sentAt": "2026-12-05T07:37:42.061Z",
-      "channels": []
-    },
-    {
-      "id": "dbb2285f26a4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "link": "https://huggingface.co/blog/qwen4",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "models",
-      "score": 61,
-      "sentAt": "2026-12-05T07:37:42.061Z",
       "channels": []
     }
   ]

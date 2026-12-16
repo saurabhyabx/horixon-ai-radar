@@ -1,44 +1,79 @@
 {
   "date": "2026-12-16",
   "issue": 23,
-  "generatedAt": "2026-12-16T15:20:43.822Z",
+  "generatedAt": "2026-12-16T23:01:44.018Z",
   "stats": {
-    "stories": 132,
+    "stories": 174,
     "sources": 18,
-    "firstParty": 23,
+    "firstParty": 33,
     "readMinutes": 21
   },
   "lead": {
-    "id": "9a14ba09816f",
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://news.ycombinator.com/item?id=50906074",
-    "domain": "news.ycombinator.com",
-    "source": "Hacker News",
-    "sourceKey": "hn",
-    "sourceUrl": "https://news.ycombinator.com/item?id=50906074",
-    "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on…",
+    "id": "6d1aade10c4e",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "domain": "blog.google",
+    "source": "Google AI Blog",
+    "sourceKey": "rss",
+    "sourceUrl": "https://blog.google/technology/ai/rss/",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
     "why": "",
     "audience": "",
     "extraLinks": [],
-    "publishedAt": "2026-12-15T15:26:14Z",
-    "meta": {
-      "points": 638,
-      "comments": 452
-    },
-    "badges": [],
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "meta": {},
+    "badges": [
+      "first-party"
+    ],
     "lang": "en",
     "also": [
       {
-        "source": "Simon Willison",
-        "url": "https://simonwillison.net/atom/everything/"
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50921547"
+      },
+      {
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml"
       }
     ],
-    "category": "products",
-    "tags": [],
-    "score": 83,
-    "firstSeen": "2026-12-16T03:41:45.076Z"
+    "category": "models",
+    "tags": [
+      "google"
+    ],
+    "score": 93,
+    "firstSeen": "2026-12-16T23:01:03.396Z"
   },
   "highlights": [
+    {
+      "id": "9a14ba09816f",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T15:26:14Z",
+      "meta": {
+        "points": 656,
+        "comments": 460
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/atom/everything/"
+        }
+      ],
+      "category": "products",
+      "tags": [],
+      "score": 83,
+      "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
     {
       "id": "99279744a8b4",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
@@ -53,8 +88,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T00:36:57Z",
       "meta": {
-        "points": 1007,
-        "comments": 331
+        "points": 1155,
+        "comments": 390
       },
       "badges": [],
       "lang": "en",
@@ -80,7 +115,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T00:03:35Z",
       "meta": {
-        "stars": 15159,
+        "stars": 17970,
         "language": "Python"
       },
       "badges": [
@@ -97,39 +132,71 @@
       ],
       "score": 69,
       "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "ae32fbd774cb",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "domain": "deepmind.google",
-      "source": "Google DeepMind",
-      "sourceKey": "rss",
-      "sourceUrl": "https://deepmind.google/blog/rss.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50908817"
-        }
-      ],
-      "category": "products",
-      "tags": [],
-      "score": 66,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
     }
   ],
   "sections": {
     "models": [
+      {
+        "id": "6d1aade10c4e",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50921547"
+          },
+          {
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/rss.xml"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 93,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "057414f2b5dc",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "domain": "deepmind.google",
+        "source": "Google DeepMind",
+        "sourceKey": "rss",
+        "sourceUrl": "https://deepmind.google/blog/rss.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T20:03:38.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
       {
         "id": "4a027f04eea3",
         "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -169,11 +236,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
-        "summary": "image-text-to-text · transformers · 434 likes",
+        "summary": "image-text-to-text · transformers · 459 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-16T15:20:40.448Z",
+        "publishedAt": "2026-12-16T23:01:03.498Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -193,11 +260,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-        "summary": "text-generation · transformers · 567 likes",
+        "summary": "text-generation · transformers · 591 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-16T15:20:40.448Z",
+        "publishedAt": "2026-12-16T23:01:03.498Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -260,6 +327,52 @@
         "firstSeen": "2026-12-16T03:41:45.076Z"
       },
       {
+        "id": "0e555d8606ec",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T22:01:11.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "a4d92262a4cb",
+        "title": "xkcd 3338: Internet Friends",
+        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T22:17:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
         "id": "6667f978ff10",
         "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
         "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
@@ -285,105 +398,6 @@
         ],
         "score": 58,
         "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "a629fa486f7f",
-        "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence",
-        "domain": "arstechnica.com",
-        "source": "Ars Technica AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://arstechnica.com/ai/feed/",
-        "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-16T12:15:53.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "openai"
-        ],
-        "score": 58,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "6ed63faabc21",
-        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-        "url": "https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-        "domain": "theverge.com",
-        "source": "The Verge AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-16T13:00:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "openai",
-          "voice"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "532c9cd43711",
-        "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-        "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-        "domain": "latent.space",
-        "source": "Latent Space",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.latent.space/feed",
-        "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-16T05:10:37.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "openai"
-        ],
-        "score": 55,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "547eb3e54a83",
-        "title": "Gemini Decision 2: A frontier decision model",
-        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-        "domain": "deepmind.google",
-        "source": "Google DeepMind",
-        "sourceKey": "rss",
-        "sourceUrl": "https://deepmind.google/blog/rss.xml",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T09:55:26.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "models",
-        "tags": [
-          "google"
-        ],
-        "score": 55,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
       }
     ],
     "products": [
@@ -401,8 +415,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-15T15:26:14Z",
         "meta": {
-          "points": 638,
-          "comments": 452
+          "points": 656,
+          "comments": 460
         },
         "badges": [],
         "lang": "en",
@@ -447,18 +461,45 @@
         "firstSeen": "2026-12-16T03:41:45.076Z"
       },
       {
-        "id": "37677f219d8a",
-        "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-        "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+        "id": "57752613ef62",
+        "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
         "domain": "aws.amazon.com",
         "source": "AWS Machine Learning",
         "sourceKey": "rss",
         "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground…",
+        "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-15T20:43:18.000Z",
+        "publishedAt": "2026-12-16T20:36:31.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents",
+          "mcp"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "691e64a24bee",
+        "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T19:53:32.000Z",
         "meta": {},
         "badges": [
           "first-party"
@@ -470,7 +511,31 @@
           "agents"
         ],
         "score": 62,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "19e31c1d63ba",
+        "title": "Hugging Face Memo Series",
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T12:20:44.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 61,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       },
       {
         "id": "3234257a61f6",
@@ -497,80 +562,28 @@
         "firstSeen": "2026-12-16T03:41:45.076Z"
       },
       {
-        "id": "116f61e384ea",
-        "title": "A more helpful creative agent in Google Flow",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-        "domain": "blog.google",
-        "source": "Google AI Blog",
+        "id": "47cfb2afdcb5",
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+        "domain": "wired.com",
+        "source": "Wired AI",
         "sourceKey": "rss",
-        "sourceUrl": "https://blog.google/technology/ai/rss/",
-        "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "publishedAt": "2026-12-16T20:45:00.000Z",
         "meta": {},
-        "badges": [
-          "first-party"
-        ],
+        "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [
-          "google",
-          "agents",
-          "video"
+          "agents"
         ],
-        "score": 61,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      },
-      {
-        "id": "73c23ddeead2",
-        "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-        "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-        "domain": "aws.amazon.com",
-        "source": "AWS Machine Learning",
-        "sourceKey": "rss",
-        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T19:38:01.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 60,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      },
-      {
-        "id": "ba2aeecae33d",
-        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "domain": "huggingface.co",
-        "source": "Hugging Face Blog",
-        "sourceKey": "rss",
-        "sourceUrl": "https://huggingface.co/blog/feed.xml",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T15:47:52.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 59,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
+        "score": 58,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       },
       {
         "id": "c871c7e258dc",
@@ -619,26 +632,28 @@
         "firstSeen": "2026-12-16T15:20:40.416Z"
       },
       {
-        "id": "b2d0e62c1595",
-        "title": "Modernizing enterprise infrastructure for AI",
-        "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-        "domain": "technologyreview.com",
-        "source": "MIT Technology Review AI",
+        "id": "1bc2e8ce2296",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
         "sourceKey": "rss",
-        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-        "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named…",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-16T13:30:00.000Z",
+        "publishedAt": "2026-12-16T18:30:00.000Z",
         "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
-        "tags": [],
+        "tags": [
+          "meta"
+        ],
         "score": 57,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       }
     ],
     "industry": [
@@ -650,7 +665,7 @@
         "source": "Wired AI",
         "sourceKey": "rss",
         "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+        "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
         "why": "",
         "audience": "",
         "extraLinks": [],
@@ -788,54 +803,29 @@
         "firstSeen": "2026-12-16T15:20:40.416Z"
       },
       {
-        "id": "d2e5e381a1ad",
-        "title": "How scientists really use AI, according to new data",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-        "domain": "blog.google",
-        "source": "Google AI Blog",
-        "sourceKey": "rss",
-        "sourceUrl": "https://blog.google/technology/ai/rss/",
-        "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "id": "80bbb0937fe6",
+        "title": "AI undermines decades of research on effective problem solving",
+        "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+        "domain": "fast.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50921804",
+        "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-15T15:00:00.000Z",
-        "meta": {},
-        "badges": [
-          "first-party"
-        ],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [
-          "google"
-        ],
-        "score": 57,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      },
-      {
-        "id": "8f8989a21c49",
-        "title": "datasette 1.0a49",
-        "url": "https://simonwillison.net/2026/Dec/16/datasette",
-        "domain": "simonwillison.net",
-        "source": "Simon Willison",
-        "sourceKey": "rss",
-        "sourceUrl": "https://simonwillison.net/atom/everything/",
-        "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out…",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-16T05:30:37.000Z",
-        "meta": {},
+        "publishedAt": "2026-12-16T16:23:17Z",
+        "meta": {
+          "points": 313,
+          "comments": 128
+        },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "research",
-        "tags": [
-          "video"
-        ],
-        "score": 55,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
+        "tags": [],
+        "score": 71,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       }
     ],
     "github": [
@@ -853,8 +843,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-16T00:36:57Z",
         "meta": {
-          "points": 1007,
-          "comments": 331
+          "points": 1155,
+          "comments": 390
         },
         "badges": [],
         "lang": "en",
@@ -880,7 +870,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-15T00:03:35Z",
         "meta": {
-          "stars": 15159,
+          "stars": 17970,
           "language": "Python"
         },
         "badges": [
@@ -897,6 +887,33 @@
         ],
         "score": 69,
         "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "43c0f01b1d2e",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T17:31:44.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "microsoft",
+          "coding"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       },
       {
         "id": "66e7b70f0312",
@@ -927,21 +944,21 @@
         "firstSeen": "2026-12-16T03:41:45.076Z"
       },
       {
-        "id": "15758eeb7417",
-        "title": "TianyuCodings/NanoSkydive — A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive you",
-        "url": "https://github.com/TianyuCodings/NanoSkydive",
+        "id": "174d15656c2d",
+        "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, Deep",
+        "url": "https://github.com/lymvista/DeskDive",
         "domain": "github.com",
         "source": "GitHub",
         "sourceKey": "github",
-        "sourceUrl": "https://github.com/TianyuCodings/NanoSkydive",
-        "summary": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+        "sourceUrl": "https://github.com/lymvista/DeskDive",
+        "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-15T22:21:09Z",
+        "publishedAt": "2026-12-15T09:45:49Z",
         "meta": {
-          "stars": 111,
-          "language": "Python"
+          "stars": 1076,
+          "language": "Rust"
         },
         "badges": [
           "open-source"
@@ -950,9 +967,12 @@
         "also": [],
         "category": "github",
         "tags": [
-          "coding"
+          "openai",
+          "google",
+          "meta",
+          "mcp"
         ],
-        "score": 46,
+        "score": 49,
         "firstSeen": "2026-12-16T03:41:45.076Z"
       },
       {
@@ -969,8 +989,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-16T11:02:32Z",
         "meta": {
-          "points": 530,
-          "comments": 309
+          "points": 557,
+          "comments": 335
         },
         "badges": [],
         "lang": "en",
@@ -994,8 +1014,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-15T16:03:32Z",
         "meta": {
-          "points": 2383,
-          "comments": 1185
+          "points": 2475,
+          "comments": 1245
         },
         "badges": [],
         "lang": "en",
@@ -1004,6 +1024,34 @@
         "tags": [],
         "score": 78,
         "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "07fc61cf5d9f",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50920909",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T15:19:06Z",
+        "meta": {
+          "points": 383,
+          "comments": 101
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "open-source"
+        ],
+        "score": 75,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
       },
       {
         "id": "add62e83b1af",
@@ -1019,143 +1067,18 @@
         "extraLinks": [],
         "publishedAt": "2026-12-16T03:48:24Z",
         "meta": {
-          "points": 184,
-          "comments": 67
+          "points": 256,
+          "comments": 119
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "github",
         "tags": [],
-        "score": 59,
+        "score": 62,
         "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "fb3a44555b3f",
-        "title": "ZRuby: A Ruby Implementation in Zig",
-        "url": "https://github.com/tenderlove/zruby",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50906148",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T15:31:05Z",
-        "meta": {
-          "points": 284,
-          "comments": 46
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 59,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      },
-      {
-        "id": "baeb5cb495d6",
-        "title": "Beal's Conjecture Solved [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50902382",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T08:37:12Z",
-        "meta": {
-          "points": 171,
-          "comments": 194
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 58,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      },
-      {
-        "id": "9a048984816e",
-        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-        "url": "https://github.com/rfgplk/fibmalloc",
-        "domain": "github.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50907779",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T17:26:23Z",
-        "meta": {
-          "points": 180,
-          "comments": 52
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "github",
-        "tags": [],
-        "score": 56,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
       }
     ],
-    "founders": [
-      {
-        "id": "c2c617c8ca26",
-        "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-        "url": "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
-        "domain": "wired.com",
-        "source": "Wired AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-        "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-16T11:00:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "founders",
-        "tags": [
-          "openai"
-        ],
-        "score": 56,
-        "firstSeen": "2026-12-16T15:20:40.416Z"
-      },
-      {
-        "id": "8d295b7ed0b6",
-        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-        "domain": "techcrunch.com",
-        "source": "TechCrunch AI",
-        "sourceKey": "rss",
-        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-        "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-15T23:35:00.000Z",
-        "meta": {},
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "founders",
-        "tags": [
-          "openai",
-          "funding"
-        ],
-        "score": 56,
-        "firstSeen": "2026-12-16T03:41:45.076Z"
-      }
-    ]
+    "founders": []
   }
 }
