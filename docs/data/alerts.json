@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-15T04:59:56.776Z",
+  "updatedAt": "2026-12-16T03:41:45.076Z",
   "items": [
+    {
+      "id": "9a14ba09816f",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "link": "https://news.ycombinator.com/item?id=50906074",
+      "why": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on…",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 83,
+      "sentAt": "2026-12-16T03:41:45.076Z",
+      "channels": []
+    },
+    {
+      "id": "99279744a8b4",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "link": "https://openintelligence.foundation/protect-open-models",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 82,
+      "sentAt": "2026-12-16T03:41:45.076Z",
+      "channels": []
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "link": "https://github.com/walidboulanouar/freefall",
+      "why": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "source": "GitHub",
+      "category": "github",
+      "score": 69,
+      "sentAt": "2026-12-16T03:41:45.076Z",
+      "channels": []
+    },
+    {
+      "id": "ae32fbd774cb",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "why": "",
+      "source": "Google DeepMind",
+      "category": "products",
+      "score": 66,
+      "sentAt": "2026-12-16T03:41:45.076Z",
+      "channels": []
+    },
+    {
+      "id": "4a027f04eea3",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "why": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "source": "Google AI Blog",
+      "category": "models",
+      "score": 64,
+      "sentAt": "2026-12-16T03:41:45.076Z",
+      "channels": []
+    },
     {
       "id": "7887a50cfe26",
       "title": "Gemini Agent",
@@ -1139,66 +1199,6 @@
       "category": "research",
       "score": 63,
       "sentAt": "2026-12-04T20:44:53.602Z",
-      "channels": []
-    },
-    {
-      "id": "d7c31a933606",
-      "title": "Qwen/Qwen4-35B-A3B (model)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "why": "image-text-to-text · transformers · 2689 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 82,
-      "sentAt": "2026-12-04T10:15:37.586Z",
-      "channels": []
-    },
-    {
-      "id": "6adc200fb4c4",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "link": "https://drawsolve.com/blog/building-with-ai",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 79,
-      "sentAt": "2026-12-04T10:15:37.586Z",
-      "channels": []
-    },
-    {
-      "id": "28f674e0985d",
-      "title": "Laravel for COBOL",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "link": "https://github.com/pihedy/laravel-cobol",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 76,
-      "sentAt": "2026-12-04T10:15:37.586Z",
-      "channels": []
-    },
-    {
-      "id": "c794660dc50f",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "why": "",
-      "source": "Hugging Face Blog",
-      "category": "models",
-      "score": 64,
-      "sentAt": "2026-12-04T10:15:37.586Z",
-      "channels": []
-    },
-    {
-      "id": "addad6b83a84",
-      "title": "unsloth/Qwen4-35B-A3B-GGUF (model)",
-      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "link": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "why": "image-text-to-text · 765 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-04T10:15:37.586Z",
       "channels": []
     }
   ]
