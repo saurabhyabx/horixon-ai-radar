@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:44:40.887Z",
+  "generatedAt": "2026-12-17T15:02:40.728Z",
   "items": [
     {
       "id": "6d1aade10c4e",
@@ -50,8 +50,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T15:26:14Z",
       "meta": {
-        "points": 663,
-        "comments": 462
+        "points": 666,
+        "comments": 464
       },
       "badges": [],
       "lang": "en",
@@ -75,8 +75,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T00:36:57Z",
       "meta": {
-        "points": 1179,
-        "comments": 398
+        "points": 1198,
+        "comments": 400
       },
       "badges": [],
       "lang": "en",
@@ -96,11 +96,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10214 likes",
+      "summary": "image-text-to-text · transformers · 10304 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T05:44:40.943Z",
+      "publishedAt": "2026-12-17T15:02:40.767Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -113,29 +113,29 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
-      "id": "3d0c313841b4",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
+      "id": "5305cc29dec7",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
       "domain": "news.ycombinator.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50933107",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T23:44:46Z",
+      "publishedAt": "2026-12-17T09:18:12Z",
       "meta": {
-        "points": 943,
-        "comments": 382
+        "points": 413,
+        "comments": 186
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "models",
       "tags": [],
       "score": 81,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
+      "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
       "id": "6dd2adaed787",
@@ -145,11 +145,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3336 likes",
+      "summary": "image-text-to-text · transformers · 3461 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T05:44:40.943Z",
+      "publishedAt": "2026-12-17T15:02:40.767Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -189,6 +189,30 @@
       "tags": [],
       "score": 66,
       "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
+    {
+      "id": "c4b0537d737b",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 65,
+      "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
       "id": "057414f2b5dc",
@@ -275,6 +299,28 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
+      "id": "24a0c81e3415",
+      "title": "LoyalAI/loyal-6gb (model)",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "summary": "text-generation · gguf · 346 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T15:02:40.767Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-12-17T15:02:40.728Z"
+    },
+    {
       "id": "43c0f01b1d2e",
       "title": "How to use evals to make GitHub Copilot more effective",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
@@ -300,30 +346,6 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
-      "id": "2a8ecb857ec4",
-      "title": "Cloudflare/clef-2 (model)",
-      "url": "https://huggingface.co/Cloudflare/clef-2",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
-      "summary": "image-text-to-text · transformers · 479 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-17T05:44:40.943Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 63,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
       "id": "691e64a24bee",
@@ -426,34 +448,6 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "116f61e384ea",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "google",
-        "agents",
-        "video"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
       "id": "0eed3d618a97",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -532,6 +526,80 @@
       ],
       "score": 60,
       "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-17T15:02:40.728Z"
+    },
+    {
+      "id": "37aec233da59",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-17T15:02:40.728Z"
+    },
+    {
+      "id": "606349267fad",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "agents"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
       "id": "05d1211086e2",
@@ -648,32 +716,6 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "bab42aca1526",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
       "id": "ba2aeecae33d",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -698,74 +740,28 @@
       "firstSeen": "2026-12-16T03:41:45.076Z"
     },
     {
-      "id": "eb17e396c005",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno",
-      "domain": "latent.space",
-      "source": "Latent Space",
+      "id": "8721139f5217",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T02:22:56.000Z",
+      "publishedAt": "2026-12-17T13:30:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
-    },
-    {
-      "id": "47cfb2afdcb5",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T20:45:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
+      "category": "industry",
       "tags": [
         "agents"
       ],
       "score": 58,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
-      "id": "c871c7e258dc",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "image"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
+      "firstSeen": "2026-12-17T15:02:40.728Z"
     }
   ]
 }
