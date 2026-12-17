@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-16T23:01:03.396Z",
+  "updatedAt": "2026-12-17T05:44:40.887Z",
   "items": [
+    {
+      "id": "3d0c313841b4",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 81,
+      "sentAt": "2026-12-17T05:44:40.887Z",
+      "channels": []
+    },
+    {
+      "id": "ae943c8f3d36",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "link": "https://news.ycombinator.com/item?id=50927814",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 80,
+      "sentAt": "2026-12-17T05:44:40.887Z",
+      "channels": []
+    },
+    {
+      "id": "43c0f01b1d2e",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "why": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "category": "github",
+      "score": 63,
+      "sentAt": "2026-12-17T05:44:40.887Z",
+      "channels": []
+    },
+    {
+      "id": "691e64a24bee",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "why": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when…",
+      "source": "AWS Machine Learning",
+      "category": "products",
+      "score": 62,
+      "sentAt": "2026-12-17T05:44:40.887Z",
+      "channels": []
+    },
+    {
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "why": "",
+      "source": "Hugging Face Blog",
+      "category": "products",
+      "score": 61,
+      "sentAt": "2026-12-17T05:44:40.887Z",
+      "channels": []
+    },
     {
       "id": "6d1aade10c4e",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 63,
       "sentAt": "2026-12-06T01:40:13.445Z",
-      "channels": []
-    },
-    {
-      "id": "977b13d55e77",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 73,
-      "sentAt": "2026-12-05T17:09:34.813Z",
-      "channels": []
-    },
-    {
-      "id": "6fb3a0fe553a",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 68,
-      "sentAt": "2026-12-05T17:09:34.813Z",
-      "channels": []
-    },
-    {
-      "id": "69b4ed6979d8",
-      "title": "openbmb/MiniCPM5-15B-A2.5B (model)",
-      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "link": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-      "why": "text-generation · transformers · 704 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 60,
-      "sentAt": "2026-12-05T17:09:34.813Z",
-      "channels": []
-    },
-    {
-      "id": "7d5f5749e8da",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 68,
-      "sentAt": "2026-12-05T17:09:34.813Z",
-      "channels": []
-    },
-    {
-      "id": "475303b217d4",
-      "title": "Got PQC?",
-      "url": "https://gotpqc.com",
-      "link": "https://gotpqc.com",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 68,
-      "sentAt": "2026-12-05T17:09:34.813Z",
       "channels": []
     }
   ]
