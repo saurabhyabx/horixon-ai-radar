@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:02:40.728Z",
+  "generatedAt": "2026-12-17T20:32:45.266Z",
   "items": [
     {
       "id": "6d1aade10c4e",
@@ -37,31 +37,6 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "9a14ba09816f",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "domain": "news.ycombinator.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50906074",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T15:26:14Z",
-      "meta": {
-        "points": 666,
-        "comments": 464
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 83,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
       "id": "99279744a8b4",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
       "url": "https://openintelligence.foundation/protect-open-models",
@@ -75,8 +50,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T00:36:57Z",
       "meta": {
-        "points": 1198,
-        "comments": 400
+        "points": 1217,
+        "comments": 405
       },
       "badges": [],
       "lang": "en",
@@ -96,11 +71,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10304 likes",
+      "summary": "image-text-to-text · transformers · 10363 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T15:02:40.767Z",
+      "publishedAt": "2026-12-17T20:32:45.353Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -113,8 +88,33 @@
       "firstSeen": "2026-12-04T10:15:37.586Z"
     },
     {
+      "id": "883d468a9108",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "domain": "opencode.ai",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50936753",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T15:01:06Z",
+      "meta": {
+        "points": 657,
+        "comments": 349
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 81,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
       "id": "5305cc29dec7",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "url": "https://news.ycombinator.com/item?id=50933107",
       "domain": "news.ycombinator.com",
       "source": "Hacker News",
@@ -126,8 +126,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T09:18:12Z",
       "meta": {
-        "points": 413,
-        "comments": 186
+        "points": 632,
+        "comments": 298
       },
       "badges": [],
       "lang": "en",
@@ -145,11 +145,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3461 likes",
+      "summary": "image-text-to-text · transformers · 3534 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T15:02:40.767Z",
+      "publishedAt": "2026-12-17T20:32:45.353Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -162,33 +162,28 @@
       "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
-      "id": "ae32fbd774cb",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "domain": "deepmind.google",
-      "source": "Google DeepMind",
+      "id": "826ff95d406e",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
       "sourceKey": "rss",
-      "sourceUrl": "https://deepmind.google/blog/rss.xml",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50908817"
-        }
-      ],
-      "category": "products",
+      "also": [],
+      "category": "models",
       "tags": [],
-      "score": 66,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "score": 65,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
       "id": "c4b0537d737b",
@@ -213,6 +208,86 @@
       "tags": [],
       "score": 65,
       "firstSeen": "2026-12-17T15:02:40.728Z"
+    },
+    {
+      "id": "7379159793ef",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "domain": "openai.com",
+      "source": "OpenAI News",
+      "sourceKey": "rss",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 64,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
+      "id": "224080d5625f",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "domain": "blog.google",
+      "source": "Google AI Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://blog.google/technology/ai/rss/",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 64,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
+      "id": "f9d7feb4f49c",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T18:31:34.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic",
+        "agents",
+        "coding"
+      ],
+      "score": 64,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
       "id": "057414f2b5dc",
@@ -268,49 +343,46 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "4a027f04eea3",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "domain": "blog.google",
-      "source": "Google AI Blog",
+      "id": "1112027d5901",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
+      "domain": "blogs.nvidia.com",
+      "source": "NVIDIA Blog",
       "sourceKey": "rss",
-      "sourceUrl": "https://blog.google/technology/ai/rss/",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "sourceUrl": "https://blogs.nvidia.com/feed/",
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios,…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "publishedAt": "2026-12-17T17:00:35.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
-      "also": [
-        {
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/rss.xml"
-        }
-      ],
-      "category": "models",
+      "also": [],
+      "category": "products",
       "tags": [
-        "google"
+        "nvidia",
+        "agents",
+        "coding"
       ],
       "score": 64,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "24a0c81e3415",
-      "title": "LoyalAI/loyal-6gb (model)",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "id": "5133a256bb64",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (model)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "summary": "text-generation · gguf · 346 likes",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "summary": "508 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T15:02:40.767Z",
+      "publishedAt": "2026-12-17T20:32:45.353Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -318,7 +390,31 @@
       "category": "models",
       "tags": [],
       "score": 63,
-      "firstSeen": "2026-12-17T15:02:40.728Z"
+      "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
+      "id": "513b8a967fa2",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering questions from your team's collective knowledge…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T18:12:48.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [],
+      "score": 63,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
       "id": "43c0f01b1d2e",
@@ -348,56 +444,28 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "691e64a24bee",
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
+      "id": "f4110be563fa",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
       "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when…",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
+      "category": "models",
+      "tags": [],
       "score": 62,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
-      "id": "37677f219d8a",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T20:43:18.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents"
-      ],
-      "score": 62,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
       "id": "19e31c1d63ba",
@@ -424,108 +492,26 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "3234257a61f6",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "domain": "openai.com",
-      "source": "OpenAI News",
+      "id": "c235c5e15c41",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "publishedAt": "2026-12-17T19:55:41.000Z",
       "meta": {},
-      "badges": [
-        "first-party"
-      ],
+      "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "industry",
       "tags": [],
-      "score": 61,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "0eed3d618a97",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "nvidia"
-      ],
-      "score": 61,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "66e7b70f0312",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-      "domain": "blog.github.com",
-      "source": "GitHub Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://github.blog/feed/",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "microsoft",
-        "agents",
-        "coding"
-      ],
-      "score": 60,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "4474ad40f155",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 60,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "score": 59,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
       "id": "3bf7f4bcfffb",
@@ -670,30 +656,6 @@
       "firstSeen": "2026-12-17T05:44:40.887Z"
     },
     {
-      "id": "0e555d8606ec",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "google"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
       "id": "a4d92262a4cb",
       "title": "xkcd 3338: Internet Friends",
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
@@ -716,52 +678,76 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "ba2aeecae33d",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
+      "id": "bab42aca1526",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "domain": "openai.com",
+      "source": "OpenAI News",
       "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
+      "sourceUrl": "https://openai.com/news/rss.xml",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
       "meta": {},
       "badges": [
         "first-party"
       ],
       "lang": "en",
       "also": [],
-      "category": "products",
-      "tags": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
       "score": 59,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
+      "firstSeen": "2026-12-16T15:20:40.416Z"
     },
     {
-      "id": "8721139f5217",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "id": "a4e1dcf22e4a",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "domain": "theverge.com",
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding…",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "publishedAt": "2026-12-17T18:53:08.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "industry",
+      "category": "models",
       "tags": [
-        "agents"
+        "openai"
       ],
       "score": 58,
-      "firstSeen": "2026-12-17T15:02:40.728Z"
+      "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
+      "id": "20727025ebf6",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "domain": "arstechnica.com",
+      "source": "Ars Technica AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://arstechnica.com/ai/feed/",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T19:18:22.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-17T20:32:45.266Z"
     }
   ]
 }
