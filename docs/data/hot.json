@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:32:45.266Z",
+  "generatedAt": "2026-12-18T05:12:18.451Z",
   "items": [
     {
       "id": "6d1aade10c4e",
@@ -37,33 +37,6 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "99279744a8b4",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models",
-      "domain": "openintelligence.foundation",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50913048",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T00:36:57Z",
-      "meta": {
-        "points": 1217,
-        "comments": 405
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "open-source"
-      ],
-      "score": 82,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
       "id": "d7c31a933606",
       "title": "Qwen/Qwen4-35B-A3B (model)",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -71,11 +44,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10363 likes",
+      "summary": "image-text-to-text · transformers · 10476 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -101,8 +74,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T15:01:06Z",
       "meta": {
-        "points": 657,
-        "comments": 349
+        "points": 868,
+        "comments": 501
       },
       "badges": [],
       "lang": "en",
@@ -126,8 +99,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T09:18:12Z",
       "meta": {
-        "points": 632,
-        "comments": 298
+        "points": 725,
+        "comments": 334
       },
       "badges": [],
       "lang": "en",
@@ -138,6 +111,31 @@
       "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
+      "id": "3d0c313841b4",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T23:44:46Z",
+      "meta": {
+        "points": 2447,
+        "comments": 1032
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 81,
+      "firstSeen": "2026-12-17T05:44:40.887Z"
+    },
+    {
       "id": "6dd2adaed787",
       "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (model)",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -145,11 +143,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3534 likes",
+      "summary": "image-text-to-text · transformers · 3654 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -160,6 +158,32 @@
       ],
       "score": 68,
       "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 65,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "826ff95d406e",
@@ -371,26 +395,55 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "5133a256bb64",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (model)",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "id": "e67566669ad0",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "summary": "508 likes",
+      "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "summary": "image-to-image · diffusion-single-file · 1265 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
-      "tags": [],
+      "tags": [
+        "image"
+      ],
       "score": 63,
-      "firstSeen": "2026-12-17T20:32:45.266Z"
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "91706a6749a5",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "domain": "blog.github.com",
+      "source": "GitHub Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://github.blog/feed/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "microsoft",
+        "coding"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "513b8a967fa2",
@@ -466,30 +519,6 @@
       "tags": [],
       "score": 62,
       "firstSeen": "2026-12-17T20:32:45.266Z"
-    },
-    {
-      "id": "19e31c1d63ba",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "domain": "huggingface.co",
-      "source": "Hugging Face Blog",
-      "sourceKey": "rss",
-      "sourceUrl": "https://huggingface.co/blog/feed.xml",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T12:20:44.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 61,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
       "id": "c235c5e15c41",
@@ -678,76 +707,52 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "bab42aca1526",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "domain": "openai.com",
-      "source": "OpenAI News",
-      "sourceKey": "rss",
-      "sourceUrl": "https://openai.com/news/rss.xml",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-16T15:20:40.416Z"
-    },
-    {
-      "id": "a4e1dcf22e4a",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "id": "2da4bde09f2c",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "domain": "theverge.com",
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you…",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T18:53:08.000Z",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "meta"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "1222a7e2b195",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T03:39:31.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [
-        "openai"
+        "anthropic"
       ],
       "score": 58,
-      "firstSeen": "2026-12-17T20:32:45.266Z"
-    },
-    {
-      "id": "20727025ebf6",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
-      "domain": "arstechnica.com",
-      "source": "Ars Technica AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://arstechnica.com/ai/feed/",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-17T19:18:22.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-17T20:32:45.266Z"
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     }
   ]
 }

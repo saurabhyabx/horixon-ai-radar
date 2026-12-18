@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-17T20:32:45.266Z",
+  "updatedAt": "2026-12-18T05:12:18.451Z",
   "items": [
+    {
+      "id": "329aa057841b",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "link": "https://mistral.ai/news/mistral-5",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 79,
+      "sentAt": "2026-12-18T05:12:18.451Z",
+      "channels": []
+    },
+    {
+      "id": "773bfe3304b7",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 78,
+      "sentAt": "2026-12-18T05:12:18.451Z",
+      "channels": []
+    },
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "why": "",
+      "source": "Hugging Face Blog",
+      "category": "industry",
+      "score": 65,
+      "sentAt": "2026-12-18T05:12:18.451Z",
+      "channels": []
+    },
+    {
+      "id": "f9d7feb4f49c",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "why": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
+      "source": "AWS Machine Learning",
+      "category": "models",
+      "score": 64,
+      "sentAt": "2026-12-18T05:12:18.451Z",
+      "channels": []
+    },
+    {
+      "id": "e67566669ad0",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "link": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "why": "image-to-image · diffusion-single-file · 1265 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-18T05:12:18.451Z",
+      "channels": []
+    },
     {
       "id": "883d468a9108",
       "title": "Goodbye Electron: Native desktop and web on Rune",
@@ -1139,66 +1199,6 @@
       "category": "models",
       "score": 72,
       "sentAt": "2026-12-07T07:58:33.835Z",
-      "channels": []
-    },
-    {
-      "id": "f2d94beae2b6",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 80,
-      "sentAt": "2026-12-06T22:46:24.952Z",
-      "channels": []
-    },
-    {
-      "id": "ee15c5b8f713",
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "why": "",
-      "source": "Hacker News",
-      "category": "github",
-      "score": 79,
-      "sentAt": "2026-12-06T22:46:24.952Z",
-      "channels": []
-    },
-    {
-      "id": "a7cb6d0d3c84",
-      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (model)",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "why": "text-generation · gguf · 482 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-06T22:46:24.952Z",
-      "channels": []
-    },
-    {
-      "id": "338627ac5dbd",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata (model)",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "link": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "why": "text-generation · 293 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 62,
-      "sentAt": "2026-12-06T22:46:24.952Z",
-      "channels": []
-    },
-    {
-      "id": "98cd7671b794",
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 67,
-      "sentAt": "2026-12-06T22:46:24.952Z",
       "channels": []
     }
   ]

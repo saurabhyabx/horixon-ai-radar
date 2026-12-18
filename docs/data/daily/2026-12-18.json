@@ -1,0 +1,954 @@
+{
+  "date": "2026-12-18",
+  "issue": 25,
+  "generatedAt": "2026-12-18T05:12:21.859Z",
+  "stats": {
+    "stories": 34,
+    "sources": 12,
+    "firstParty": 3,
+    "readMinutes": 12
+  },
+  "lead": {
+    "id": "e86c773126ef",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "domain": "huggingface.co",
+    "source": "Hugging Face Blog",
+    "sourceKey": "rss",
+    "sourceUrl": "https://huggingface.co/blog/feed.xml",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-18T05:00:13.000Z",
+    "meta": {},
+    "badges": [
+      "first-party"
+    ],
+    "lang": "en",
+    "also": [],
+    "category": "industry",
+    "tags": [
+      "nvidia"
+    ],
+    "score": 65,
+    "firstSeen": "2026-12-18T05:12:18.451Z"
+  },
+  "highlights": [
+    {
+      "id": "e67566669ad0",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "summary": "image-to-image · diffusion-single-file · 1265 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T05:12:18.526Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "91706a6749a5",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "domain": "blog.github.com",
+      "source": "GitHub Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://github.blog/feed/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "microsoft",
+        "coding"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "f17cd330eb80",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:02:54.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 62,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "e67566669ad0",
+        "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+        "summary": "image-to-image · diffusion-single-file · 1265 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T05:12:18.526Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "1222a7e2b195",
+        "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+        "url": "https://latent.space/p/ainews-claude-conjectures",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T03:39:31.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "34127d6aefbd",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T01:32:25.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "e36f0f7013ab",
+        "title": "UK mountains in the Grand Canyon",
+        "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T22:32:19.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "f17cd330eb80",
+        "title": "Build and refine dashboards through conversation in AWS Quick",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:02:54.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 62,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "1501d4588131",
+        "title": "AI companies said the quiet part out loud",
+        "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+        "domain": "coryalthoff.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50943084",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:33:07Z",
+        "meta": {
+          "points": 130,
+          "comments": 178
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 60,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "bd65a0cba885",
+        "title": "Quoting Gilad Edelman",
+        "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T00:27:27.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 57,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "dac9a60bb29d",
+        "title": "Ask HN: Do you notice any change in the quality of software around you?",
+        "url": "https://news.ycombinator.com/item?id=50934336",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50934336",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T11:44:23Z",
+        "meta": {
+          "points": 53,
+          "comments": 93
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 48,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "44c129d5b4de",
+        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "url": "https://openii.gs",
+        "domain": "openii.gs",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50936289",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T14:31:16Z",
+        "meta": {
+          "points": 53,
+          "comments": 15
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 46,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "2903a344fd0f",
+        "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+        "url": "https://hexagonmath.org/2612.03048v1",
+        "domain": "hexagonmath.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50926759",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T21:53:18Z",
+        "meta": {
+          "points": 118,
+          "comments": 34
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 44,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "0554cc18f6c5",
+        "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+        "url": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+        "domain": "wsj.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50934735",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T12:24:57Z",
+        "meta": {
+          "points": 41,
+          "comments": 6
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 44,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "ac968c903ccd",
+        "title": "datasette-enrichments-re2 0.2a0",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T01:02:01.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "google",
+          "agents",
+          "coding",
+          "video"
+        ],
+        "score": 43,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "e86c773126ef",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T05:00:13.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 65,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "2da4bde09f2c",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+        "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T02:01:55.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "meta"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "d9d11343f756",
+        "title": "Congress found a guy they’re madder at than Jensen Huang",
+        "url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:56:23.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "65e6816bf0c9",
+        "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T22:16:36.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "coding"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "f5bb7c120a91",
+        "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+        "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T20:52:29.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 50,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "8e62c7269e7d",
+        "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+        "url": "https://wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:19:42.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "006edd358086",
+        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+        "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:14:21.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "coding",
+          "video"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "91706a6749a5",
+        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T23:34:10.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "microsoft",
+          "coding"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "3df2963f802c",
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+        "domain": "arstechnica.com",
+        "source": "Ars Technica AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://arstechnica.com/ai/feed/",
+        "summary": "OpenAI canceled plans to unveil the gadget this year.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T21:45:45.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "d4707c24b5a4",
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50944081",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T22:46:15Z",
+        "meta": {
+          "points": 62,
+          "comments": 16
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "coding"
+        ],
+        "score": 50,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "cc0a323f0310",
+        "title": "Mars-CRM-Agent/OpenSkydive — Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independ",
+        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+        "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T12:05:46Z",
+        "meta": {
+          "stars": 92,
+          "language": "JavaScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "agents",
+          "mcp"
+        ],
+        "score": 21,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "27dcee7b0d13",
+        "title": "rustyardorg/rustyard — Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs yo",
+        "url": "https://github.com/rustyardorg/rustyard",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/rustyardorg/rustyard",
+        "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T13:17:13Z",
+        "meta": {
+          "stars": 208,
+          "language": "Rust"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents",
+          "mcp",
+          "open-source",
+          "coding"
+        ],
+        "score": 20,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "67b002383a05",
+        "title": "re2-pyodide v1.1.20261208",
+        "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T00:42:42.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "google",
+          "coding"
+        ],
+        "score": 42,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "512c5cec1022",
+        "title": "LambdaTest/embody — TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, L",
+        "url": "https://github.com/LambdaTest/embody",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/LambdaTest/embody",
+        "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T10:20:03Z",
+        "meta": {
+          "stars": 109,
+          "language": "JavaScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents",
+          "mcp"
+        ],
+        "score": 18,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "f79b44be9e27",
+        "title": "tonyzedginidze/svgdiagram — 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio",
+        "url": "https://github.com/tonyzedginidze/svgdiagram",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/tonyzedginidze/svgdiagram",
+        "summary": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T22:35:15Z",
+        "meta": {
+          "stars": 92,
+          "language": "JavaScript"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "agents",
+          "mcp"
+        ],
+        "score": 18,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "1c9e9b29dec7",
+        "title": "Abhishek764/opensky — Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees y",
+        "url": "https://github.com/Abhishek764/opensky",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/Abhishek764/opensky",
+        "summary": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T07:01:21Z",
+        "meta": {
+          "stars": 72,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "open-source",
+          "voice"
+        ],
+        "score": 18,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "f419233c7912",
+        "title": "NHTanvir/awesome-ai-dev-tools — awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses",
+        "url": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+        "summary": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-14T13:19:28Z",
+        "meta": {
+          "stars": 66,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "coding"
+        ],
+        "score": 17,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ],
+    "founders": [
+      {
+        "id": "c58dc2e61b8f",
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T01:02:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "coding"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "309c84e12d38",
+        "title": "Mercor acknowledges customers paused projects after security incident",
+        "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T20:58:38.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [],
+        "score": 51,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      },
+      {
+        "id": "296cbff213e9",
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "url": "https://whiteboard.build",
+        "domain": "whiteboard.build",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50941287",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-17T19:35:30Z",
+        "meta": {
+          "points": 46,
+          "comments": 18
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "coding"
+        ],
+        "score": 48,
+        "firstSeen": "2026-12-18T05:12:18.451Z"
+      }
+    ]
+  }
+}

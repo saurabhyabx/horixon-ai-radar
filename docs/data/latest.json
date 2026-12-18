@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:32:45.266Z",
+  "generatedAt": "2026-12-18T05:12:18.451Z",
   "categories": [
     {
       "key": "models",
@@ -29,6 +29,30 @@
   "count": 400,
   "items": [
     {
+      "id": "e67566669ad0",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "summary": "image-to-image · diffusion-single-file · 1265 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T05:12:18.526Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "5133a256bb64",
       "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (model)",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -36,11 +60,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "summary": "508 likes",
+      "summary": "943 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -58,18 +82,18 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
-      "summary": "Trending demo · gradio · 183 likes",
+      "summary": "Trending demo · gradio · 185 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 46,
+      "score": 47,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -80,11 +104,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
-      "summary": "Trending demo · gradio · 366 likes",
+      "summary": "Trending demo · gradio · 374 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -104,11 +128,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "summary": "text-generation · gguf · 377 likes",
+      "summary": "text-generation · gguf · 432 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -126,11 +150,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
-      "summary": "image-text-to-text · transformers · 496 likes",
+      "summary": "image-text-to-text · transformers · 523 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -150,11 +174,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "summary": "robotics · 604 likes",
+      "summary": "robotics · 638 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -172,11 +196,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3534 likes",
+      "summary": "image-text-to-text · transformers · 3654 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -196,11 +220,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "summary": "image-text-to-text · gguf · 4176 likes",
+      "summary": "image-text-to-text · gguf · 4231 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -220,11 +244,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "summary": "image-text-to-text · transformers · 517 likes",
+      "summary": "image-text-to-text · transformers · 546 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -244,11 +268,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
-      "summary": "Trending demo · gradio · 107 likes",
+      "summary": "Trending demo · gradio · 108 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -266,11 +290,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "text-to-audio · ace-music · 1063 likes",
+      "summary": "text-to-audio · ace-music · 1101 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -290,11 +314,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 656 likes",
+      "summary": "image-text-to-text · transformers · 698 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-17T20:32:45.353Z",
+      "publishedAt": "2026-12-18T05:12:18.526Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -305,6 +329,442 @@
       ],
       "score": 63,
       "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "e86c773126ef",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "domain": "huggingface.co",
+      "source": "Hugging Face Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://huggingface.co/blog/feed.xml",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 65,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "1222a7e2b195",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "2da4bde09f2c",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "meta"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "34127d6aefbd",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "c58dc2e61b8f",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "founders",
+      "tags": [
+        "coding"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "bd65a0cba885",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 57,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "91706a6749a5",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "domain": "blog.github.com",
+      "source": "GitHub Blog",
+      "sourceKey": "rss",
+      "sourceUrl": "https://github.blog/feed/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "microsoft",
+        "coding"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "d4707c24b5a4",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "url": "https://github.com/FedNazar/KittenRed",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50944081",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T22:46:15Z",
+      "meta": {
+        "points": 62,
+        "comments": 16
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "coding"
+      ],
+      "score": 50,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "e36f0f7013ab",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "openai"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "65e6816bf0c9",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T22:16:36.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "coding"
+      ],
+      "score": 53,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "d9d11343f756",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "url": "https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:56:23.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 55,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "3df2963f802c",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "domain": "arstechnica.com",
+      "source": "Ars Technica AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://arstechnica.com/ai/feed/",
+      "summary": "OpenAI canceled plans to unveil the gadget this year.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:45:45.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai"
+      ],
+      "score": 56,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "1501d4588131",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "domain": "coryalthoff.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50943084",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "meta": {
+        "points": 130,
+        "comments": 178
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 60,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "8e62c7269e7d",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:19:42.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 56,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "006edd358086",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:14:21.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [
+        "coding",
+        "video"
+      ],
+      "score": 53,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "f17cd330eb80",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks that stay with you as the author.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T21:02:54.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 62,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "309c84e12d38",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T20:58:38.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "founders",
+      "tags": [],
+      "score": 51,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "f5bb7c120a91",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "domain": "techcrunch.com",
+      "source": "TechCrunch AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T20:52:29.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "nvidia"
+      ],
+      "score": 50,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "c235c5e15c41",
@@ -327,6 +787,35 @@
       "tags": [],
       "score": 59,
       "firstSeen": "2026-12-17T20:32:45.266Z"
+    },
+    {
+      "id": "296cbff213e9",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build",
+      "domain": "whiteboard.build",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50941287",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T19:35:30Z",
+      "meta": {
+        "points": 46,
+        "comments": 18
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "founders",
+      "tags": [
+        "coding"
+      ],
+      "score": 48,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "4c1ecd2700a0",
@@ -456,8 +945,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T18:33:57Z",
       "meta": {
-        "points": 377,
-        "comments": 156
+        "points": 1131,
+        "comments": 311
       },
       "badges": [],
       "lang": "en",
@@ -705,7 +1194,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T17:45:38Z",
       "meta": {
-        "points": 80,
+        "points": 85,
         "comments": 1
       },
       "badges": [],
@@ -754,8 +1243,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T17:05:34Z",
       "meta": {
-        "points": 310,
-        "comments": 156
+        "points": 540,
+        "comments": 316
       },
       "badges": [],
       "lang": "en",
@@ -764,7 +1253,7 @@
       "tags": [
         "anthropic"
       ],
-      "score": 74,
+      "score": 78,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -907,8 +1396,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T16:45:43Z",
       "meta": {
-        "points": 339,
-        "comments": 165
+        "points": 421,
+        "comments": 188
       },
       "badges": [],
       "lang": "en",
@@ -917,7 +1406,7 @@
       "tags": [
         "google"
       ],
-      "score": 76,
+      "score": 78,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -984,15 +1473,15 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T15:17:25Z",
       "meta": {
-        "points": 141,
-        "comments": 40
+        "points": 207,
+        "comments": 50
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "github",
       "tags": [],
-      "score": 57,
+      "score": 58,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -1053,8 +1542,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T15:01:06Z",
       "meta": {
-        "points": 657,
-        "comments": 349
+        "points": 868,
+        "comments": 501
       },
       "badges": [],
       "lang": "en",
@@ -1111,6 +1600,33 @@
       "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
+      "id": "44c129d5b4de",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "url": "https://openii.gs",
+      "domain": "openii.gs",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50936289",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T14:31:16Z",
+      "meta": {
+        "points": 53,
+        "comments": 15
+      },
+      "badges": [
+        "launch"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 46,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "37aec233da59",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
@@ -1148,8 +1664,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T14:24:41Z",
       "meta": {
-        "points": 516,
-        "comments": 196
+        "points": 664,
+        "comments": 257
       },
       "badges": [],
       "lang": "en",
@@ -1175,8 +1691,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T14:22:02Z",
       "meta": {
-        "points": 194,
-        "comments": 72
+        "points": 231,
+        "comments": 95
       },
       "badges": [],
       "lang": "en",
@@ -1200,8 +1716,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T14:18:13Z",
       "meta": {
-        "points": 113,
-        "comments": 35
+        "points": 124,
+        "comments": 38
       },
       "badges": [],
       "lang": "en",
@@ -1273,15 +1789,15 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T13:40:46Z",
       "meta": {
-        "points": 74,
-        "comments": 196
+        "points": 120,
+        "comments": 332
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 57,
+      "score": 61,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -1307,6 +1823,31 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-17T15:02:40.728Z"
+    },
+    {
+      "id": "0554cc18f6c5",
+      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "url": "https://wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+      "domain": "wsj.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50934735",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T12:24:57Z",
+      "meta": {
+        "points": 41,
+        "comments": 6
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 44,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "f4ca3f8ba477",
@@ -1355,6 +1896,31 @@
       "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
+      "id": "dac9a60bb29d",
+      "title": "Ask HN: Do you notice any change in the quality of software around you?",
+      "url": "https://news.ycombinator.com/item?id=50934336",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50934336",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T11:44:23Z",
+      "meta": {
+        "points": 53,
+        "comments": 93
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 48,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "f06d2e9b5676",
       "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
       "url": "https://news.ycombinator.com/item?id=50933620",
@@ -1368,8 +1934,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T10:19:50Z",
       "meta": {
-        "points": 192,
-        "comments": 243
+        "points": 201,
+        "comments": 263
       },
       "badges": [],
       "lang": "en",
@@ -1437,8 +2003,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T09:18:12Z",
       "meta": {
-        "points": 632,
-        "comments": 298
+        "points": 725,
+        "comments": 334
       },
       "badges": [],
       "lang": "en",
@@ -1747,19 +2313,19 @@
     },
     {
       "id": "75dcf071e3ca",
-      "title": "web-casa/divemakeup — Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop",
+      "title": "web-casa/divemakeup — Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice",
       "url": "https://github.com/web-casa/divemakeup",
       "domain": "github.com",
       "source": "GitHub",
       "sourceKey": "github",
       "sourceUrl": "https://github.com/web-casa/divemakeup",
-      "summary": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
+      "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "why": "",
       "audience": "",
       "extraLinks": [],
       "publishedAt": "2026-12-17T04:27:51Z",
       "meta": {
-        "stars": 170,
+        "stars": 178,
         "language": "Go"
       },
       "badges": [
@@ -1769,8 +2335,10 @@
       "also": [],
       "category": "github",
       "tags": [
-        "agents",
-        "open-source"
+        "openai",
+        "google",
+        "meta",
+        "mcp"
       ],
       "score": 44,
       "firstSeen": "2026-12-17T15:02:40.728Z"
@@ -1823,6 +2391,58 @@
       ],
       "score": 56,
       "firstSeen": "2026-12-17T05:44:40.887Z"
+    },
+    {
+      "id": "ac968c903ccd",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T01:02:01.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [
+        "google",
+        "agents",
+        "coding",
+        "video"
+      ],
+      "score": 43,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "67b002383a05",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+      "domain": "simonwillison.net",
+      "source": "Simon Willison",
+      "sourceKey": "rss",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-17T00:42:42.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "google",
+        "coding"
+      ],
+      "score": 42,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "578819d0083c",
@@ -1962,8 +2582,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T23:44:46Z",
       "meta": {
-        "points": 2405,
-        "comments": 978
+        "points": 2447,
+        "comments": 1032
       },
       "badges": [],
       "lang": "en",
@@ -1987,15 +2607,15 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T23:36:45Z",
       "meta": {
-        "points": 42,
-        "comments": 46
+        "points": 118,
+        "comments": 96
       },
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
       "tags": [],
-      "score": 44,
+      "score": 47,
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
@@ -2012,8 +2632,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T23:28:40Z",
       "meta": {
-        "points": 1772,
-        "comments": 789
+        "points": 1817,
+        "comments": 804
       },
       "badges": [],
       "lang": "en",
@@ -2039,8 +2659,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T23:02:25Z",
       "meta": {
-        "points": 466,
-        "comments": 136
+        "points": 484,
+        "comments": 145
       },
       "badges": [
         "launch"
@@ -2119,6 +2739,31 @@
       ],
       "score": 59,
       "firstSeen": "2026-12-16T23:01:03.396Z"
+    },
+    {
+      "id": "2903a344fd0f",
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "domain": "hexagonmath.org",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50926759",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T21:53:18Z",
+      "meta": {
+        "points": 118,
+        "comments": 34
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 44,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "57e55e4fa5c8",
@@ -2255,7 +2900,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T20:31:53Z",
       "meta": {
-        "points": 224,
+        "points": 226,
         "comments": 91
       },
       "badges": [],
@@ -2280,7 +2925,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T20:28:57Z",
       "meta": {
-        "points": 50,
+        "points": 55,
         "comments": 13
       },
       "badges": [],
@@ -2305,8 +2950,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T20:07:25Z",
       "meta": {
-        "points": 353,
-        "comments": 140
+        "points": 358,
+        "comments": 142
       },
       "badges": [],
       "lang": "en",
@@ -2384,7 +3029,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T19:34:37Z",
       "meta": {
-        "points": 54,
+        "points": 55,
         "comments": 26
       },
       "badges": [],
@@ -2410,7 +3055,7 @@
       "publishedAt": "2026-12-16T19:15:05Z",
       "meta": {
         "points": 173,
-        "comments": 127
+        "comments": 128
       },
       "badges": [],
       "lang": "en",
@@ -2461,8 +3106,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T19:01:09Z",
       "meta": {
-        "points": 94,
-        "comments": 13
+        "points": 95,
+        "comments": 14
       },
       "badges": [
         "launch"
@@ -2607,7 +3252,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T17:44:53Z",
       "meta": {
-        "points": 134,
+        "points": 135,
         "comments": 15
       },
       "badges": [],
@@ -2708,8 +3353,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T17:10:35Z",
       "meta": {
-        "points": 163,
-        "comments": 266
+        "points": 168,
+        "comments": 277
       },
       "badges": [],
       "lang": "en",
@@ -2733,8 +3378,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T16:53:55Z",
       "meta": {
-        "points": 233,
-        "comments": 96
+        "points": 234,
+        "comments": 99
       },
       "badges": [],
       "lang": "en",
@@ -2835,8 +3480,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T16:24:50Z",
       "meta": {
-        "points": 218,
-        "comments": 225
+        "points": 219,
+        "comments": 227
       },
       "badges": [],
       "lang": "en",
@@ -2860,8 +3505,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T16:23:17Z",
       "meta": {
-        "points": 605,
-        "comments": 257
+        "points": 618,
+        "comments": 262
       },
       "badges": [],
       "lang": "en",
@@ -2885,8 +3530,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T16:22:03Z",
       "meta": {
-        "points": 547,
-        "comments": 396
+        "points": 550,
+        "comments": 406
       },
       "badges": [],
       "lang": "en",
@@ -2945,8 +3590,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T15:54:59Z",
       "meta": {
-        "points": 616,
-        "comments": 254
+        "points": 620,
+        "comments": 261
       },
       "badges": [],
       "lang": "en",
@@ -3016,7 +3661,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T15:19:06Z",
       "meta": {
-        "points": 588,
+        "points": 597,
         "comments": 154
       },
       "badges": [],
@@ -3310,7 +3955,7 @@
       "publishedAt": "2026-12-16T11:02:32Z",
       "meta": {
         "points": 576,
-        "comments": 347
+        "comments": 348
       },
       "badges": [],
       "lang": "en",
@@ -3358,7 +4003,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T10:57:10Z",
       "meta": {
-        "stars": 183,
+        "stars": 201,
         "language": "C++"
       },
       "badges": [
@@ -3387,7 +4032,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T08:59:17Z",
       "meta": {
-        "stars": 448,
+        "stars": 476,
         "language": "Java"
       },
       "badges": [
@@ -4156,7 +4801,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T22:44:17Z",
       "meta": {
-        "stars": 106,
+        "stars": 146,
         "language": "Rust"
       },
       "badges": [
@@ -4207,7 +4852,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T22:21:09Z",
       "meta": {
-        "stars": 140,
+        "stars": 145,
         "language": "Python"
       },
       "badges": [
@@ -5614,7 +6259,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T13:47:05Z",
       "meta": {
-        "stars": 136,
+        "stars": 138,
         "language": "Python"
       },
       "badges": [
@@ -5628,6 +6273,37 @@
       ],
       "score": 31,
       "firstSeen": "2026-12-17T05:44:40.887Z"
+    },
+    {
+      "id": "cc0a323f0310",
+      "title": "Mars-CRM-Agent/OpenSkydive — Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independ",
+      "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+      "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T12:05:46Z",
+      "meta": {
+        "stars": 92,
+        "language": "JavaScript"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai",
+        "agents",
+        "mcp"
+      ],
+      "score": 21,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "758a247c7845",
@@ -5745,7 +6421,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T09:45:49Z",
       "meta": {
-        "stars": 2139,
+        "stars": 2422,
         "language": "Rust"
       },
       "badges": [
@@ -5852,7 +6528,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T07:32:54Z",
       "meta": {
-        "stars": 94,
+        "stars": 123,
         "language": "Swift"
       },
       "badges": [
@@ -5893,6 +6569,37 @@
       ],
       "score": 49,
       "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
+    {
+      "id": "1c9e9b29dec7",
+      "title": "Abhishek764/opensky — Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees y",
+      "url": "https://github.com/Abhishek764/opensky",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/Abhishek764/opensky",
+      "summary": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T07:01:21Z",
+      "meta": {
+        "stars": 72,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai",
+        "open-source",
+        "voice"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "3e1d7851ed9d",
@@ -6217,7 +6924,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T01:30:06Z",
       "meta": {
-        "stars": 387,
+        "stars": 407,
         "language": "Python"
       },
       "badges": [
@@ -6354,7 +7061,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-15T00:03:35Z",
       "meta": {
-        "stars": 25141,
+        "stars": 26881,
         "language": "Python"
       },
       "badges": [
@@ -6519,6 +7226,36 @@
       ],
       "score": 54,
       "firstSeen": "2026-12-15T04:59:56.776Z"
+    },
+    {
+      "id": "f79b44be9e27",
+      "title": "tonyzedginidze/svgdiagram — 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio",
+      "url": "https://github.com/tonyzedginidze/svgdiagram",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/tonyzedginidze/svgdiagram",
+      "summary": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T22:35:15Z",
+      "meta": {
+        "stars": 92,
+        "language": "JavaScript"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "mcp"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     },
     {
       "id": "529a583d41c5",
@@ -7187,7 +7924,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-14T16:35:31Z",
       "meta": {
-        "stars": 983,
+        "stars": 1161,
         "language": "TypeScript"
       },
       "badges": [
@@ -7202,7 +7939,7 @@
         "open-source",
         "coding"
       ],
-      "score": 33,
+      "score": 36,
       "firstSeen": "2026-12-17T05:44:40.887Z"
     },
     {
@@ -7578,6 +8315,67 @@
       "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
+      "id": "f419233c7912",
+      "title": "NHTanvir/awesome-ai-dev-tools — awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses",
+      "url": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+      "summary": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T13:19:28Z",
+      "meta": {
+        "stars": 66,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "coding"
+      ],
+      "score": 17,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
+      "id": "27dcee7b0d13",
+      "title": "rustyardorg/rustyard — Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs yo",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/rustyardorg/rustyard",
+      "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T13:17:13Z",
+      "meta": {
+        "stars": 208,
+        "language": "Rust"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "mcp",
+        "open-source",
+        "coding"
+      ],
+      "score": 20,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "e10e49d05efc",
       "title": "HashiCorp HCP Terraform is still down after the weekend",
       "url": "https://status.hashicorp.com",
@@ -7769,7 +8567,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-14T11:53:41Z",
       "meta": {
-        "stars": 180,
+        "stars": 182,
         "language": "Python"
       },
       "badges": [
@@ -7911,6 +8709,36 @@
       "firstSeen": "2026-12-15T04:59:56.776Z"
     },
     {
+      "id": "512c5cec1022",
+      "title": "LambdaTest/embody — TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, L",
+      "url": "https://github.com/LambdaTest/embody",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/LambdaTest/embody",
+      "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-14T10:20:03Z",
+      "meta": {
+        "stars": 109,
+        "language": "JavaScript"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "mcp"
+      ],
+      "score": 18,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "7efd36d351eb",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "url": "https://technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
@@ -7946,7 +8774,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-14T08:46:08Z",
       "meta": {
-        "stars": 354,
+        "stars": 374,
         "language": "JavaScript"
       },
       "badges": [
@@ -7977,7 +8805,7 @@
       "extraLinks": [],
       "publishedAt": "2026-12-14T07:22:55Z",
       "meta": {
-        "stars": 236,
+        "stars": 250,
         "language": "TypeScript"
       },
       "badges": [
@@ -8804,6 +9632,36 @@
       "firstSeen": "2026-12-14T06:24:11.741Z"
     },
     {
+      "id": "8a97f3da917d",
+      "title": "off-grid-ai/qwen4-phone — Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-",
+      "url": "https://github.com/off-grid-ai/qwen4-phone",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/off-grid-ai/qwen4-phone",
+      "summary": "Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020 phone, with no subscription and no cloud.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T07:54:08Z",
+      "meta": {
+        "stars": 63,
+        "language": "C"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "coding"
+      ],
+      "score": 17,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
+    },
+    {
       "id": "f6d8f6cbb29f",
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://safe-c-project.github.io",
@@ -9215,859 +10073,6 @@
       ],
       "score": 64,
       "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "534a152f98bc",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "founders",
-      "tags": [
-        "google"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "468cea1b1f56",
-      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-      "url": "https://github.com/Pauli1Go/a12z-linux",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50869295",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T20:33:39Z",
-      "meta": {
-        "points": 153,
-        "comments": 51
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 51,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "ceddd89d87c8",
-      "title": "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js",
-      "url": "https://github.com/ch-bas/rocketbox-threejs",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50868786",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T19:38:48Z",
-      "meta": {
-        "points": 41,
-        "comments": 7
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "microsoft"
-      ],
-      "score": 44,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "15f1b804cfa5",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T19:13:02.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "agents",
-        "video"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "6e9c7a6ef7c7",
-      "title": "zach0028/oxil — Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
-      "url": "https://github.com/zach0028/oxil",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/zach0028/oxil",
-      "summary": "Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T19:01:30Z",
-      "meta": {
-        "stars": 66,
-        "language": "Rust"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-12-17T20:32:45.266Z"
-    },
-    {
-      "id": "c916c64f99f3",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50868134",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T18:35:46Z",
-      "meta": {
-        "points": 125,
-        "comments": 48
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 50,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "672f85fba041",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50867875",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T18:11:14Z",
-      "meta": {
-        "points": 620,
-        "comments": 583
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 75,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "77fc56c4ac3c",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "openai",
-        "anthropic",
-        "coding"
-      ],
-      "score": 55,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "ee664cb86545",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [
-        {
-          "source": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50869544"
-        }
-      ],
-      "category": "github",
-      "tags": [
-        "openai"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "f34af1f34ed1",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T17:24:57.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai"
-      ],
-      "score": 55,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "b802c9540d92",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T17:02:50Z",
-      "meta": {
-        "points": 405,
-        "comments": 85
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 67,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "5442d14cfa1d",
-      "title": "OpenVFXStudio/Open-VFX-Studio — Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video",
-      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
-      "summary": "Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC, with no nodes, and your AI agent (Claude Code, Codex, Gemini) edits the video through MCP. Free and open source, no credits.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T15:27:02Z",
-      "meta": {
-        "stars": 37,
-        "language": "Rust"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "anthropic",
-        "google",
-        "agents",
-        "mcp"
-      ],
-      "score": 17,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "d86cc47dac69",
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50866006",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T14:46:13Z",
-      "meta": {
-        "points": 119,
-        "comments": 38
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 48,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "3cb8d62fca70",
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "url": "https://github.com/Azzurriii/egron",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50865651",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T14:06:24Z",
-      "meta": {
-        "points": 97,
-        "comments": 37
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "open-source"
-      ],
-      "score": 46,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "093b2a1bbde4",
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 54,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "a82f5bdb68e9",
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev",
-      "domain": "no-slop-ui.dev",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50865101",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T12:34:40Z",
-      "meta": {
-        "points": 201,
-        "comments": 133
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 55,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "5381b93a84d9",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "domain": "theverge.com",
-      "source": "The Verge AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 51,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "0496d1737e98",
-      "title": "Show HN: Building a peer to peer \"internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50864434",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T10:35:10Z",
-      "meta": {
-        "points": 231,
-        "comments": 150
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 58,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "6abf35e9d2b5",
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "domain": "wired.com",
-      "source": "Wired AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 52,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "ce720f7aaa53",
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount",
-      "domain": "lakefs.io",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50864368",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T10:20:18Z",
-      "meta": {
-        "points": 68,
-        "comments": 16
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 47,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "b704cf348cec",
-      "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
-      "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
-      "domain": "hzqtc.github.io",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50863119",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T06:23:05Z",
-      "meta": {
-        "points": 99,
-        "comments": 50
-      },
-      "badges": [
-        "launch"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [],
-      "score": 44,
-      "firstSeen": "2026-12-13T13:19:00.592Z"
-    },
-    {
-      "id": "e1872195c96c",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
-      "domain": "danshapiro.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T06:09:21Z",
-      "meta": {
-        "points": 734,
-        "comments": 205
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 76,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "2d3184b4cbab",
-      "title": "amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer (Space)",
-      "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer",
-      "summary": "Trending demo · gradio · 313 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:49:09.086Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "image"
-      ],
-      "score": 47,
-      "firstSeen": "2026-12-12T05:49:09.055Z"
-    },
-    {
-      "id": "5f3bbff17d39",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "url": "https://arxiv.org/abs/2612.15599",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "coding"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "8b483920e327",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "url": "https://arxiv.org/abs/2612.15625",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "coding"
-      ],
-      "score": 57,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "2c61b796a68c",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "url": "https://arxiv.org/abs/2612.15631",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "coding",
-        "video",
-        "image",
-        "voice"
-      ],
-      "score": 56,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "0c6b7b7f8fa6",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "url": "https://arxiv.org/abs/2612.15677",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 54,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "099f8dfab737",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "url": "https://arxiv.org/abs/2612.15697",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [
-        "agents",
-        "voice"
-      ],
-      "score": 53,
-      "firstSeen": "2026-12-11T10:11:23.722Z"
-    },
-    {
-      "id": "b4ac807f8d77",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "openai",
-        "video",
-        "voice"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-12T05:49:09.055Z"
-    },
-    {
-      "id": "151b4374c1e6",
-      "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code /",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/hejingzhouai/geminidock",
-      "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T03:51:51Z",
-      "meta": {
-        "stars": 886,
-        "language": "Python"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "zh",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "anthropic",
-        "google",
-        "mcp",
-        "coding"
-      ],
-      "score": 45,
-      "firstSeen": "2026-12-13T00:00:11.941Z"
-    },
-    {
-      "id": "bb8725e5e074",
-      "title": "Joker-x-dev/DeftHand — An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat wo",
-      "url": "https://github.com/Joker-x-dev/DeftHand",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/Joker-x-dev/DeftHand",
-      "summary": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T03:41:07Z",
-      "meta": {
-        "stars": 113,
-        "language": "Kotlin"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "agents"
-      ],
-      "score": 18,
-      "firstSeen": "2026-12-16T03:41:45.076Z"
-    },
-    {
-      "id": "e8b4b41aa134",
-      "title": "deepfates/inky — Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for T",
-      "url": "https://github.com/deepfates/inky",
-      "domain": "github.com",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "sourceUrl": "https://github.com/deepfates/inky",
-      "summary": "Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T03:26:59Z",
-      "meta": {
-        "stars": 65,
-        "language": "TypeScript"
-      },
-      "badges": [
-        "open-source"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [],
-      "score": 17,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
-    },
-    {
-      "id": "5355003ce5c8",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-12T01:57:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "open-source"
-      ],
-      "score": 56,
-      "firstSeen": "2026-12-12T05:49:09.055Z"
     }
   ]
 }
