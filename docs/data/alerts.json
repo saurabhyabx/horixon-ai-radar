@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-18T05:12:18.451Z",
+  "updatedAt": "2026-12-18T14:58:11.345Z",
   "items": [
+    {
+      "id": "df185622f887",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 78,
+      "sentAt": "2026-12-18T14:58:11.345Z",
+      "channels": []
+    },
+    {
+      "id": "50a40c75ee0d",
+      "title": "Claude Conjectures",
+      "url": "https://anthropic.com/conjectures",
+      "link": "https://anthropic.com/conjectures",
+      "why": "",
+      "source": "Hacker News",
+      "category": "models",
+      "score": 78,
+      "sentAt": "2026-12-18T14:58:11.345Z",
+      "channels": []
+    },
+    {
+      "id": "3e8f8d3eac14",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (model)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "link": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "why": "image-text-to-text · 455 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-18T14:58:11.345Z",
+      "channels": []
+    },
+    {
+      "id": "91706a6749a5",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "why": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "category": "github",
+      "score": 63,
+      "sentAt": "2026-12-18T14:58:11.345Z",
+      "channels": []
+    },
+    {
+      "id": "5133a256bb64",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (model)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "why": "image-text-to-text · 1257 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-18T14:58:11.345Z",
+      "channels": []
+    },
     {
       "id": "329aa057841b",
       "title": "Mistral 5 Nano and Flash",
@@ -1139,66 +1199,6 @@
       "category": "founders",
       "score": 63,
       "sentAt": "2026-12-07T21:49:46.047Z",
-      "channels": []
-    },
-    {
-      "id": "89562927aef5",
-      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
-      "url": "https://chetaslua.github.io/pelican-ride",
-      "link": "https://chetaslua.github.io/pelican-ride",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 76,
-      "sentAt": "2026-12-07T07:58:33.835Z",
-      "channels": []
-    },
-    {
-      "id": "af4959d56d60",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "link": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 73,
-      "sentAt": "2026-12-07T07:58:33.835Z",
-      "channels": []
-    },
-    {
-      "id": "7e7720b47e12",
-      "title": "sliderforthewin/Looped-Qwen4-35B-A3B (model)",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "link": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "why": "safetensors · 282 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 61,
-      "sentAt": "2026-12-07T07:58:33.835Z",
-      "channels": []
-    },
-    {
-      "id": "4627e3adc323",
-      "title": "black-forest-labs/flung-8b (model)",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "link": "https://huggingface.co/black-forest-labs/flung-8b",
-      "why": "text-generation · transformers · 305 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 60,
-      "sentAt": "2026-12-07T07:58:33.835Z",
-      "channels": []
-    },
-    {
-      "id": "597141b7e5cc",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "link": "https://twitter.com/game00dev/status/2129709935953076495",
-      "why": "",
-      "source": "Hacker News",
-      "category": "models",
-      "score": 72,
-      "sentAt": "2026-12-07T07:58:33.835Z",
       "channels": []
     }
   ]

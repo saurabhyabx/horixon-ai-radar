@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:12:18.451Z",
+  "generatedAt": "2026-12-18T14:58:11.345Z",
   "items": [
     {
       "id": "6d1aade10c4e",
@@ -44,11 +44,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10476 likes",
+      "summary": "image-text-to-text · transformers · 10467 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T05:12:18.526Z",
+      "publishedAt": "2026-12-18T14:58:11.369Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -74,8 +74,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T15:01:06Z",
       "meta": {
-        "points": 868,
-        "comments": 501
+        "points": 984,
+        "comments": 570
       },
       "badges": [],
       "lang": "en",
@@ -99,8 +99,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-17T09:18:12Z",
       "meta": {
-        "points": 725,
-        "comments": 334
+        "points": 743,
+        "comments": 346
       },
       "badges": [],
       "lang": "en",
@@ -124,8 +124,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-16T23:44:46Z",
       "meta": {
-        "points": 2447,
-        "comments": 1032
+        "points": 2468,
+        "comments": 1063
       },
       "badges": [],
       "lang": "en",
@@ -143,11 +143,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3654 likes",
+      "summary": "image-text-to-text · transformers · 3711 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T05:12:18.526Z",
+      "publishedAt": "2026-12-18T14:58:11.369Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -395,18 +395,18 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "e67566669ad0",
-      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy (model)",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "id": "3e8f8d3eac14",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview (model)",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "summary": "image-to-image · diffusion-single-file · 1265 likes",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "summary": "image-text-to-text · 455 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T05:12:18.526Z",
+      "publishedAt": "2026-12-18T14:58:11.369Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -416,7 +416,7 @@
         "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-18T05:12:18.451Z"
+      "firstSeen": "2026-12-18T14:58:11.345Z"
     },
     {
       "id": "91706a6749a5",
@@ -707,52 +707,51 @@
       "firstSeen": "2026-12-16T23:01:03.396Z"
     },
     {
-      "id": "2da4bde09f2c",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "id": "7e95224e1d95",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "domain": "theverge.com",
       "source": "The Verge AI",
       "sourceKey": "rss",
       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T02:01:55.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "industry",
-      "tags": [
-        "meta"
-      ],
-      "score": 58,
-      "firstSeen": "2026-12-18T05:12:18.451Z"
-    },
-    {
-      "id": "1222a7e2b195",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "url": "https://latent.space/p/ainews-claude-conjectures",
-      "domain": "latent.space",
-      "source": "Latent Space",
-      "sourceKey": "rss",
-      "sourceUrl": "https://www.latent.space/feed",
-      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [
-        "anthropic"
+        "anthropic",
+        "agents"
       ],
       "score": 58,
-      "firstSeen": "2026-12-18T05:12:18.451Z"
+      "firstSeen": "2026-12-18T14:58:11.345Z"
+    },
+    {
+      "id": "74d040e89206",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-18T14:58:11.345Z"
     }
   ]
 }

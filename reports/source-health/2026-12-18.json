@@ -9,38 +9,38 @@
     "huggingface": {
       "status": "ok",
       "count": 23,
-      "ms": 186
+      "ms": 144
     },
     "radarPicks": {
       "status": "empty",
       "count": 0,
-      "ms": 883
+      "ms": 1017
     },
     "rss": {
       "status": "ok",
-      "count": 94,
-      "ms": 843,
+      "count": 98,
+      "ms": 1249,
       "errors": [
         "VentureBeat AI: HTTP 429 https://venturebeat.com/category/ai/feed/",
         "Import AI: HTTP 403 https://importai.substack.com/feed"
       ]
     },
+    "hn": {
+      "status": "ok",
+      "count": 45,
+      "ms": 2217
+    },
     "github": {
       "status": "ok",
       "count": 29,
-      "ms": 2224
-    },
-    "hn": {
-      "status": "ok",
-      "count": 44,
-      "ms": 3276
+      "ms": 3000
     }
   },
   "enrich": {
     "skipped": true
   },
-  "collected": 190,
-  "afterDedupe": 180,
+  "collected": 195,
+  "afterDedupe": 184,
   "alerts": {
     "sent": 5,
     "telegram": false
