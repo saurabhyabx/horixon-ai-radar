@@ -1,12 +1,12 @@
 {
   "date": "2026-12-19",
   "issue": 26,
-  "generatedAt": "2026-12-19T05:01:49.995Z",
+  "generatedAt": "2026-12-19T14:05:30.460Z",
   "stats": {
-    "stories": 27,
-    "sources": 8,
+    "stories": 34,
+    "sources": 10,
     "firstParty": 3,
-    "readMinutes": 9
+    "readMinutes": 12
   },
   "lead": {
     "id": "c0c7f0abf1ca",
@@ -22,8 +22,8 @@
     "extraLinks": [],
     "publishedAt": "2026-12-18T21:24:54Z",
     "meta": {
-      "points": 411,
-      "comments": 129
+      "points": 626,
+      "comments": 183
     },
     "badges": [],
     "lang": "en",
@@ -35,28 +35,28 @@
   },
   "highlights": [
     {
-      "id": "3d80ca32f9a6",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz",
-      "domain": "portwatch-vi.xyz",
+      "id": "64dacc568130",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
       "source": "Hacker News",
       "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50957790",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50960304",
       "summary": "",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T21:47:17Z",
+      "publishedAt": "2026-12-19T01:45:19Z",
       "meta": {
-        "points": 300,
-        "comments": 281
+        "points": 601,
+        "comments": 622
       },
       "badges": [],
       "lang": "en",
       "also": [],
-      "category": "products",
+      "category": "research",
       "tags": [],
-      "score": 76,
+      "score": 78,
       "firstSeen": "2026-12-19T05:01:30.061Z"
     },
     {
@@ -67,11 +67,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "summary": "image-text-to-text · transformers · 340 likes",
+      "summary": "image-text-to-text · transformers · 568 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-19T05:01:30.102Z",
+      "publishedAt": "2026-12-19T14:05:27.254Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -85,26 +85,28 @@
       "firstSeen": "2026-12-19T05:01:30.061Z"
     },
     {
-      "id": "5d21ce2fab08",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
+      "id": "f42bfa7457a7",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://theverge.com/tech/1059462/best-things-installer-2026",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
       "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching…",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "products",
-      "tags": [],
-      "score": 57,
-      "firstSeen": "2026-12-19T05:01:30.061Z"
+      "tags": [
+        "coding"
+      ],
+      "score": 59,
+      "firstSeen": "2026-12-19T14:05:27.220Z"
     }
   ],
   "sections": {
@@ -117,11 +119,11 @@
         "source": "Hugging Face",
         "sourceKey": "huggingface",
         "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-        "summary": "image-text-to-text · transformers · 340 likes",
+        "summary": "image-text-to-text · transformers · 568 likes",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-19T05:01:30.102Z",
+        "publishedAt": "2026-12-19T14:05:27.254Z",
         "meta": {},
         "badges": [],
         "lang": "en",
@@ -133,6 +135,31 @@
         ],
         "score": 63,
         "firstSeen": "2026-12-19T05:01:30.061Z"
+      },
+      {
+        "id": "6ec7d4fe5998",
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2",
+        "domain": "latent.space",
+        "source": "Latent Space",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.latent.space/feed",
+        "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-19T06:17:33.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai",
+          "google"
+        ],
+        "score": 56,
+        "firstSeen": "2026-12-19T14:05:27.220Z"
       },
       {
         "id": "1d8802d12735",
@@ -278,8 +305,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-18T21:24:54Z",
         "meta": {
-          "points": 411,
-          "comments": 129
+          "points": 626,
+          "comments": 183
         },
         "badges": [],
         "lang": "en",
@@ -290,29 +317,50 @@
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
-        "id": "3d80ca32f9a6",
-        "title": "GTA VI Now Playable at 30 FPS on Linux",
-        "url": "https://portwatch-vi.xyz",
-        "domain": "portwatch-vi.xyz",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50957790",
-        "summary": "",
+        "id": "f42bfa7457a7",
+        "title": "Our favorite Installer things of 2026",
+        "url": "https://theverge.com/tech/1059462/best-things-installer-2026",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching…",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-18T21:47:17Z",
-        "meta": {
-          "points": 300,
-          "comments": 281
-        },
+        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "coding"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-19T14:05:27.220Z"
+      },
+      {
+        "id": "037eb6fe043c",
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+        "url": "https://wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "meta": {},
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 76,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
+        "score": 59,
+        "firstSeen": "2026-12-19T14:05:27.220Z"
       },
       {
         "id": "5d21ce2fab08",
@@ -386,6 +434,31 @@
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
+        "id": "3d80ca32f9a6",
+        "title": "GTA VI Now Playable at 30 FPS on Linux",
+        "url": "https://portwatch-vi.xyz",
+        "domain": "portwatch-vi.xyz",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50957790",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-18T21:47:17Z",
+        "meta": {
+          "points": 549,
+          "comments": 464
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 76,
+        "firstSeen": "2026-12-19T05:01:30.061Z"
+      },
+      {
         "id": "c226ed6d151d",
         "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
         "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
@@ -399,15 +472,15 @@
         "extraLinks": [],
         "publishedAt": "2026-12-18T20:56:56Z",
         "meta": {
-          "points": 217,
-          "comments": 85
+          "points": 310,
+          "comments": 121
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 63,
+        "score": 67,
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
@@ -424,8 +497,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-18T20:30:37Z",
         "meta": {
-          "points": 136,
-          "comments": 226
+          "points": 154,
+          "comments": 237
         },
         "badges": [],
         "lang": "en",
@@ -438,85 +511,81 @@
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
-        "id": "ad67aa4b8280",
-        "title": "Ask HN: Intentional Typos on HN?",
-        "url": "https://news.ycombinator.com/item?id=50953555",
-        "domain": "news.ycombinator.com",
+        "id": "6fd4ea654686",
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh",
+        "domain": "about.gitlab.com",
         "source": "Hacker News",
         "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50953555",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50961089",
         "summary": "",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-18T16:31:04Z",
+        "publishedAt": "2026-12-19T03:32:27Z",
         "meta": {
-          "points": 74,
-          "comments": 160
+          "points": 166,
+          "comments": 21
         },
         "badges": [],
         "lang": "en",
         "also": [],
         "category": "products",
         "tags": [],
-        "score": 54,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
-      },
-      {
-        "id": "0767f447e2de",
-        "title": "Muse Video 2",
-        "url": "https://dev.meta.ai/models/muse-video",
-        "domain": "dev.meta.ai",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50960160",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-19T01:23:13Z",
-        "meta": {
-          "points": 76,
-          "comments": 56
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [
-          "video"
-        ],
-        "score": 54,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
-      },
-      {
-        "id": "d89c8dc36b8b",
-        "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-        "url": "https://verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand",
-        "domain": "verticalslice.news",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50949692",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-18T10:52:02Z",
-        "meta": {
-          "points": 46,
-          "comments": 40
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "products",
-        "tags": [],
-        "score": 45,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
+        "score": 56,
+        "firstSeen": "2026-12-19T14:05:27.220Z"
       }
     ],
-    "industry": [],
+    "industry": [
+      {
+        "id": "155416ba6d6d",
+        "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+        "url": "https://wired.com/story/dune-ai-weapons-warfare",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-19T11:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [],
+        "score": 56,
+        "firstSeen": "2026-12-19T14:05:27.220Z"
+      }
+    ],
     "research": [
+      {
+        "id": "64dacc568130",
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+        "domain": "anthropic.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50960304",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-19T01:45:19Z",
+        "meta": {
+          "points": 601,
+          "comments": 622
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 78,
+        "firstSeen": "2026-12-19T05:01:30.061Z"
+      },
       {
         "id": "f3a3fa97a48c",
         "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -564,31 +633,6 @@
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
-        "id": "64dacc568130",
-        "title": "Expanding our safeguards on AI research",
-        "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
-        "domain": "anthropic.com",
-        "source": "Hacker News",
-        "sourceKey": "hn",
-        "sourceUrl": "https://news.ycombinator.com/item?id=50960304",
-        "summary": "",
-        "why": "",
-        "audience": "",
-        "extraLinks": [],
-        "publishedAt": "2026-12-19T01:45:19Z",
-        "meta": {
-          "points": 201,
-          "comments": 127
-        },
-        "badges": [],
-        "lang": "en",
-        "also": [],
-        "category": "research",
-        "tags": [],
-        "score": 65,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
-      },
-      {
         "id": "e8be404c71f0",
         "title": "datasette-open-data-search 0.1a0",
         "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
@@ -626,8 +670,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-18T22:32:29Z",
         "meta": {
-          "points": 64,
-          "comments": 2
+          "points": 99,
+          "comments": 9
         },
         "badges": [],
         "lang": "en",
@@ -675,7 +719,7 @@
         "extraLinks": [],
         "publishedAt": "2026-12-13T20:41:24Z",
         "meta": {
-          "stars": 130,
+          "stars": 149,
           "language": "TypeScript"
         },
         "badges": [
@@ -692,31 +736,31 @@
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
-        "id": "0f195b99fa8d",
-        "title": "morel-ai-lab/morel-flash — Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gatin",
-        "url": "https://github.com/morel-ai-lab/morel-flash",
+        "id": "fce820f40721",
+        "title": "yigitkucuk/zerogrep — Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, Co",
+        "url": "https://github.com/yigitkucuk/zerogrep",
         "domain": "github.com",
         "source": "GitHub",
         "sourceKey": "github",
-        "sourceUrl": "https://github.com/morel-ai-lab/morel-flash",
-        "summary": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+        "sourceUrl": "https://github.com/yigitkucuk/zerogrep",
+        "summary": "Grep was a workaround for small windows. ZeroGrep ranks #1 in GitHub ReviewBench, Snyk VulnBench, CodeReview50, PatchlessBench, etc.",
         "why": "",
         "audience": "",
         "extraLinks": [],
-        "publishedAt": "2026-12-15T12:15:47Z",
+        "publishedAt": "2026-12-15T09:16:57Z",
         "meta": {
-          "stars": 59,
+          "stars": 46,
           "language": "Python"
         },
         "badges": [
           "open-source"
         ],
-        "lang": "zh",
+        "lang": "en",
         "also": [],
         "category": "github",
         "tags": [],
         "score": 17,
-        "firstSeen": "2026-12-19T05:01:30.061Z"
+        "firstSeen": "2026-12-19T14:05:27.220Z"
       },
       {
         "id": "4dd9438ca941",
@@ -732,8 +776,8 @@
         "extraLinks": [],
         "publishedAt": "2026-12-18T19:57:18Z",
         "meta": {
-          "points": 252,
-          "comments": 82
+          "points": 354,
+          "comments": 105
         },
         "badges": [
           "launch"
@@ -742,7 +786,7 @@
         "also": [],
         "category": "github",
         "tags": [],
-        "score": 65,
+        "score": 69,
         "firstSeen": "2026-12-19T05:01:30.061Z"
       },
       {
@@ -767,6 +811,33 @@
           "coding"
         ],
         "score": 50,
+        "firstSeen": "2026-12-19T05:01:30.061Z"
+      },
+      {
+        "id": "0f195b99fa8d",
+        "title": "morel-ai-lab/morel-flash — Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gatin",
+        "url": "https://github.com/morel-ai-lab/morel-flash",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/morel-ai-lab/morel-flash",
+        "summary": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T12:15:47Z",
+        "meta": {
+          "stars": 72,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "zh",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 17,
         "firstSeen": "2026-12-19T05:01:30.061Z"
       }
     ],
