@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:29:26.542Z",
+  "generatedAt": "2026-12-19T05:01:30.061Z",
   "items": [
     {
       "id": "4a96f2ab217a",
@@ -15,8 +15,8 @@
       "extraLinks": [],
       "publishedAt": "2026-12-18T18:06:01Z",
       "meta": {
-        "points": 470,
-        "comments": 169
+        "points": 979,
+        "comments": 291
       },
       "badges": [],
       "lang": "en",
@@ -24,84 +24,6 @@
       "category": "products",
       "tags": [],
       "score": 82,
-      "firstSeen": "2026-12-18T20:29:26.542Z"
-    },
-    {
-      "id": "d7c31a933606",
-      "title": "Qwen/Qwen4-35B-A3B (model)",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "domain": "huggingface.co",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "image-text-to-text · transformers · 10529 likes",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-18T20:29:26.586Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "image"
-      ],
-      "score": 82,
-      "firstSeen": "2026-12-04T10:15:37.586Z"
-    },
-    {
-      "id": "fb9ba942e81c",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-      "domain": "blog.google",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50953587",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-18T16:33:12Z",
-      "meta": {
-        "points": 432,
-        "comments": 377
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [
-        "google"
-      ],
-      "score": 81,
-      "firstSeen": "2026-12-18T20:29:26.542Z"
-    },
-    {
-      "id": "5a77f8cdd42c",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "domain": "github.com",
-      "source": "Hacker News",
-      "sourceKey": "hn",
-      "sourceUrl": "https://news.ycombinator.com/item?id=50953345",
-      "summary": "",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-18T16:15:01Z",
-      "meta": {
-        "points": 392,
-        "comments": 281
-      },
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "github",
-      "tags": [
-        "anthropic"
-      ],
-      "score": 81,
       "firstSeen": "2026-12-18T20:29:26.542Z"
     },
     {
@@ -133,7 +55,85 @@
         "openai",
         "video"
       ],
-      "score": 77,
+      "score": 82,
+      "firstSeen": "2026-12-18T20:29:26.542Z"
+    },
+    {
+      "id": "d7c31a933606",
+      "title": "Qwen/Qwen4-35B-A3B (model)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "image-text-to-text · transformers · 10609 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-19T05:01:30.102Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 82,
+      "firstSeen": "2026-12-04T10:15:37.586Z"
+    },
+    {
+      "id": "fb9ba942e81c",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "domain": "blog.google",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50953587",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T16:33:12Z",
+      "meta": {
+        "points": 643,
+        "comments": 531
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "google"
+      ],
+      "score": 81,
+      "firstSeen": "2026-12-18T20:29:26.542Z"
+    },
+    {
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "domain": "github.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50953345",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "meta": {
+        "points": 609,
+        "comments": 370
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "anthropic"
+      ],
+      "score": 81,
       "firstSeen": "2026-12-18T20:29:26.542Z"
     },
     {
@@ -144,11 +144,11 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "summary": "image-text-to-text · transformers · 3764 likes",
+      "summary": "image-text-to-text · transformers · 3869 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T20:29:26.586Z",
+      "publishedAt": "2026-12-19T05:01:30.102Z",
       "meta": {},
       "badges": [],
       "lang": "en",
@@ -341,33 +341,6 @@
       "firstSeen": "2026-12-17T20:32:45.266Z"
     },
     {
-      "id": "57752613ef62",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "domain": "aws.amazon.com",
-      "source": "AWS Machine Learning",
-      "sourceKey": "rss",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
-      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T20:36:31.000Z",
-      "meta": {},
-      "badges": [
-        "first-party"
-      ],
-      "lang": "en",
-      "also": [],
-      "category": "products",
-      "tags": [
-        "agents",
-        "mcp"
-      ],
-      "score": 64,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
       "id": "1112027d5901",
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents",
@@ -396,28 +369,29 @@
       "firstSeen": "2026-12-10T19:35:42.763Z"
     },
     {
-      "id": "5d22a5e8a680",
-      "title": "apple/FLiTo (model)",
-      "url": "https://huggingface.co/apple/FLiTo",
+      "id": "53dcb33cbd44",
+      "title": "meta-models/Muse-Glimmer-1.5-30B (model)",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "domain": "huggingface.co",
       "source": "Hugging Face",
       "sourceKey": "huggingface",
-      "sourceUrl": "https://huggingface.co/apple/FLiTo",
-      "summary": "image-to-3d · ml-flito · 370 likes",
+      "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "image-text-to-text · transformers · 340 likes",
       "why": "",
       "audience": "",
       "extraLinks": [],
-      "publishedAt": "2026-12-18T20:29:26.586Z",
+      "publishedAt": "2026-12-19T05:01:30.102Z",
       "meta": {},
       "badges": [],
       "lang": "en",
       "also": [],
       "category": "models",
       "tags": [
+        "meta",
         "image"
       ],
       "score": 63,
-      "firstSeen": "2026-12-18T20:29:26.542Z"
+      "firstSeen": "2026-12-19T05:01:30.061Z"
     },
     {
       "id": "6bce76f2428a",
@@ -469,6 +443,30 @@
       "tags": [
         "coding"
       ],
+      "score": 63,
+      "firstSeen": "2026-12-18T20:29:26.542Z"
+    },
+    {
+      "id": "f297deb1ca68",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "domain": "aws.amazon.com",
+      "source": "AWS Machine Learning",
+      "sourceKey": "rss",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "meta": {},
+      "badges": [
+        "first-party"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [],
       "score": 63,
       "firstSeen": "2026-12-18T20:29:26.542Z"
     },
@@ -650,96 +648,6 @@
       "firstSeen": "2026-12-17T15:02:40.728Z"
     },
     {
-      "id": "05d1211086e2",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "domain": "techcrunch.com",
-      "source": "TechCrunch AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "founders",
-      "tags": [
-        "video"
-      ],
-      "score": 59,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
-    },
-    {
-      "id": "19ec5b89925c",
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.25152",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.AI",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
-      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
-    },
-    {
-      "id": "931a5c2679d3",
-      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
-      "url": "https://arxiv.org/abs/2612.25259",
-      "domain": "arxiv.org",
-      "source": "arXiv cs.CL",
-      "sourceKey": "rss",
-      "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
-      "summary": "arXiv:2612.25259v1 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a different population: shortlisted pairs chosen by the retrieval policy.…",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "research",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-17T05:44:40.887Z"
-    },
-    {
-      "id": "a4d92262a4cb",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "domain": "simonwillison.net",
-      "source": "Simon Willison",
-      "sourceKey": "rss",
-      "sourceUrl": "https://simonwillison.net/atom/everything/",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "why": "",
-      "audience": "",
-      "extraLinks": [],
-      "publishedAt": "2026-12-16T22:17:40.000Z",
-      "meta": {},
-      "badges": [],
-      "lang": "en",
-      "also": [],
-      "category": "models",
-      "tags": [],
-      "score": 59,
-      "firstSeen": "2026-12-16T23:01:03.396Z"
-    },
-    {
       "id": "0f252200e3f7",
       "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
       "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
@@ -762,6 +670,102 @@
       ],
       "score": 58,
       "firstSeen": "2026-12-18T20:29:26.542Z"
+    },
+    {
+      "id": "b060433a3bc0",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "domain": "latent.space",
+      "source": "Latent Space",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.latent.space/feed",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "agents",
+        "open-source"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T20:29:26.542Z"
+    },
+    {
+      "id": "7e95224e1d95",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "anthropic",
+        "agents"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T14:58:11.345Z"
+    },
+    {
+      "id": "74d040e89206",
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "url": "https://wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
+      "domain": "wired.com",
+      "source": "Wired AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "products",
+      "tags": [],
+      "score": 58,
+      "firstSeen": "2026-12-18T14:58:11.345Z"
+    },
+    {
+      "id": "2da4bde09f2c",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "domain": "theverge.com",
+      "source": "The Verge AI",
+      "sourceKey": "rss",
+      "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "industry",
+      "tags": [
+        "meta"
+      ],
+      "score": 58,
+      "firstSeen": "2026-12-18T05:12:18.451Z"
     }
   ]
 }

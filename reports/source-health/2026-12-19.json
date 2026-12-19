@@ -1,0 +1,48 @@
+{
+  "sources": {
+    "producthunt": {
+      "status": "skipped",
+      "count": 0,
+      "ms": 0,
+      "note": "PRODUCT_HUNT_TOKEN not set"
+    },
+    "huggingface": {
+      "status": "ok",
+      "count": 23,
+      "ms": 107
+    },
+    "radarPicks": {
+      "status": "empty",
+      "count": 0,
+      "ms": 669
+    },
+    "rss": {
+      "status": "ok",
+      "count": 86,
+      "ms": 948,
+      "errors": [
+        "VentureBeat AI: HTTP 429 https://venturebeat.com/category/ai/feed/",
+        "Import AI: HTTP 403 https://importai.substack.com/feed"
+      ]
+    },
+    "github": {
+      "status": "ok",
+      "count": 28,
+      "ms": 2156
+    },
+    "hn": {
+      "status": "ok",
+      "count": 47,
+      "ms": 19820
+    }
+  },
+  "enrich": {
+    "skipped": true
+  },
+  "collected": 184,
+  "afterDedupe": 173,
+  "alerts": {
+    "sent": 5,
+    "telegram": false
+  }
+}

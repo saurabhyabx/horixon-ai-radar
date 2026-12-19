@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-18T20:29:26.542Z",
+  "updatedAt": "2026-12-19T05:01:30.061Z",
   "items": [
+    {
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "link": "https://github.com/anthropics/rattle",
+      "why": "",
+      "source": "Hacker News",
+      "category": "github",
+      "score": 81,
+      "sentAt": "2026-12-19T05:01:30.061Z",
+      "channels": []
+    },
+    {
+      "id": "c0c7f0abf1ca",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "why": "",
+      "source": "Hacker News",
+      "category": "products",
+      "score": 78,
+      "sentAt": "2026-12-19T05:01:30.061Z",
+      "channels": []
+    },
+    {
+      "id": "53dcb33cbd44",
+      "title": "meta-models/Muse-Glimmer-1.5-30B (model)",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "why": "image-text-to-text · transformers · 340 likes",
+      "source": "Hugging Face",
+      "category": "models",
+      "score": 63,
+      "sentAt": "2026-12-19T05:01:30.061Z",
+      "channels": []
+    },
+    {
+      "id": "6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "why": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "source": "Google AI Blog",
+      "category": "research",
+      "score": 63,
+      "sentAt": "2026-12-19T05:01:30.061Z",
+      "channels": []
+    },
+    {
+      "id": "73873f474fc5",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "why": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "source": "GitHub Blog",
+      "category": "github",
+      "score": 63,
+      "sentAt": "2026-12-19T05:01:30.061Z",
+      "channels": []
+    },
     {
       "id": "4a96f2ab217a",
       "title": "Anna's Archive Torrent Swarm Triage",
@@ -1139,66 +1199,6 @@
       "category": "github",
       "score": 64,
       "sentAt": "2026-12-08T23:30:18.012Z",
-      "channels": []
-    },
-    {
-      "id": "7a4614fb2c09",
-      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://openwall.com/lists/oss-security/2026/12/07/3",
-      "link": "https://openwall.com/lists/oss-security/2026/12/07/3",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 77,
-      "sentAt": "2026-12-08T10:53:14.485Z",
-      "channels": []
-    },
-    {
-      "id": "86eb71a1d8c1",
-      "title": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "link": "https://news.ycombinator.com/item?id=50797973",
-      "why": "",
-      "source": "Hacker News",
-      "category": "products",
-      "score": 76,
-      "sentAt": "2026-12-08T10:53:14.485Z",
-      "channels": []
-    },
-    {
-      "id": "efa3ee19f2b5",
-      "title": "CohereLabs/cohere-transcribe-2.0 (model)",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "why": "automatic-speech-recognition · transformers · 335 likes",
-      "source": "Hugging Face",
-      "category": "models",
-      "score": 63,
-      "sentAt": "2026-12-08T10:53:14.485Z",
-      "channels": []
-    },
-    {
-      "id": "2f9ccdae5d65",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "why": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "source": "GitHub Blog",
-      "category": "github",
-      "score": 63,
-      "sentAt": "2026-12-08T10:53:14.485Z",
-      "channels": []
-    },
-    {
-      "id": "664c1a72d801",
-      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
-      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
-      "why": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache…",
-      "source": "AWS Machine Learning",
-      "category": "models",
-      "score": 62,
-      "sentAt": "2026-12-08T10:53:14.485Z",
       "channels": []
     }
   ]
