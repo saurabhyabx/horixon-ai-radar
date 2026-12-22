@@ -56,7 +56,7 @@ Then open http://127.0.0.1:8787. `dev` skips the Claude step; `daily` runs it wh
 
 ## Monetisation hooks
 
-- **Newsletter & lead magnet**: set `newsletterEndpoint` in `docs/assets/config.js` to your email tool's form endpoint. Until then forms run in demo mode.
+- **Newsletter & lead magnet**: set `newsletterEndpoint` in `docs/assets/config.js` to your email tool's form endpoint. Until then forms tell visitors signup is not open yet and save nothing.
 - **Pro**: set `proCheckoutMonthly` / `proCheckoutAnnual` (e.g. Stripe Payment Links) and prices in `config.js`.
 - **Affiliates**: add `{slug, domain, target, partner}` rows to `data/affiliates.json`; matching outbound links are rewritten to `/go/?to=slug` on the next run.
 - **Ads / CTAs**: add a row to `data/ads.json` (see the `example-sponsor` template): `placements` = `feed`, `rail`, `daily`, `newsletter`, `telegram`; `categories` to target; `start`/`end` dates. External ads are served through `/go/?to=ad-<id>-<placement>` with `utm_source=horixon&utm_medium=<placement>&utm_campaign=<id>` so advertisers see the traffic. House ads (Weekly, Templates, Pro) fill empty slots. Media kit page: `docs/advertise.html`.

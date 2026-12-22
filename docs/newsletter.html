@@ -3,60 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>The Horixon Weekly — free AI newsletter</title>
 <meta name="description" content="The 10 AI stories that mattered this week, in your inbox every Monday. Free.">
 <meta property="og:title" content="The Horixon Weekly — free AI newsletter">
 <meta property="og:description" content="The 10 AI stories that mattered this week, in your inbox every Monday. Free.">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="assets/img/editorial-spot.jpg">
 <link rel="alternate" type="application/rss+xml" title="Horixon top stories" href="feed.xml">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f766e'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='17' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238B3A2B'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-weight='700' font-size='18' fill='%23F6F4EE' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script>try{var t=localStorage.getItem('hx-theme');if(t)document.documentElement.dataset.theme=JSON.parse(t)}catch(e){}</script>
 <script src="assets/config.js"></script>
 <script src="assets/app.js" defer></script>
+<script type="module" src="assets/motion.js"></script>
 </head>
 <body data-page="newsletter">
-<div class="layout">
-<aside class="side" id="side"></aside>
-<main class="main">
-<div class="topbar">
-  <a class="mobile-brand brand" href="index.html" style="padding:0"><span class="brand-mark">H</span></a>
-  <div><h1>Newsletter</h1></div>
-  <span class="spacer"></span>
-  
-  <button class="icon-btn" data-theme-toggle type="button" aria-label="Toggle theme"></button>
+<div class="shell">
+  <header class="masthead" id="masthead"></header>
+  <main class="main" id="main-content" tabindex="-1">
+    <div class="broadsheet">
+      <div class="reading-col">
+        <header class="page-header">
+          <span class="kicker">The inbox door · Monday morning</span>
+          <h1>The 10 AI stories that mattered this week.</h1>
+          <p class="lead">Not on Horixon every day? The Horixon Weekly brings the best launches, models, research, and GitHub trends to your inbox every Monday, each with one line on why it matters.</p>
+          <div style="max-inline-size:480px;margin-top:0.5rem" data-form-slot="newsletter-hero" data-cta="Subscribe free"></div>
+          <p class="muted" style="font-size:0.82rem">One email a week. No noise. Unsubscribe anytime.</p>
+        </header>
+        <section style="margin-bottom:2rem">
+          <h2 style="font-size:1.35rem;margin-bottom:0.75rem">What arrives every Monday</h2>
+          <div class="tpl-list">
+            <article class="tpl"><span class="kicker">Top 10</span><h3>Stories that mattered</h3><p>Ranked by Horixon score: coverage breadth, engagement, and primary source signal.</p></article>
+            <article class="tpl"><span class="kicker">GitHub</span><h3>Repos to watch</h3><p>The fastest-rising open-source AI repositories of the week.</p></article>
+            <article class="tpl"><span class="kicker">Founders</span><h3>One builder lesson</h3><p>A funding, pricing, or go-to-market takeaway worth keeping.</p></article>
+            <article class="tpl"><span class="kicker">Pro preview</span><h3>Taste of the daily report</h3><p>One research breakdown from Horixon Pro.</p></article>
+          </div>
+        </section>
+        <section class="inset-cta">
+          <div><span class="kicker">Read first</span><h3>Read the latest weekly issue</h3><p>See the exact format before you subscribe.</p></div>
+          <a class="btn ghost" href="weekly.html">Read this week's digest</a>
+        </section>
+      </div>
+      <aside class="rail" aria-label="Newsletter visual">
+        <figure class="spot-frame" style="margin:0">
+          <img src="assets/img/editorial-spot.jpg" alt="Minimalist ink illustration of a broadsheet and radar arcs" width="1280" height="720" fetchpriority="high">
+        </figure>
+        <section class="rail-inset">
+          <h3>Want this daily?</h3>
+          <p>Horixon Pro delivers the full morning report every day with research breakdowns.</p>
+          <a class="btn" href="pro.html">Explore Horixon Pro</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="foot" id="foot"></footer>
 </div>
-<section class="hero">
-  <div class="eyebrow">The inbox door</div>
-  <h1>The 10 AI stories that mattered this week.</h1>
-  <p class="lead">Not on Horixon every day? The Horixon Weekly brings the best of the week to your inbox every Monday: launches, models, research and GitHub trends, each with one line on why it matters. Free.</p>
-  <div style="max-width:520px" data-form-slot="newsletter-hero" data-cta="Subscribe free"></div>
-  <p class="muted" style="font-size:13px;margin-top:8px">One email a week. No spam. Unsubscribe anytime.</p>
-</section>
-<section class="section"><h2>What's inside every Monday</h2>
-<div class="doors">
-  <div class="door"><span class="num">TOP 10</span><h3>Stories that mattered</h3><p>Ranked by the Horixon score: coverage, engagement and source quality.</p></div>
-  <div class="door"><span class="num">GITHUB</span><h3>Repos to watch</h3><p>The fastest-rising new AI repositories of the week.</p></div>
-  <div class="door"><span class="num">FOUNDERS</span><h3>One founder resource</h3><p>A funding, pricing or go-to-market story worth stealing from.</p></div>
-  <div class="door"><span class="num">PREVIEW</span><h3>A taste of Pro</h3><p>A sample of the deeper daily report for readers who want more.</p></div>
-</div></section>
-<section class="section"><h2>Free weekly vs Pro daily</h2>
-<div class="table-wrap"><table class="compare"><thead><tr><th></th><th>Free weekly</th><th>Pro daily</th></tr></thead><tbody>
-<tr><td>Frequency</td><td>Every Monday</td><td>Every morning</td></tr>
-<tr><td>Stories</td><td>Top 10 of the week</td><td>Full ranked list + deep picks</td></tr>
-<tr><td>Research explained</td><td>Headlines</td><td>✓</td></tr>
-<tr><td>Founder & startup resources</td><td>1 teaser</td><td>Full section</td></tr>
-<tr><td>GitHub trends</td><td>Top 3</td><td>Daily trend board</td></tr>
-<tr><td>Trend briefs</td><td>—</td><td>Weekly brief</td></tr>
-<tr><td>Price</td><td>Free</td><td><a href="pro.html">See Pro</a></td></tr>
-</tbody></table></div></section>
-<section class="cta-box"><h2>Read the latest issue first</h2><p>See exactly what you'll get before you subscribe.</p><a class="btn ghost" href="weekly.html">Read this week's digest</a></section>
-<footer class="foot" id="foot"></footer>
-</main>
-</div>
-<nav class="bottombar" id="bottom" aria-label="Primary"></nav>
+<nav class="bottombar" id="bottom" aria-label="Mobile primary"></nav>
 </body>
 </html>

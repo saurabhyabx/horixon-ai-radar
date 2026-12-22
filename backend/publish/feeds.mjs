@@ -3,7 +3,7 @@ import path from 'node:path';
 import { DOCS, DATA_OUT, SITE_URL, readJson, writeText, escXml } from '../util.mjs';
 import { CATEGORIES } from '../pipeline/categorize.mjs';
 
-const PAGES = ['', 'all.html', 'hot.html', 'daily.html', 'weekly.html', 'topics.html', 'newsletter.html', 'templates.html', 'pro.html', 'agent.html', 'about.html', 'advertise.html'];
+const PAGES = ['', 'all.html', 'hot.html', 'daily.html', 'weekly.html', 'topics.html', 'signup.html', 'newsletter.html', 'templates.html', 'pro.html', 'agent.html', 'about.html', 'advertise.html'];
 
 function rss(title, link, desc, items) {
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -43,22 +43,26 @@ export async function writeFeeds() {
 
 function dailyPage(d) {
   const cat = (k) => CATEGORIES.find((c) => c.key === k)?.label || k;
-  const card = (i) => `<article class="card"><div class="meta"><span>${escXml(i.source)}</span><span class="score">${i.score}</span></div>
-<h3><a href="${escXml(i.go ? `../${i.go}` : i.url)}" rel="noopener" target="_blank">${escXml(i.title)}</a></h3>
-${i.summary ? `<p>${escXml(i.summary)}</p>` : ''}${i.why ? `<p class="why"><b>Why it matters:</b> ${escXml(i.why)}</p>` : ''}</article>`;
+  const card = (i) => `<article class="story"><div class="story-meta"><span class="src">${escXml(i.source)}</span><span class="score-num">Score ${i.score}</span></div>
+<h3><a href="../reader.html?id=${encodeURIComponent(i.id)}&amp;d=${d.date}">${escXml(i.title)}</a></h3>
+${i.summary ? `<p class="summary">${escXml(i.summary)}</p>` : ''}${i.why ? `<div class="why-box"><b>Why it matters:</b> ${escXml(i.why)}</div>` : ''}
+<div class="story-foot"><a class="primary-link" href="../reader.html?id=${encodeURIComponent(i.id)}&amp;d=${d.date}">Read brief →</a><a href="${escXml(i.go ? `../${i.go}` : i.url)}" rel="noopener" target="_blank">Original ↗</a></div></article>`;
   const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: `Horixon Daily ${d.date}`, itemListElement: [d.lead, ...d.highlights].filter(Boolean).map((i, n) => ({ '@type': 'ListItem', position: n + 1, url: i.url, name: i.title })) };
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark">
 <title>Horixon Daily #${d.issue} · ${d.date} — ${escXml(d.lead.title)}</title>
 <meta name="description" content="${escXml(`${d.stats.stories} AI stories on ${d.date}. Lead: ${d.lead.title}`)}">
-<link rel="canonical" href="${SITE_URL}/d/${d.date}.html"><link rel="stylesheet" href="../assets/style.css">
+<link rel="canonical" href="${SITE_URL}/d/${d.date}.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script></head>
-<body class="static"><main class="static-wrap">
-<p><a href="../index.html">← Horixon</a> · <a href="../daily.html?date=${d.date}">Interactive view</a></p>
-<h1>Horixon Daily #${d.issue} · ${d.date}</h1>
-<p class="muted">${d.stats.stories} stories · ${d.stats.sources} sources · ~${d.stats.readMinutes} min read</p>
+<body class="static"><a class="skip-link visually-hidden" href="#main-content">Skip to content</a><main class="static-wrap" id="main-content" tabindex="-1">
+<p><a href="../index.html">← Horixon</a> · <a href="../daily.html?date=${d.date}">Interactive view</a> · <a href="../pro.html">Horixon Pro</a></p>
+<header class="page-header"><span class="kicker">Horixon Daily · Issue #${d.issue}</span><h1>${d.date}</h1>
+<p class="muted">${d.stats.stories} stories · ${d.stats.sources} sources · ~${d.stats.readMinutes} min read</p></header>
 <h2>Lead story</h2>${card(d.lead)}
 <h2>Today's highlights</h2>${d.highlights.map(card).join('')}
-${Object.entries(d.sections).filter(([, v]) => v.length).map(([k, v]) => `<h2>${cat(k)}</h2>${v.map(card).join('')}`).join('')}
-<section class="cta-box"><h2>Get the weekly in your inbox</h2><p>The 10 AI stories that matter, every Monday. Free.</p><a class="btn" href="../newsletter.html">Subscribe free</a></section>
+${Object.entries(d.sections).filter(([, v]) => v.length).map(([k, v]) => `<h2 style="margin-top:1.5rem">${cat(k)}</h2>${v.map(card).join('')}`).join('')}
+<section class="inset-cta"><div><span class="kicker">Horixon Weekly</span><h3>Get the weekly in your inbox</h3><p>The 10 AI stories that mattered, every Monday. Free.</p></div><a class="btn" href="../signup.html">Subscribe free</a></section>
 </main></body></html>`;
 }
