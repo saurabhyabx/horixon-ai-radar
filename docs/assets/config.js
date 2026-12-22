@@ -4,8 +4,9 @@ window.HORIXON = {
   tagline: 'The AI news hub for builders',
   // Where newsletter + lead-magnet forms POST (FormData: email, source, list).
   // Examples: a Beehiiv/ConvertKit/Buttondown form action, Formspree, or a Google Apps Script URL.
-  // Leave empty to run in demo mode (shows success, nothing is sent).
+  // While empty, forms tell visitors signup is not open yet and nothing is sent.
   newsletterEndpoint: '',
+  // While empty, the Pro page collects a waitlist through newsletterEndpoint instead.
   // Optional: Pro checkout link (Stripe Payment Link, Lemon Squeezy, Beehiiv paid tier…)
   proCheckoutMonthly: '',
   proCheckoutAnnual: '',

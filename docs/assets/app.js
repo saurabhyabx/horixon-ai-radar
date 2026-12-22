@@ -1,4 +1,4 @@
-/* Horixon front end: calm broadsheet shell, feed, reader, auth & Pro flow. No build step. */
+/* Horixon front end: calm broadsheet shell, feed, reader, email signup & Pro flow. No build step. */
 (() => {
   const C = window.HORIXON || {};
   const $ = (s, el = document) => el.querySelector(s);
@@ -31,7 +31,7 @@
   };
   const icon = (n, sz = 16) => `<svg width="${sz}" height="${sz}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n] || ''}</svg>`;
 
-  const getMember = () => store.get('hx-member', null);
+  const proLive = !!(C.proCheckoutMonthly || C.proCheckoutAnnual);
   const announce = (msg) => {
     const el = $('#sr-status');
     if (!el) return;
@@ -57,7 +57,6 @@
       document.body.insertAdjacentHTML('afterbegin', '<a class="skip-link visually-hidden" href="#main-content">Skip to content</a><div id="sr-status" class="sr" aria-live="polite"></div>');
     }
     const masthead = $('#masthead');
-    const member = getMember();
     const showSearch = page === 'featured' || page === 'all';
     if (masthead) {
       masthead.innerHTML = `<div class="masthead-inner">
@@ -65,7 +64,7 @@
         <nav class="top-nav" aria-label="Primary">${TOP_LINKS.map(([href, label]) => `<a href="${BASE}${href}"${href === here ? ' aria-current="page"' : ''}>${label}</a>`).join('')}</nav>
         <div class="masthead-actions">
           ${showSearch ? `<search><label class="search-wrap" for="q"><span class="sr">Search stories</span>${icon('search', 14)}<input id="q" type="search" placeholder="Search stories" enterkeyhint="search" spellcheck="false"><kbd aria-hidden="true">/</kbd></label></search>` : ''}
-          ${member ? `<a class="member-pill" href="${BASE}${member.pro ? 'daily.html' : 'pro.html'}">${member.pro ? 'Pro member' : esc(member.name?.split(' ')[0] || 'Account')}</a>` : `<a class="nav-link-quiet" href="${BASE}login.html">Sign in</a><a class="btn sm" href="${BASE}pro.html">Start Pro</a>`}
+          <a class="nav-link-quiet" href="${BASE}signup.html">Subscribe</a><a class="btn sm" href="${BASE}pro.html">Horixon Pro</a>
           <button class="icon-btn" data-theme-toggle type="button" aria-label="Toggle color theme"></button>
         </div>
       </div>`;
@@ -105,9 +104,8 @@
         <a href="${BASE}agent.html">RSS &amp; API</a>
         <a href="${BASE}about.html">About &amp; sources</a>
         <span class="spacer"></span>
-        ${member ? `<button type="button" id="signout-link" style="background:none;border:0;color:var(--muted);cursor:pointer;padding:0;font-size:inherit">Sign out</button>` : `<a href="${BASE}login.html">Sign in</a>`}
+        
         ${C.telegramUrl ? `<a href="${esc(C.telegramUrl)}" target="_blank" rel="noopener">Telegram</a>` : ''}`;
-      $('#signout-link')?.addEventListener('click', () => { store.del('hx-member'); location.reload(); });
     }
   }
 
@@ -125,7 +123,8 @@
   const saved = store.get('hx-saved', {});
   const markRead = (id) => { readSet.add(id); store.set('hx-read', [...readSet].slice(-2000)); };
   const outHref = (i) => (i.go ? BASE + i.go : i.url);
-  const readerHref = (i) => `${BASE}reader.html?id=${encodeURIComponent(i.id)}`;
+  // `d` names the daily archive the story was first published in, so the link still works once it leaves the live feed.
+  const readerHref = (i) => `${BASE}reader.html?id=${encodeURIComponent(i.id)}${i.firstSeen ? `&d=${i.firstSeen.slice(0, 10)}` : ''}`;
 
   function storyRow(i, { showDate = false, lead = false } = {}) {
     const tags = [
@@ -181,7 +180,6 @@
     </aside>`;
   }
   const upgradeStrip = () => {
-    if (getMember()?.pro) return '';
     return `<aside class="inset-cta">
       <div><span class="kicker">Horixon Pro · Daily Briefing</span>
       <h3>Read the full daily briefing every morning before 8am.</h3>
@@ -347,22 +345,36 @@
   }
 
   /* ---------- reader page (daily reader -> path to purchase) ---------- */
+  // Older stories: saved copy, then that day's archive, then the 30-day store.
+  async function findArchived(id, day) {
+    if (saved[id]) return saved[id];
+    if (/^\d{4}-\d{2}-\d{2}$/.test(day || '')) {
+      const d = await getJson(`data/daily/${day}.json`).catch(() => null);
+      const hit = d && [d.lead, ...d.highlights, ...Object.values(d.sections).flat()].find((x) => x?.id === id);
+      if (hit) return hit;
+    }
+    const s = await getJson('data/store.json').catch(() => null);
+    return s?.items.find((x) => x.id === id);
+  }
+
   async function readerPage() {
     const root = $('#reader'); if (!root) return;
-    const id = new URLSearchParams(location.search).get('id');
+    const params = new URLSearchParams(location.search), id = params.get('id');
     const [latest, hot] = await Promise.all([
       getJson('data/latest.json').catch(() => ({ items: [] })),
       getJson('data/hot.json').catch(() => ({ items: [] })),
     ]);
     const all = [...(latest.items || []), ...(hot.items || [])];
-    const item = (id && all.find((x) => x.id === id)) || all.slice().sort((a, b) => b.score - a.score)[0];
-    if (!item) { root.innerHTML = '<div class="empty">Story not found. <a href="index.html">Back to Featured</a></div>'; return; }
+    const item = id ? all.find((x) => x.id === id) || await findArchived(id, params.get('d')) : all.slice().sort((a, b) => b.score - a.score)[0];
+    if (!item) {
+      document.title = 'Story not found — Horixon';
+      root.innerHTML = `<div class="empty"><h1>Story not found</h1><p>It may have left the archive. <a href="${BASE}index.html">Back to Featured</a> or <a href="${BASE}daily.html">browse past dailies</a>.</p></div>`;
+      return;
+    }
 
     document.title = `${item.title} — Horixon`;
     markRead(item.id);
     const isSaved = !!saved[item.id];
-    const member = getMember();
-    const isPro = !!member?.pro;
     const catLabel = CAT[item.category] || item.category || 'AI';
     const related = (latest.items || []).filter((x) => x.id !== item.id && x.category === item.category).slice(0, 3);
 
@@ -388,17 +400,6 @@
         ${item.why ? `<div class="why-box"><b>Why it matters:</b> ${esc(item.why)}</div>` : `<div class="why-box"><b>Why it matters:</b> Tracked across ${esc(item.source)} (${esc(catLabel)}) with a Horixon relevance score of ${item.score}.</div>`}
         <p style="max-inline-size:var(--measure);line-height:1.65">Horixon ranks daily releases across primary AI labs, Hugging Face, GitHub, and independent engineering blogs so builders can evaluate signal without wading through hype.</p>
       </article>
-      ${isPro ? `
-        <section class="paywall-gate" aria-label="Horixon Pro briefing unlocked">
-          <span class="kicker">Horixon Pro · Unlocked</span>
-          <h2>Builder breakdown</h2>
-          <ul class="paywall-list">
-            <li><b>Deployment check:</b> Verify license, API latency, and local fallback options before adopting in production.</li>
-            <li><b>Cost &amp; lock-in signal:</b> Score ${item.score} places this in the top tier of this week's ${esc(catLabel.toLowerCase())} launches.</li>
-            <li><b>Next step:</b> Compare against your stack using the <a href="${BASE}templates.html">AI Tool Evaluation Scorecard</a>.</li>
-          </ul>
-        </section>
-      ` : `
         <section class="paywall-gate" aria-label="Continue reading with Horixon Pro">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
             <span class="kicker">Horixon Pro · Builder Briefing</span>
@@ -411,123 +412,14 @@
             <li>Full Daily Morning Report in your inbox + GitHub Trend Board</li>
           </ul>
           <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;padding-top:0.25rem">
-            <a class="btn" href="${BASE}signup.html?plan=pro-monthly">Start Horixon Pro · ${esc(C.proPriceMonthly || '$9')}/mo</a>
+            <a class="btn" href="${BASE}pro.html#checkout">${proLive ? `Start Horixon Pro · ${esc(C.proPriceMonthly || '$9')}/mo` : 'Join the Pro waitlist'}</a>
             <a class="btn ghost" href="${BASE}pro.html">Compare plans</a>
-            <a class="nav-link-quiet" style="display:inline-flex" href="${BASE}login.html">Already Pro? Sign in</a>
           </div>
         </section>
-      `}
       ${related.length ? `<section style="padding-top:0.75rem"><h2 style="font-size:1.25rem;margin-bottom:0.5rem">More in ${esc(catLabel)}</h2><div class="feed">${related.map((r) => storyRow(r, { showDate: true })).join('')}</div></section>` : ''}
     `;
     bindStories(root, all);
     document.dispatchEvent(new CustomEvent('horixon:rendered', { detail: { root } }));
-  }
-
-  /* ---------- auth pages (login & signup) ---------- */
-  function bindPasswordToggle(btn, input) {
-    if (!btn || !input) return;
-    btn.addEventListener('click', () => {
-      const show = input.type === 'password';
-      input.type = show ? 'text' : 'password';
-      btn.setAttribute('aria-pressed', show);
-      btn.textContent = show ? 'Hide' : 'Show';
-    });
-  }
-
-  function validateField(input, errEl) {
-    if (!input || !errEl) return true;
-    let msg = '';
-    if (input.validity.valueMissing) msg = 'This field is required.';
-    else if (input.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) msg = 'Enter a valid email address.';
-    else if (input.minLength > 0 && input.value.length < input.minLength) msg = `Enter at least ${input.minLength} characters.`;
-    input.setAttribute('aria-invalid', msg ? 'true' : 'false');
-    errEl.textContent = msg;
-    return !msg;
-  }
-
-  function loginPage() {
-    const form = $('#login-form'); if (!form) return;
-    const email = $('#login-email'), pwd = $('#login-password');
-    bindPasswordToggle($('#toggle-login-pwd'), pwd);
-    [email, pwd].forEach((inp) => {
-      const err = $(`#${inp.id}-err`);
-      inp.addEventListener('blur', () => { if (inp.value) validateField(inp, err); });
-      inp.addEventListener('input', () => { if (inp.getAttribute('aria-invalid') === 'true') validateField(inp, err); });
-    });
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const okEmail = validateField(email, $('#login-email-err'));
-      const okPwd = validateField(pwd, $('#login-password-err'));
-      if (!okEmail) { email.focus(); return; }
-      if (!okPwd) { pwd.focus(); return; }
-      const existing = getMember();
-      store.set('hx-member', { email: email.value.trim(), name: existing?.name || email.value.split('@')[0], pro: existing?.pro ?? true });
-      store.set('hx-subscribed', true);
-      const status = $('#login-status');
-      status.className = 'form-msg ok';
-      status.textContent = 'Signed in. Redirecting to your daily reader…';
-      setTimeout(() => { location.href = `${BASE}reader.html`; }, 450);
-    });
-    $$('[data-sso]').forEach((b) => {
-      b.addEventListener('click', () => {
-        store.set('hx-member', { email: 'reader@horixon.ai', name: `${b.dataset.sso} Reader`, pro: true });
-        store.set('hx-subscribed', true);
-        const status = $('#login-status');
-        status.className = 'form-msg ok';
-        status.textContent = `Authenticated via ${b.dataset.sso}. Redirecting…`;
-        setTimeout(() => { location.href = `${BASE}reader.html`; }, 450);
-      });
-    });
-  }
-
-  function signupPage() {
-    const form = $('#signup-form'); if (!form) return;
-    const plan = new URLSearchParams(location.search).get('plan') || 'pro-monthly';
-    const planText = $('#plan-label'), planPrice = $('#plan-price'), submitBtn = $('#signup-submit');
-    if (plan === 'pro-annual') {
-      if (planText) planText.textContent = 'Plan: Horixon Pro Annual (7 days free)';
-      if (planPrice) planPrice.textContent = `${C.proPriceAnnual || '$90'}/yr after`;
-      if (submitBtn) submitBtn.textContent = `Create account & continue · ${C.proPriceAnnual || '$90'}/yr`;
-    } else if (plan === 'weekly') {
-      if (planText) planText.textContent = 'Plan: The Horixon Weekly + Free Templates';
-      if (planPrice) planPrice.textContent = 'Free forever';
-      if (submitBtn) submitBtn.textContent = 'Create free account';
-    } else {
-      if (planText) planText.textContent = 'Plan: Horixon Pro Monthly (7 days free)';
-      if (planPrice) planPrice.textContent = `${C.proPriceMonthly || '$9'}/mo after`;
-      if (submitBtn) submitBtn.textContent = `Create account & start 7-day trial`;
-    }
-
-    const name = $('#signup-name'), email = $('#signup-email'), pwd = $('#signup-password');
-    bindPasswordToggle($('#toggle-signup-pwd'), pwd);
-    [name, email, pwd].forEach((inp) => {
-      const err = $(`#${inp.id}-err`);
-      inp.addEventListener('blur', () => { if (inp.value) validateField(inp, err); });
-      inp.addEventListener('input', () => { if (inp.getAttribute('aria-invalid') === 'true') validateField(inp, err); });
-    });
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const checks = [
-        [name, validateField(name, $('#signup-name-err'))],
-        [email, validateField(email, $('#signup-email-err'))],
-        [pwd, validateField(pwd, $('#signup-password-err'))],
-      ];
-      const firstBad = checks.find(([, ok]) => !ok);
-      if (firstBad) { firstBad[0].focus(); return; }
-      const isPro = plan !== 'weekly';
-      store.set('hx-member', { name: name.value.trim(), email: email.value.trim(), pro: false, pendingPlan: plan });
-      store.set('hx-subscribed', true);
-      const status = $('#signup-status');
-      status.className = 'form-msg ok';
-      if (isPro) {
-        status.textContent = 'Account created. Opening checkout…';
-        setTimeout(() => { location.href = `${BASE}pro.html?plan=${encodeURIComponent(plan)}#checkout`; }, 450);
-      } else {
-        status.textContent = 'Free reader account created. Redirecting…';
-        setTimeout(() => { location.href = `${BASE}templates.html`; }, 450);
-      }
-    });
   }
 
   /* ---------- other pages ---------- */
@@ -623,7 +515,17 @@
     hotRail();
   }
 
-  /* ---------- forms (newsletter + lead magnet) ---------- */
+  /* ---------- forms (newsletter, lead magnet, Pro waitlist) ---------- */
+  const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+  const NOT_OPEN = "Email signup isn't open yet, so your address was not saved. Please check back soon.";
+  // Posts an address to the newsletter tool. Returns false when none is connected.
+  async function sendEmail(email, source, list) {
+    if (!C.newsletterEndpoint) return false;
+    const fd = new FormData(); fd.append('email', email); fd.append('source', source); fd.append('list', list);
+    await fetch(C.newsletterEndpoint, { method: 'POST', body: fd, mode: 'no-cors' });
+    return true;
+  }
+
   function formHtml(source, { cta = 'Subscribe free', list = 'weekly' } = {}) {
     return `<form class="subscribe-form" data-subscribe data-source="${source}" data-list="${list}" novalidate>
       <div class="subscribe"><label class="sr" for="em-${source}">Email address</label><input class="input" id="em-${source}" type="email" name="email" placeholder="you@company.com" autocomplete="email" spellcheck="false" required><button class="btn ink" type="submit">${cta}</button></div>
@@ -640,7 +542,7 @@
       f.addEventListener('submit', async (e) => {
         e.preventDefault();
         const msg = $('.form-msg', f), email = f.email.value.trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (!validEmail(email)) {
           msg.className = 'form-msg err';
           msg.textContent = 'Please enter a valid email address.';
           f.email.setAttribute('aria-invalid', 'true');
@@ -649,14 +551,13 @@
         }
         f.email.setAttribute('aria-invalid', 'false');
         const btn = $('button', f); btn.disabled = true;
-        const fd = new FormData(); fd.append('email', email); fd.append('source', f.dataset.source); fd.append('list', f.dataset.list || 'weekly');
         try {
-          if (C.newsletterEndpoint) await fetch(C.newsletterEndpoint, { method: 'POST', body: fd, mode: 'no-cors' });
+          const sent = await sendEmail(email, f.dataset.source, f.dataset.list || 'weekly');
           store.set('hx-subscribed', true);
-          msg.className = 'form-msg ok';
-          msg.textContent = C.newsletterEndpoint ? "You're in. Check your inbox to confirm." : "You're in (demo mode: set newsletterEndpoint in assets/config.js to collect emails).";
+          msg.className = sent ? 'form-msg ok' : 'form-msg';
+          msg.textContent = sent ? "You're in. Check your inbox to confirm." : NOT_OPEN;
           f.dispatchEvent(new CustomEvent('subscribed', { bubbles: true }));
-          f.reset();
+          if (sent) f.reset();
         } catch {
           msg.className = 'form-msg err';
           msg.textContent = 'Something went wrong. Please try again.';
@@ -668,7 +569,7 @@
 
   function templatesPage() {
     const grid = $('#tpl-grid'); if (!grid) return;
-    const unlocked = store.get('hx-subscribed', false) || !!getMember();
+    const unlocked = store.get('hx-subscribed', false);
     grid.innerHTML = (C.templates || []).map((t) => `<article class="tpl">
       <span class="kicker">Builder Kit</span>
       <h3>${esc(t.title)}</h3>
@@ -691,16 +592,21 @@
   function proPage() {
     const monthlyBtn = $('#bill-monthly'), annualBtn = $('#bill-annual');
     const proBtn = $('#pro-primary-cta'), checkoutBtn = $('#checkout-submit'), checkoutEmail = $('#checkout-email');
-    const member = getMember();
-    if (member?.email && checkoutEmail) checkoutEmail.value = member.email;
+    const checkoutUrl = (annual) => (annual ? C.proCheckoutAnnual : C.proCheckoutMonthly);
+    if (!proLive) {
+      $('#checkout-kicker').textContent = 'Opening soon';
+      $('#checkout-heading').textContent = 'Join the Horixon Pro waitlist';
+      $('#checkout-copy').textContent = "Pro isn't open yet. Leave your email and we'll write when it is. No charge.";
+    }
 
     const setCycle = (annual) => {
       monthlyBtn?.setAttribute('aria-pressed', String(!annual));
       annualBtn?.setAttribute('aria-pressed', String(annual));
       const price = annual ? (C.proPriceAnnual || '$90') : (C.proPriceMonthly || '$9');
       const unit = annual ? '/ year' : '/ month';
-      if (proBtn) proBtn.textContent = `Start 7-day trial · ${price}${annual ? '/yr' : '/mo'}`;
-      if (checkoutBtn) checkoutBtn.textContent = `Start trial · ${price}${annual ? '/yr' : '/mo'}`;
+      const cta = checkoutUrl(annual) ? `Start 7-day trial · ${price}${annual ? '/yr' : '/mo'}` : 'Join the waitlist';
+      if (proBtn) { proBtn.textContent = cta; proBtn.href = checkoutUrl(annual) || '#checkout'; }
+      if (checkoutBtn) checkoutBtn.textContent = cta;
       const dynPrice = $('#dyn-pro-price');
       if (dynPrice) dynPrice.innerHTML = `${esc(price)} <small>${unit}</small>`;
     };
@@ -712,31 +618,37 @@
 
     $$('[data-price]').forEach((el) => { el.firstChild.textContent = C[el.dataset.price] || el.firstChild.textContent; });
     $$('[data-checkout]').forEach((a) => {
+      if (a === proBtn) return; // follows the billing toggle
       const url = C[a.dataset.checkout];
-      if (url) a.href = url;
+      if (url) a.href = url; else a.textContent = 'Join the waitlist';
     });
 
     const checkoutForm = $('#pro-checkout-form');
-    checkoutForm?.addEventListener('submit', (e) => {
+    checkoutForm?.addEventListener('submit', async (e) => {
       e.preventDefault();
       const email = checkoutEmail.value.trim();
       const msg = $('#checkout-msg');
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      if (!validEmail(email)) {
         checkoutEmail.setAttribute('aria-invalid', 'true');
         msg.className = 'form-msg err';
-        msg.textContent = 'Enter a valid email address to start your trial.';
+        msg.textContent = 'Enter a valid email address.';
         checkoutEmail.focus();
         return;
       }
       checkoutEmail.setAttribute('aria-invalid', 'false');
       const annual = annualBtn?.getAttribute('aria-pressed') === 'true';
-      const url = annual ? C.proCheckoutAnnual : C.proCheckoutMonthly;
+      const url = checkoutUrl(annual);
       if (url) { location.href = url; return; }
-      store.set('hx-member', { ...(getMember() || {}), email, name: getMember()?.name || email.split('@')[0], pro: true });
-      store.set('hx-subscribed', true);
-      msg.className = 'form-msg ok';
-      msg.textContent = 'Pro trial activated in demo mode. All reader briefings are now unlocked.';
-      shell();
+      checkoutBtn.disabled = true;
+      try {
+        const sent = await sendEmail(email, 'pro-page', annual ? 'pro-annual-waitlist' : 'pro-waitlist');
+        msg.className = sent ? 'form-msg ok' : 'form-msg';
+        msg.textContent = sent ? "You're on the waitlist. We'll email you when Pro opens." : NOT_OPEN;
+      } catch {
+        msg.className = 'form-msg err';
+        msg.textContent = 'Something went wrong. Please try again.';
+      }
+      checkoutBtn.disabled = false;
     });
   }
 
@@ -789,8 +701,6 @@
     topics: topicsPage,
     saved: savedPage,
     reader: readerPage,
-    login: loginPage,
-    signup: signupPage,
     templates: templatesPage,
     pro: proPage,
     go: goPage,

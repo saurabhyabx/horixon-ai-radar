@@ -46,7 +46,7 @@
           <li>The Horixon Weekly every Monday</li>
           <li>3 free builder templates</li>
         </ul>
-        <a class="btn ghost" href="signup.html?plan=weekly">Get free weekly</a>
+        <a class="btn ghost" href="signup.html">Get free weekly</a>
       </article>
       <article class="price featured">
         <div style="display:flex;justify-content:space-between;align-items:center">
@@ -73,19 +73,19 @@
           <li>Deep-dive market &amp; model briefs</li>
           <li>Founder pricing &amp; GTM kits</li>
         </ul>
-        <a class="btn ink" data-checkout="proCheckoutAnnual" href="signup.html?plan=pro-annual">Pay $90/yr</a>
+        <a class="btn ink" data-checkout="proCheckoutAnnual" href="#checkout">Pay $90/yr</a>
       </article>
     </section>
 
     <section class="inset-cta" id="checkout" aria-labelledby="checkout-heading">
       <div style="flex:1 1 320px">
-        <span class="kicker">Step 2 of 2 · Instant access</span>
+        <span class="kicker" id="checkout-kicker">Horixon Pro</span>
         <h2 id="checkout-heading" style="font-size:1.35rem;margin-top:0.2rem">Free 7-day trial · Cancel in 1 click anytime</h2>
-        <p>Start reading today's Pro breakdowns and Issue #42 immediately. Only pay after your 7-day trial.</p>
+        <p id="checkout-copy">Only pay after your 7-day trial.</p>
       </div>
       <form id="pro-checkout-form" style="flex:1 1 340px;max-inline-size:460px" novalidate>
         <div class="subscribe row">
-          <label class="sr" for="checkout-email">Email for Pro receipt</label>
+          <label class="sr" for="checkout-email">Email address</label>
           <input class="input" id="checkout-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" spellcheck="false" required>
           <button class="btn" id="checkout-submit" type="submit">Start trial · $9/mo</button>
         </div>
