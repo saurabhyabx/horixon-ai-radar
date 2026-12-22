@@ -1,0 +1,1084 @@
+{
+  "date": "2026-12-16",
+  "issue": 23,
+  "generatedAt": "2026-12-16T23:01:44.018Z",
+  "stats": {
+    "stories": 174,
+    "sources": 18,
+    "firstParty": 33,
+    "readMinutes": 21
+  },
+  "lead": {
+    "id": "6d1aade10c4e",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "domain": "blog.google",
+    "source": "Google AI Blog",
+    "sourceKey": "rss",
+    "sourceUrl": "https://blog.google/technology/ai/rss/",
+    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "meta": {},
+    "badges": [
+      "first-party"
+    ],
+    "lang": "en",
+    "also": [
+      {
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50921547"
+      },
+      {
+        "source": "Google DeepMind",
+        "url": "https://deepmind.google/blog/rss.xml"
+      }
+    ],
+    "category": "models",
+    "tags": [
+      "google"
+    ],
+    "score": 93,
+    "firstSeen": "2026-12-16T23:01:03.396Z"
+  },
+  "highlights": [
+    {
+      "id": "9a14ba09816f",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "domain": "news.ycombinator.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on…",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T15:26:14Z",
+      "meta": {
+        "points": 656,
+        "comments": 460
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [
+        {
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/atom/everything/"
+        }
+      ],
+      "category": "products",
+      "tags": [],
+      "score": 83,
+      "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
+    {
+      "id": "99279744a8b4",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "domain": "openintelligence.foundation",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50913048",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-16T00:36:57Z",
+      "meta": {
+        "points": 1155,
+        "comments": 390
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "open-source"
+      ],
+      "score": 82,
+      "firstSeen": "2026-12-16T03:41:45.076Z"
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "domain": "github.com",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "sourceUrl": "https://github.com/walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "meta": {
+        "stars": 17970,
+        "language": "Python"
+      },
+      "badges": [
+        "open-source"
+      ],
+      "lang": "en",
+      "also": [],
+      "category": "github",
+      "tags": [
+        "openai",
+        "agents",
+        "open-source",
+        "voice"
+      ],
+      "score": 69,
+      "firstSeen": "2026-12-16T03:41:45.076Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "6d1aade10c4e",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T16:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50921547"
+          },
+          {
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/rss.xml"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 93,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "057414f2b5dc",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "domain": "deepmind.google",
+        "source": "Google DeepMind",
+        "sourceKey": "rss",
+        "sourceUrl": "https://deepmind.google/blog/rss.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T20:03:38.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "4a027f04eea3",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+        "domain": "blog.google",
+        "source": "Google AI Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://blog.google/technology/ai/rss/",
+        "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T17:30:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Google DeepMind",
+            "url": "https://deepmind.google/blog/rss.xml"
+          }
+        ],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "2a8ecb857ec4",
+        "title": "Cloudflare/clef-2 (model)",
+        "url": "https://huggingface.co/Cloudflare/clef-2",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/Cloudflare/clef-2",
+        "summary": "image-text-to-text · transformers · 459 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T23:01:03.498Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "58ae5cc91aa2",
+        "title": "BILGEM-AI/Bilge-9B-base (model)",
+        "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+        "summary": "text-generation · transformers · 591 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T23:01:03.498Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 63,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "0eed3d618a97",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T18:00:53.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "nvidia"
+        ],
+        "score": 61,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "4474ad40f155",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 60,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "0e555d8606ec",
+        "title": "Google launches Titanium, its first dedicated frontier cyber model",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T22:01:11.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google"
+        ],
+        "score": 59,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "a4d92262a4cb",
+        "title": "xkcd 3338: Internet Friends",
+        "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T22:17:40.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "6667f978ff10",
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "url": "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T13:13:06.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai",
+          "anthropic",
+          "google",
+          "meta"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "9a14ba09816f",
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50906074",
+        "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T15:26:14Z",
+        "meta": {
+          "points": 656,
+          "comments": 460
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Simon Willison",
+            "url": "https://simonwillison.net/atom/everything/"
+          }
+        ],
+        "category": "products",
+        "tags": [],
+        "score": 83,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "ae32fbd774cb",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "domain": "deepmind.google",
+        "source": "Google DeepMind",
+        "sourceKey": "rss",
+        "sourceUrl": "https://deepmind.google/blog/rss.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T18:01:30.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50908817"
+          }
+        ],
+        "category": "products",
+        "tags": [],
+        "score": 66,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "57752613ef62",
+        "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+        "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T20:36:31.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents",
+          "mcp"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "691e64a24bee",
+        "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+        "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+        "domain": "aws.amazon.com",
+        "source": "AWS Machine Learning",
+        "sourceKey": "rss",
+        "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
+        "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T19:53:32.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 62,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "19e31c1d63ba",
+        "title": "Hugging Face Memo Series",
+        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "domain": "huggingface.co",
+        "source": "Hugging Face Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://huggingface.co/blog/feed.xml",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T12:20:44.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 61,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "3234257a61f6",
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
+        "domain": "openai.com",
+        "source": "OpenAI News",
+        "sourceKey": "rss",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T18:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 61,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "47cfb2afdcb5",
+        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+        "url": "https://wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T20:45:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "agents"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "c871c7e258dc",
+        "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+        "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T14:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "image"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "c4a0bb46488b",
+        "title": "Bots have taken over the internet. The data confirms it",
+        "url": "https://technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+        "domain": "technologyreview.com",
+        "source": "MIT Technology Review AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+        "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T14:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "1bc2e8ce2296",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "url": "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T18:30:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "meta"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      }
+    ],
+    "industry": [
+      {
+        "id": "403a009e3eec",
+        "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+        "url": "https://wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T11:45:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "industry",
+        "tags": [
+          "meta"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      }
+    ],
+    "research": [
+      {
+        "id": "4ff0dc14799f",
+        "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+        "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T23:54:07.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents",
+          "coding"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "66353d85ff89",
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "url": "https://arxiv.org/abs/2612.22966",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "03a33aaad045",
+        "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+        "url": "https://arxiv.org/abs/2612.23052",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.23052v1 Announce Type: new Abstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-text patient narratives, but feasibility…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 55,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "37e3705db564",
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "url": "https://arxiv.org/abs/2612.22969",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.AI",
+        "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "13db0d9b8a03",
+        "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+        "url": "https://arxiv.org/abs/2612.23090",
+        "domain": "arxiv.org",
+        "source": "arXiv cs.CL",
+        "sourceKey": "rss",
+        "sourceUrl": "https://rss.arxiv.org/rss/cs.CL",
+        "summary": "arXiv:2612.23090v1 Announce Type: new Abstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration near failures, but…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "80bbb0937fe6",
+        "title": "AI undermines decades of research on effective problem solving",
+        "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+        "domain": "fast.ai",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50921804",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T16:23:17Z",
+        "meta": {
+          "points": 313,
+          "comments": 128
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 71,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "99279744a8b4",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models",
+        "domain": "openintelligence.foundation",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50913048",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T00:36:57Z",
+        "meta": {
+          "points": 1155,
+          "comments": 390
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "open-source"
+        ],
+        "score": 82,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "b3e2e463e3f2",
+        "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/walidboulanouar/freefall",
+        "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T00:03:35Z",
+        "meta": {
+          "stars": 17970,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "agents",
+          "open-source",
+          "voice"
+        ],
+        "score": 69,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "43c0f01b1d2e",
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T17:31:44.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "microsoft",
+          "coding"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "66e7b70f0312",
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "domain": "blog.github.com",
+        "source": "GitHub Blog",
+        "sourceKey": "rss",
+        "sourceUrl": "https://github.blog/feed/",
+        "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T16:00:00.000Z",
+        "meta": {},
+        "badges": [
+          "first-party"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "microsoft",
+          "agents",
+          "coding"
+        ],
+        "score": 60,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "174d15656c2d",
+        "title": "lymvista/DeskDive — Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, Deep",
+        "url": "https://github.com/lymvista/DeskDive",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/lymvista/DeskDive",
+        "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T09:45:49Z",
+        "meta": {
+          "stars": 1076,
+          "language": "Rust"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "google",
+          "meta",
+          "mcp"
+        ],
+        "score": 49,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "ec9656834597",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+        "domain": "radaibench.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50917761",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T11:02:32Z",
+        "meta": {
+          "points": 557,
+          "comments": 335
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 81,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      },
+      {
+        "id": "f5e94a339d7a",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50906571",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-15T16:03:32Z",
+        "meta": {
+          "points": 2475,
+          "comments": 1245
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 78,
+        "firstSeen": "2026-12-16T03:41:45.076Z"
+      },
+      {
+        "id": "07fc61cf5d9f",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50920909",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T15:19:06Z",
+        "meta": {
+          "points": 383,
+          "comments": 101
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "open-source"
+        ],
+        "score": 75,
+        "firstSeen": "2026-12-16T23:01:03.396Z"
+      },
+      {
+        "id": "add62e83b1af",
+        "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+        "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50914594",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-16T03:48:24Z",
+        "meta": {
+          "points": 256,
+          "comments": 119
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 62,
+        "firstSeen": "2026-12-16T15:20:40.416Z"
+      }
+    ],
+    "founders": []
+  }
+}

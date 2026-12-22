@@ -1,0 +1,896 @@
+{
+  "date": "2026-12-13",
+  "issue": 20,
+  "generatedAt": "2026-12-13T13:19:02.872Z",
+  "stats": {
+    "stories": 52,
+    "sources": 7,
+    "firstParty": 0,
+    "readMinutes": 18
+  },
+  "lead": {
+    "id": "d9f55bf9074b",
+    "title": "Ask HN: What are you optimistic about?",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "domain": "news.ycombinator.com",
+    "source": "Hacker News",
+    "sourceKey": "hn",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
+    "summary": "",
+    "why": "",
+    "audience": "",
+    "extraLinks": [],
+    "publishedAt": "2026-12-13T04:16:47Z",
+    "meta": {
+      "points": 262,
+      "comments": 530
+    },
+    "badges": [],
+    "lang": "en",
+    "also": [],
+    "category": "products",
+    "tags": [],
+    "score": 79,
+    "firstSeen": "2026-12-13T13:19:00.592Z"
+  },
+  "highlights": [
+    {
+      "id": "e1872195c96c",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+      "domain": "danshapiro.com",
+      "source": "Hacker News",
+      "sourceKey": "hn",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
+      "summary": "",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "meta": {
+        "points": 734,
+        "comments": 205
+      },
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "research",
+      "tags": [],
+      "score": 76,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "e1a81779045a",
+      "title": "ACE-Music/ACE-Music-V1-Flash (model)",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "summary": "text-to-audio · ace-music · 505 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "voice"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    },
+    {
+      "id": "50a8688eec22",
+      "title": "ukisai/Swift-Qwen4-35B-A3B (model)",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "domain": "huggingface.co",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "summary": "image-text-to-text · transformers · 352 likes",
+      "why": "",
+      "audience": "",
+      "extraLinks": [],
+      "publishedAt": "2026-12-13T13:19:00.655Z",
+      "meta": {},
+      "badges": [],
+      "lang": "en",
+      "also": [],
+      "category": "models",
+      "tags": [
+        "image"
+      ],
+      "score": 63,
+      "firstSeen": "2026-12-13T00:00:11.941Z"
+    }
+  ],
+  "sections": {
+    "models": [
+      {
+        "id": "e1a81779045a",
+        "title": "ACE-Music/ACE-Music-V1-Flash (model)",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "summary": "text-to-audio · ace-music · 505 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T13:19:00.655Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "voice"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "50a8688eec22",
+        "title": "ukisai/Swift-Qwen4-35B-A3B (model)",
+        "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "domain": "huggingface.co",
+        "source": "Hugging Face",
+        "sourceKey": "huggingface",
+        "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "summary": "image-text-to-text · transformers · 352 likes",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T13:19:00.655Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "image"
+        ],
+        "score": 63,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "93b9caf11b7c",
+        "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+        "url": "https://wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T11:30:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "google",
+          "image"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "f34af1f34ed1",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T17:24:57.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "openai"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "eb3bbaf1174c",
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "url": "https://claude.com/pricing",
+        "domain": "claude.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869666",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:12:15Z",
+        "meta": {
+          "points": 64,
+          "comments": 69
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "models",
+        "tags": [
+          "anthropic"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "d9f55bf9074b",
+        "title": "Ask HN: What are you optimistic about?",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "domain": "news.ycombinator.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872798",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T04:16:47Z",
+        "meta": {
+          "points": 262,
+          "comments": 530
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 79,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "093b2a1bbde4",
+        "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+        "url": "https://wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T13:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 54,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "f6d8f6cbb29f",
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io",
+        "domain": "safe-c-project.github.io",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50873078",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T05:21:47Z",
+        "meta": {
+          "points": 221,
+          "comments": 118
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 64,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "902f85496f91",
+        "title": "Don McLean has died",
+        "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+        "domain": "apnews.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50850750",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-11T09:42:28Z",
+        "meta": {
+          "points": 295,
+          "comments": 190
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 59,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "77fc56c4ac3c",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "openai",
+          "anthropic",
+          "coding"
+        ],
+        "score": 55,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "a82f5bdb68e9",
+        "title": "Show HN: No Slop UI",
+        "url": "https://no-slop-ui.dev",
+        "domain": "no-slop-ui.dev",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50865101",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T12:34:40Z",
+        "meta": {
+          "points": 182,
+          "comments": 124
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 55,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "6abf35e9d2b5",
+        "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+        "url": "https://wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
+        "domain": "wired.com",
+        "source": "Wired AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
+        "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T10:30:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 52,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "5381b93a84d9",
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T12:00:00.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 51,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "4953728843a3",
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "url": "https://tunbury.org/2026/12/02/zinc-fpga",
+        "domain": "tunbury.org",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869674",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:13:04Z",
+        "meta": {
+          "points": 136,
+          "comments": 5
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [
+          "coding"
+        ],
+        "score": 51,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "d845ed77c56a",
+        "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+        "url": "https://100toolkit.com/blog/uvb-76",
+        "domain": "100toolkit.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869673",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:12:56Z",
+        "meta": {
+          "points": 55,
+          "comments": 21
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "products",
+        "tags": [],
+        "score": 50,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      }
+    ],
+    "industry": [],
+    "research": [
+      {
+        "id": "e1872195c96c",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://danshapiro.com/blog/2026/12/search-smuggling",
+        "domain": "danshapiro.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50863065",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T06:09:21Z",
+        "meta": {
+          "points": 734,
+          "comments": 205
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [],
+        "score": 76,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "15f1b804cfa5",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "domain": "theverge.com",
+        "source": "The Verge AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T19:13:02.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "agents",
+          "video"
+        ],
+        "score": 57,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "945658d8b671",
+        "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+        "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T23:54:53.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "video"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "40c794d129c7",
+        "title": "datasette-auth-atproto 0.1",
+        "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+        "domain": "simonwillison.net",
+        "source": "Simon Willison",
+        "sourceKey": "rss",
+        "sourceUrl": "https://simonwillison.net/atom/everything/",
+        "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like…",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T23:35:39.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "research",
+        "tags": [
+          "openai",
+          "video"
+        ],
+        "score": 52,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      }
+    ],
+    "github": [
+      {
+        "id": "ee664cb86545",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T17:27:55.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50869544"
+          }
+        ],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "c67584a4b24b",
+        "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents",
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-11T21:31:11Z",
+        "meta": {
+          "stars": 956,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai",
+          "agents"
+        ],
+        "score": 50,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "151b4374c1e6",
+        "title": "hejingzhouai/geminidock — GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code /",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "domain": "github.com",
+        "source": "GitHub",
+        "sourceKey": "github",
+        "sourceUrl": "https://github.com/hejingzhouai/geminidock",
+        "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T03:51:51Z",
+        "meta": {
+          "stars": 637,
+          "language": "Python"
+        },
+        "badges": [
+          "open-source"
+        ],
+        "lang": "zh",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "anthropic",
+          "google",
+          "mcp",
+          "coding"
+        ],
+        "score": 45,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "672f85fba041",
+        "title": "The abc conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50867875",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T18:11:14Z",
+        "meta": {
+          "points": 579,
+          "comments": 536
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 75,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "b802c9540d92",
+        "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+        "url": "https://github.com/McFredward/TableTop-Beamer",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50867196",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T17:02:50Z",
+        "meta": {
+          "points": 351,
+          "comments": 72
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 67,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      },
+      {
+        "id": "1195a2b09fa1",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "domain": "wsj.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869544",
+        "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:00:02Z",
+        "meta": {
+          "points": 183,
+          "comments": 155
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [
+          {
+            "source": "TechCrunch AI",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 64,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "0496d1737e98",
+        "title": "Show HN: Building a peer to peer \"internet\"",
+        "url": "https://github.com/plainprince/pwb",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50864434",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T10:35:10Z",
+        "meta": {
+          "points": 229,
+          "comments": 137
+        },
+        "badges": [
+          "launch"
+        ],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 58,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "3c2f00d5815b",
+        "title": "RScode: A VSCode Clone in Rust",
+        "url": "https://github.com/rokartur/rscode",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872936",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T04:45:00Z",
+        "meta": {
+          "points": 102,
+          "comments": 73
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "coding"
+        ],
+        "score": 54,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "2ad5f6db6efd",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50869920",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T21:35:37Z",
+        "meta": {
+          "points": 120,
+          "comments": 78
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [
+          "openai"
+        ],
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      },
+      {
+        "id": "291323e13ec4",
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "domain": "github.com",
+        "source": "Hacker News",
+        "sourceKey": "hn",
+        "sourceUrl": "https://news.ycombinator.com/item?id=50872883",
+        "summary": "",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-13T04:34:55Z",
+        "meta": {
+          "points": 126,
+          "comments": 12
+        },
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "github",
+        "tags": [],
+        "score": 53,
+        "firstSeen": "2026-12-13T13:19:00.592Z"
+      }
+    ],
+    "founders": [
+      {
+        "id": "534a152f98bc",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "domain": "techcrunch.com",
+        "source": "TechCrunch AI",
+        "sourceKey": "rss",
+        "sourceUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "why": "",
+        "audience": "",
+        "extraLinks": [],
+        "publishedAt": "2026-12-12T20:50:56.000Z",
+        "meta": {},
+        "badges": [],
+        "lang": "en",
+        "also": [],
+        "category": "founders",
+        "tags": [
+          "google"
+        ],
+        "score": 58,
+        "firstSeen": "2026-12-13T00:00:11.941Z"
+      }
+    ]
+  }
+}
